@@ -10,6 +10,15 @@
 - [ ] Prioritize, discuss, and close the mass of open issues
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
 
+## 2019-11-22
+
+- [x] Bericht: Uni Basel nutzt JabRef als Übungs-Subjekt: Beispiel: https://unibas-marcelluethi.github.io/software-engineering/week5/exercises/practical-exercises.html
+- [x] More YouToube videos of JabRef showing features for pro users.
+- [x] [Everything tagged with devcall]( https://github.com/JabRef/jabref/labels/devcall ) - includes [closed issues](  https://github.com/JabRef/jabref/issues?q=label%3Adevcall+is%3Aclosed ) and [closed PRs]( https://github.com/JabRef/jabref/pulls?q=is%3Apr+is%3Aopen+label%3Adevcall )
+- [x] Beta 5.0 Release. This weekend. 5.0 beginning in 2020.
+- [x] JabCon 2020
+- [x] Hacktoberfest 2019 reflection --> everyone is welcome; for a T-Shirt, just pressing the pencil on GitHub should not be enough
+
 ## 2019-07-13
 
 - [X] GSoC
