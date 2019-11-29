@@ -26,7 +26,6 @@ Discussion at https://github.com/JabRef/jabref/issues/3854.
 4. `build.gradle`
 
     - `version` (5.0, 5.0-dev)
-    - `project.ext.threeDotVersion` = `5.0.0.0`
 
 5. Create a release commit
   `git commit -m "Release v5.0"`
