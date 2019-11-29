@@ -14,7 +14,7 @@ Discussion at https://github.com/JabRef/jabref/issues/3854.
 
 2. Update `AUTHORS` file
 
-    - `generate-authors.sh`
+    - `scripts/generate-authors.sh`
     - Commit changes and update `.mailmap` if necessary.
 
 3. `CHANGELOG.md`
