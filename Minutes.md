@@ -1,4 +1,5 @@
 ## Next telco
+- [ ] [GSoC 2020](https://summerofcode.withgoogle.com/)
 
 ### Topics discussed in each telephone conference
 
