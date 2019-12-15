@@ -9,9 +9,10 @@ Discussion at https://github.com/JabRef/jabref/issues/3854.
 
 1. Update Journal Abbreviation List
 
-    - Repository: https://github.com/JabRef/abbrv.jabref.org
+    - Have <https://github.com/JabRef/abbrv.jabref.org> checked out out at .
+    - Have JabRef checked out at `../jabref`
     - `git pull`
-    - ̀`combine_journal_lists.py outfile infile1 infile2 ...`
+    - ̀`./combine_journal_lists.py ../jabref/src/main/resources/journals/journalList.csv journals/*.csv`
 
 2. Update `AUTHORS` file
 
@@ -24,19 +25,22 @@ Discussion at https://github.com/JabRef/jabref/issues/3854.
     - At the very end of the file:  
       `[5.0]: https://github.com/JabRef/jabref/compare/v4.1...v5.0`
 
-4. `build.gradle`
+4. `build.gradle`: No changes necessary
 
-    - `version` (5.0, 5.0-dev)
+4. `GitVersion.yml`:
+
+   - to be defined
 
 5. Create a release commit
-  `git commit -m "Release v5.0"`
+
+    - `git commit -m "Release v5.0"`
  
 
 ## Do Release
 
 1. `git tag v5.0`
 2. `git push origin v5.0`
-3. Download binaries from CircleCI
+3. Download binaries from GitHub Actions
 
 ## Test Release
 
@@ -45,8 +49,8 @@ Discussion at https://github.com/JabRef/jabref/issues/3854.
 ## Release to Ubuntu Store
 
 1. In case everything works fine, push master (having the tag)
-2. Then, travis builds the `snap` file.
-3. Wait until travis succeeds.
+2. Then, GitHub actions builds the `snap` file.
+3. Wait until GitHub actions succeeds.
 4. Go to https://dashboard.snapcraft.io/dev/snaps/7999/ and release the master branch version
 
 ## Prepare for next version
@@ -63,19 +67,13 @@ Discussion at https://github.com/JabRef/jabref/issues/3854.
 
       ### Removed
 
-      (50 empty lines)
+
       ```
 
-      The 50 empty lines are required to cause conflicts for pull requests not being merged before the release, but affecting the CHANGELOG.
+      <s>The 50 empty lines are required to cause conflicts for pull requests not being merged before the release, but affecting the CHANGELOG.</s> No empty lines are possible any more as the diff algorithm is very smart
 
     - At the very end of the file:  
-      `[Unreleased]: https://github.com/JabRef/jabref/compare/v3.4...HEAD`
-
-3. `build.gradle`
-
-    - `version` 5.0-dev
-    - `version number` 5.0.0.1  
-      Rationale: We could possibly do a bugfix release, so we only increment the major version on the next release.
+      `[Unreleased]: https://github.com/JabRef/jabref/compare/v5.0...HEAD`
 
 4. Commit the changes for the new dev cycle  
 
