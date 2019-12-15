@@ -9,8 +9,9 @@ Discussion at https://github.com/JabRef/jabref/issues/3854.
 
 1. Update Journal Abbreviation List
 
-    - https://github.com/JabRef/abbrv.jabref.org
-    - ̀`combineJournalLists.py outfile infile1 infile2 ...`
+    - Repository: https://github.com/JabRef/abbrv.jabref.org
+    - `git pull`
+    - ̀`combine_journal_lists.py outfile infile1 infile2 ...`
 
 2. Update `AUTHORS` file
 
