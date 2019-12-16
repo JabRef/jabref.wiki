@@ -20,6 +20,7 @@
     - [[Using JavaFX | Code---JavaFX]]
     - [[UI recommendations]]
     - [[Tools]]
+    - [[Debugging jpackage installations]]
     - [[High Level Documentation]]
     - [[Repository Branches|Branches]]
     - [[Continuous Integration|CI]]
