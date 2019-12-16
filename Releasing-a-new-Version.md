@@ -1,9 +1,7 @@
 ## Ensure that all tests are green
 
 1. Execute test locally to ensure everything (especially the fetchers) is working
-2. MathSciNet and zbNet may fail
-
-Discussion at https://github.com/JabRef/jabref/issues/3854.
+2. MathSciNet and zbNet may fail (Discussion at https://github.com/JabRef/jabref/issues/3854).
 
 ## Prepare project files
 
@@ -25,12 +23,18 @@ Discussion at https://github.com/JabRef/jabref/issues/3854.
     - At the very end of the file:  
       `[5.0]: https://github.com/JabRef/jabref/compare/v4.1...v5.0`
 
-4. `build.gradle`: No changes necessary
-
 4. `GitVersion.yml`:
 
-   - to be defined
+   - No changes required except if there have been alpha / beta releases, or this release is a pre-release.
+   - In this case, the `tag` and the `pre-release-weight` have to be changed according to:
 
+     | New release | tag   | pre-release-weight |
+     |-------------|-------|--------------------|
+     | alpha       | alpha | 15000              |
+     | beta        | beta  | 30000              |
+     | stable      | empty | 50000              |
+
+     Reason: we need to have an always increasing build number
 5. Create a release commit
 
     - `git commit -m "Release v5.0"`
@@ -40,7 +44,8 @@ Discussion at https://github.com/JabRef/jabref/issues/3854.
 
 1. `git tag v5.0`
 2. `git push origin v5.0`
-3. Download binaries from GitHub Actions
+3. Push something else to trigger new build
+4. Download binaries from GitHub Actions
 
 ## Test Release
 
@@ -75,7 +80,8 @@ Discussion at https://github.com/JabRef/jabref/issues/3854.
     - At the very end of the file:  
       `[Unreleased]: https://github.com/JabRef/jabref/compare/v5.0...HEAD`
 
-4. Commit the changes for the new dev cycle  
+2. After a stable release, set `pre-release-weight` in `GitVersion.yml` back to `0`.
+3. Commit the changes for the new dev cycle  
 
     - `git commit -m "Show development information"`  
     - `git push origin master`  
