@@ -1,7 +1,9 @@
 ## Next telco
-- [ ] [GSoC 2020](https://summerofcode.withgoogle.com/)
 - [ ] New Devs
+- [ ] Goals for 2020
 - [ ] JabCon
+- [ ] [GSoC 2020](https://summerofcode.withgoogle.com/)
+- [ ] Dev documentation: wiki vs gitbooks vs ?
 
 ### Topics discussed in each telephone conference
 
