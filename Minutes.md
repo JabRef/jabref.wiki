@@ -1,9 +1,4 @@
 ## Next telco
-- [ ] New Devs
-- [ ] Goals for 2020
-- [ ] JabCon
-- [ ] [GSoC 2020](https://summerofcode.withgoogle.com/)
-- [ ] Dev documentation: wiki vs gitbooks vs ?
 
 ### Topics discussed in each telephone conference
 
@@ -14,6 +9,19 @@
 - [ ] Cleanup [branches]( https://github.com/JabRef/jabref/branches )?
 - [ ] Prioritize, discuss, and close the mass of open issues
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
+## 2020-01-05
+
+- [x] New Devs. Olly will ask the one :-)
+- [ ] Finances
+  - React has an e.V. (https://ev.reactos.org/index_de.htm)
+  - Olly sends pptx
+- [x] Goals for 2020
+- [x] Release 5.0
+  - Plan: February 2020 
+- [x] JabCon
+- [x] [GSoC 2020](https://summerofcode.withgoogle.com/)
+- [x] Dev documentation: wiki vs gitbooks vs ? --> https://jabref.readthedocs.io/
 
 ## 2019-11-22
 
