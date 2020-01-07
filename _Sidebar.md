@@ -10,7 +10,6 @@
     - [[Code Howtos]]
     - [[Integrating new translations from Crowdin]]
     - [[Using JavaFX | Code---JavaFX]]
-    - [[UI recommendations]]
     - [[Debugging jpackage installations]]
     - [[Creating Custom Icons|Custom-SVG-Icons-for-JabRef]]
 - Release
