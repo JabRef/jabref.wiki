@@ -24,7 +24,5 @@ Please head to other places:
 
 * [Setup a local Workspace - step-by-step](Guidelines-for-setting-up-a-local-workspace)
 * [[Code Howtos]]: tips and tricks for coders.
-* [[Tools]]: Useful software for an easier programming
-* [[High-Level-Documentation]]: The absolute essence of technical documentation
 * [The branches of the repository](Branches)
 * [Continuous Integration](CI)
