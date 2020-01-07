@@ -8,7 +8,6 @@
 - Development
     - [[Setting up the workspace | Guidelines-for-setting-up-a-local-workspace]]
     - [[Code Howtos]]
-    - [[Sync your fork with the JabRef repository|https://help.github.com/articles/syncing-a-fork/]]
     - [[Integrating new translations from Crowdin]]
     - [[Using JavaFX | Code---JavaFX]]
     - [[UI recommendations]]
