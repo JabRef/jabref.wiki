@@ -1,3 +1,5 @@
+# How to release a new version
+
 ## Ensure that all tests are green
 
 1. Execute test locally to ensure everything (especially the fetchers) is working
@@ -38,7 +40,6 @@
 5. Create a release commit
 
     - `git commit -m "Release v5.0"`
- 
 
 ## Do Release
 
@@ -62,7 +63,8 @@
 
 1. `CHANGELOG.md`
 
-    - At the beginning of the file:  
+    - At the beginning of the file:
+
       ```md
       ## [Unreleased]
 
@@ -86,7 +88,7 @@
     - `git commit -m "Show development information"`  
     - `git push origin master`  
 
-## Publish Binaries 
+## Publish Binaries
 
 1. FossHub (via developer account)
 
@@ -96,7 +98,7 @@
       - After the upload: adjust them under "files".
     - (currently not working) Semi-automatic upload (see Tools - JSON on FossHub)
       - adapt `upload-to-fosshub.json`
-      - POST it to https://www.fosshub.com/JSTools/uploadJson 
+      - POST it to <https://www.fosshub.com/JSTools/uploadJson>
     - Manual upload:
       - For each file:
         - "Add File"
@@ -104,7 +106,7 @@
         - Version: `v3.4`
         - Drag file
 
-3. GitHub  
+2. GitHub  
 
     - [Create new release](https://github.com/JabRef/jabref/releases) based on tag.
     - Upload binaries to GitHub release page. 
