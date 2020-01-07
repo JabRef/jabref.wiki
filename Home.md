@@ -16,7 +16,6 @@ Please head to other places:
 ## General Information Available in this Wiki
 
 * [[Donations]]: Usage of donations, and how to make a donation
-* [[Development Strategy]]: How we are currently pushing JabRef forward
 * [[Minutes]]: Ongoing discussion about JabRef roadmap
 * [[Download Mirrors]]: Places which host JabRef
 * [[JabRef in the Media]]: Articles about JabRef in the Media and in the Press
