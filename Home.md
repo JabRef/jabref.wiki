@@ -25,5 +25,3 @@ Please head to other places:
 
 * [Setup a local Workspace - step-by-step](Guidelines-for-setting-up-a-local-workspace)
 * [[Code Howtos]]: tips and tricks for coders.
-* [The branches of the repository](Branches)
-* [Continuous Integration](CI)
