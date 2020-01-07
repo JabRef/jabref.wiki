@@ -7,6 +7,7 @@ Please head to other places:
 - [Main website](http://www.jabref.org): JabRef, its features, releases
 - [End-user documentation](https://docs.jabref.org)
 - End user forum at <http://discourse.jabref.org/>
+- Information about BibTeX: <https://docs.jabref.org/fields>
 - [2015 Survey](http://www.jabref.org/surveys/2015/): Current usage and new features, by its users.
 - Feature requests are discussed in the [Forum](https://discourse.jabref.org/c/features/6). Some are collected on [GitHub](https://github.com/JabRef/jabref/labels/feature).
   - "Historical" requests from sourceforge are clustered at [Feature Requests collected on SourceForge](FeatureRequests-Sorted).

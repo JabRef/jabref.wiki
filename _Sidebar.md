@@ -16,5 +16,3 @@
 - Release
     - [[Releasing a new version]]
     - [[Information update after a release]]
-- Usage Information
-    - [[BibTeX and BibLaTeX Formats|BibTeX]]
