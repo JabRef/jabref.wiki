@@ -1,3 +1,5 @@
+**Please head to <https://jabref.readthedocs.io/en/latest/javafx/>**
+
 ## Architecture: Model - View - (Controller) - ViewModel  (MV(C)VM)
 The goal of the MVVM architecture is to separate the state/behavior from the appearance of the ui. 
 This is archived by dividing JabRef into different layers, each having a clear responsibility.
