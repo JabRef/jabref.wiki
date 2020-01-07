@@ -2,7 +2,6 @@
 - General Information
     - [Main Website](http://www.jabref.org/)
     - [[Donations]]
-    - [[Development Strategy]]
     - [[Minutes]]
     - [[2015 Survey |http://www.jabref.org/surveys/2015/]]
     - [[Download Mirrors]]
