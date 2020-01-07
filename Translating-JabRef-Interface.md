@@ -1,1 +1,0 @@
-This page is now hosted here: <https://help.jabref.org/en/TranslatingGUI>.

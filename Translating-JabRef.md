@@ -1,1 +1,0 @@
-Please head forward to <https://help.jabref.org/en/TranslatingGUI>.
