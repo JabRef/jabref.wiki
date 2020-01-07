@@ -12,8 +12,6 @@
     - [[Using JavaFX | Code---JavaFX]]
     - [[UI recommendations]]
     - [[Debugging jpackage installations]]
-    - [[Repository Branches|Branches]]
-    - [[Continuous Integration|CI]]
     - [[Creating Custom Icons|Custom-SVG-Icons-for-JabRef]]
 - Release
     - [[Releasing a new version]]
