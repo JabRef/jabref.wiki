@@ -9,7 +9,6 @@
     - [[Code Howtos | https://jabref.readthedocs.io/en/latest/code-howtos/]]
     - [[Integrating new translations from Crowdin]]
     - [[Using JavaFX | https://jabref.readthedocs.io/en/latest/javafx/]]
-    - [[Debugging jpackage installations]]
     - [[Creating Custom Icons | https://jabref.readthedocs.io/en/latest/custom-svg-icons/]]
 - Release
     - [[Releasing a new version]]
