@@ -6,6 +6,7 @@ Please head to other places:
 
 - [Main website](http://www.jabref.org): JabRef, its features, releases
 - [End-user documentation](https://docs.jabref.org)
+- Developer documentation: <https://jabref.readthedocs.io/>
 - End user forum at <http://discourse.jabref.org/>
 - Information about BibTeX: <https://docs.jabref.org/fields>
 - [2015 Survey](http://www.jabref.org/surveys/2015/): Current usage and new features, by its users.
