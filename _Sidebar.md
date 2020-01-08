@@ -5,12 +5,12 @@
     - [[Minutes]]
     - [[JabRef in the Media]]
 - Development
-    - [[Setting up the workspace | Guidelines-for-setting-up-a-local-workspace]]
-    - [[Code Howtos]]
+    - [[Setting up the workspace | https://jabref.readthedocs.io/en/latest/guidelines-for-setting-up-a-local-workspace/]]
+    - [[Code Howtos | https://jabref.readthedocs.io/en/latest/code-howtos/]]
     - [[Integrating new translations from Crowdin]]
-    - [[Using JavaFX | Code---JavaFX]]
+    - [[Using JavaFX | https://jabref.readthedocs.io/en/latest/javafx/]]
     - [[Debugging jpackage installations]]
-    - [[Creating Custom Icons|Custom-SVG-Icons-for-JabRef]]
+    - [[Creating Custom Icons | https://jabref.readthedocs.io/en/latest/custom-svg-icons/]]
 - Release
     - [[Releasing a new version]]
     - [[Information update after a release]]
