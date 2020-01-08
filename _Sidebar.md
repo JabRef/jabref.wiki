@@ -3,7 +3,6 @@
     - [Main Website](http://www.jabref.org/)
     - [[Donations]]
     - [[Minutes]]
-    - [[Download Mirrors]]
     - [[JabRef in the Media]]
 - Development
     - [[Setting up the workspace | Guidelines-for-setting-up-a-local-workspace]]
