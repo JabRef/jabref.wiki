@@ -1,3 +1,5 @@
+**This page is not maintained anymore. Please go to <https://jabref.readthedocs.io/en/latest/code-howtos/>.**
+
 This page provides some development support in the form of howtos. See also [[High Level Documentation]].
 
 ## Table of Contents
