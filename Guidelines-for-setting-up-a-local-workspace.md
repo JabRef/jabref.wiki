@@ -1,3 +1,5 @@
+**This page is not maintained anymore. Please go to <https://jabref.readthedocs.io/en/latest/guidelines-for-setting-up-a-local-workspace/>.**
+
 This guide explains how to set up your environment for development of JabRef. It includes information about prerequisites, configuring your IDE, and running JabRef locally to verify your setup.
 
 For a complete step-by-step guide (using IntellJ as the IDE), have a look at the following video instructions:
