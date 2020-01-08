@@ -3,6 +3,7 @@
 The place that should be checked after a release are the following:
 
 ## Maintained by JabRef developers
+
 - https://www.jabref.org
 - https://blog.jabref.org (for announcement)
 - http://discourse.jabref.org (for announcement)
@@ -10,18 +11,21 @@ The place that should be checked after a release are the following:
 - https://github.com/JabRef/jabref/wiki/FeatureRequests-Sorted
 
 ## Handled by JabRef developers
+
 - http://www.heise.de/download/product/jabref-24459 (currently handled by @siedlerchr)
 - http://www.macupdate.com/app/mac/19869/jabref (@koppor)
   - CHANGELOG.md has to be converted to html: `pandoc -f markdown_github -t html -o CHANGELOG.html CHANGELOG.md`. Change `h3` to `h5` afterwards.  
 - See also [Download Mirrors](https://github.com/JabRef/jabref/wiki/Download-Mirrors)
 
 ## Information mail required
+
 - https://www.ctan.org/pkg/jabref
   - email them for an update
 - http://www.computerbild.de/download/JabRef-11693358.html
   - "Update melden"
 
 ## Handled by others
+
 - wikipedia:
      - https://www.wikidata.org/wiki/Q1676802?uselang=en#P571
      - https://en.wikipedia.org/wiki/Comparison_of_reference_management_software#General
@@ -41,5 +45,6 @@ The place that should be checked after a release are the following:
 - https://framalibre.org/content/jabref
 
 ## Unmaintained
+
 - https://directory.fsf.org/wiki/JabRef
 - https://wiki.ubuntuusers.de/JabRef/
