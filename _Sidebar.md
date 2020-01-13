@@ -1,15 +1,15 @@
 - [[Home]]
 - General Information
-    - [Main Website](http://www.jabref.org/)
+    - [Main Website](https://www.jabref.org/)
     - [[Donations]]
     - [[Minutes]]
     - [[JabRef in the Media]]
 - Development
-    - [[Setting up the workspace | https://jabref.readthedocs.io/en/latest/guidelines-for-setting-up-a-local-workspace/]]
-    - [[Code Howtos | https://jabref.readthedocs.io/en/latest/code-howtos/]]
+    - [[Setting up the workspace | https://devdocs.jabref.org/guidelines-for-setting-up-a-local-workspace/]]
+    - [[Code Howtos | https://devdocs.jabref.org/code-howtos]]
     - [[Integrating new translations from Crowdin]]
-    - [[Using JavaFX | https://jabref.readthedocs.io/en/latest/javafx/]]
-    - [[Creating Custom Icons | https://jabref.readthedocs.io/en/latest/custom-svg-icons/]]
+    - [[Using JavaFX | https://devdocs.jabref.org/javafx]]
+    - [[Creating Custom Icons | https://devdocs.jabref.org/custom-svg-icons]]
 - Release
     - [[Releasing a new version]]
     - [[Information update after a release]]
