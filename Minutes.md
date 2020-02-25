@@ -1,9 +1,3 @@
-## Next telco
-
-- [ ] What about our GSoC application?
-- [ ] JabCon 2020
-- [ ] Vision 2020
-
 ### Topics discussed in each telephone conference
 
 - [ ] [Everything tagged with devcall]( https://github.com/JabRef/jabref/labels/devcall ) - includes [closed issues](  https://github.com/JabRef/jabref/issues?q=label%3Adevcall+is%3Aclosed ) and [closed PRs]( https://github.com/JabRef/jabref/pulls?q=is%3Apr+is%3Aopen+label%3Adevcall )
@@ -13,6 +7,14 @@
 - [ ] Cleanup [branches]( https://github.com/JabRef/jabref/branches )?
 - [ ] Prioritize, discuss, and close the mass of open issues
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
+## Next telco
+
+- [ ] devcall issues: https://github.com/JabRef/jabref/labels/devcall
+- [ ] Status and main topic for next release. This time [v5.0]( https://github.com/JabRef/jabref/milestone/18 ).
+- [ ] What about our GSoC application?
+- [ ] JabCon 2020
+- [ ] Vision 2020
 
 ## 2020-01-31
 
