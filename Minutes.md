@@ -9,13 +9,19 @@
 - [ ] Prioritize, discuss, and close the mass of open issues
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
 
-## Next telco
+## 2020-03-03, 8oo
 
-- [ ] devcall issues: https://github.com/JabRef/jabref/labels/devcall
-- [ ] Status and main topic for next release. This time [v5.0]( https://github.com/JabRef/jabref/milestone/18 ).
-- [ ] What about our GSoC application?
 - [ ] JabCon 2020
 - [ ] Vision 2020
+- [ ] Use "Added" from KeepAChangelog (https://keepachangelog.com/en/1.0.0/ )
+
+## 2020-02-26
+
+- [X] devcall issues: https://github.com/JabRef/jabref/labels/devcall
+- GitHub actions: Fetcher tests failing - prio 1 is to fix the fetcher tests
+- [x] Status and main topic for next release. This time [v5.0](https://github.com/JabRef/jabref/milestone/18 ). See https://github.com/JabRef/jabref/projects/5?card_filter_query=milestone%3Av5.0.
+  - There is the CSL issue we are going to adress. Then we do a full release.
+- [x] What about our GSoC application? Is it about the number of applications we got in 2019? Are we "system relevant"? Did we strength our past successful projects enough (intro of newcomers to OSS)?
 
 ## 2020-01-31
 
