@@ -12,8 +12,9 @@
 ## 2020-03-03, 8oo
 
 - [ ] JabCon 2020
-- [ ] Vision 2020
 - [ ] Use "Added" from KeepAChangelog (https://keepachangelog.com/en/1.0.0/ )
+- [ ] Swags?
+- [ ] Vision 2020
 
 ## 2020-02-26
 
