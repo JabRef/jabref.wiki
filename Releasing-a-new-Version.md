@@ -36,11 +36,11 @@
    - No changes required except if there have been alpha / beta releases, or this release is a pre-release.
    - In this case, the `tag` and the `pre-release-weight` have to be changed according to:
 
-     | New release | tag   | pre-release-weight |
-     |-------------|-------|--------------------|
-     | alpha       | alpha | 15000              |
-     | beta        | beta  | 30000              |
-     | stable      | empty | 50000              |
+     | New release | `tag`   | `pre-release-weight` |
+     |-------------|---------|----------------------|
+     | alpha       | `alpha` | `15000`              |
+     | beta        | `beta`  | `30000`              |
+     | stable      | `''`    | `50000`              |
 
      Reason: we need to have an always increasing build number
 
