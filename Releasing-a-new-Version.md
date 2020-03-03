@@ -54,12 +54,12 @@
 
 1. `git tag v5.1`
 2. `git push origin v5.1` - to push the newly created tag
-3. `git push origin` - to push the `master` branch with the state of the tag -- this is important as the "Deployment" workflow has to be run on the `master` branch with the tag `v5.1`
-4. Quickly add a new commit (maybe as indicated at "Prepare for next version" below)
-5. `git push origin` - to push the `master` branch -- an updated master branch is important for the build of `master` with state of the tag succeeds.
-6. Download binaries from GitHub Actions
-
-(Maybe the master branch has to be pushed with the same state as `v5.1`. Needs to be checked at next release)
+3. Create an empty commit: `git commit --allow-empty -m"empty commit"`. This is required for GitVersion to include the version correctly.
+   The release build will run with that information! Therefore, we do NOT alter any file included in the release build.
+4. Commit
+5. `git push origin` - to push the `master` branch -- an updated master branch is important for the build of the release to succeed.
+6. Wait the build to complete. DO NOT UPDATE THE `master` BRANCH.
+7. Download binaries from GitHub Actions.
 
 ## Test Release
 
