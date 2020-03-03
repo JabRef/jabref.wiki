@@ -17,7 +17,9 @@
     - `git pull`
     - ̀`./combine_journal_lists.py ../jabref/src/main/resources/journals/journalList.csv journals/*.csv`
 
-2. Update `AUTHORS` file
+2. Update `external-libraries.txt`
+
+3. Update `AUTHORS` file
 
     - `scripts/generate-authors.sh`
     - Commit changes and update `.mailmap` if necessary.
@@ -25,13 +27,13 @@
         Try to follow the GitHub user account for user names.
         In case it is just an additional email address, one can also add a `grep -v` statement to `generate-authors`.
 
-3. `CHANGELOG.md`
+4. `CHANGELOG.md`
 
     - Change version from `[Unreleased]` to `[5.1] – 2020-08-25`.
     - At the very end of the file:  
       `[5.1]: https://github.com/JabRef/jabref/compare/v5.0...v5.1`
 
-4. `GitVersion.yml`:
+5. `GitVersion.yml`:
 
    - No changes required except if there have been alpha / beta releases, or this release is a pre-release.
    - In this case, the `tag` and the `pre-release-weight` have to be changed according to:
@@ -44,7 +46,7 @@
 
      Reason: we need to have an always increasing build number
 
-5. Create a release commit
+6. Create a release commit
 
     - `git commit -m "Release v5.1"`
 
