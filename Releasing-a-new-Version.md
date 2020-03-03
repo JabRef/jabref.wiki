@@ -7,6 +7,8 @@
 
 ## Prepare project files
 
+> Hint: You can work on a branch `master-release`. This will trigger the [GitVersion](https://gitversion.net/docs/) tool, but not indicate a real release. After JabRef works fine, you can push to `master`.
+
 1. Update Journal Abbreviation List
 
     - Frozen until <https://github.com/JabRef/jabref/pull/5749> is solved.
