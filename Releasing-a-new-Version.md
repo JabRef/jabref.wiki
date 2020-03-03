@@ -25,9 +25,9 @@
 
 3. `CHANGELOG.md`
 
-    - Change version from `[Unreleased]` to `[5.0] – 2019-08-25`.
+    - Change version from `[Unreleased]` to `[5.1] – 2020-08-25`.
     - At the very end of the file:  
-      `[5.0]: https://github.com/JabRef/jabref/compare/v4.1...v5.0`
+      `[5.1]: https://github.com/JabRef/jabref/compare/v5.0...v5.1`
 
 4. `GitVersion.yml`:
 
@@ -41,9 +41,10 @@
      | stable      | empty | 50000              |
 
      Reason: we need to have an always increasing build number
+
 5. Create a release commit
 
-    - `git commit -m "Release v5.0"`
+    - `git commit -m "Release v5.1"`
 
 ## Do Release
 
@@ -61,7 +62,7 @@
 1. In case everything works fine, push master (having the tag)
 2. Then, GitHub actions builds the `snap` file.
 3. Wait until GitHub actions succeeds.
-4. Go to https://dashboard.snapcraft.io/dev/snaps/7999/ and release the master branch version
+4. Go to <https://dashboard.snapcraft.io/dev/snaps/7999/> and release the master branch version
 
 ## Prepare for next version
 
@@ -71,6 +72,8 @@
 
       ```md
       ## [Unreleased]
+     
+      ### Added
 
       ### Changed
 
@@ -84,7 +87,7 @@
       <s>The 50 empty lines are required to cause conflicts for pull requests not being merged before the release, but affecting the CHANGELOG.</s> No empty lines are possible any more as the diff algorithm is very smart
 
     - At the very end of the file:  
-      `[Unreleased]: https://github.com/JabRef/jabref/compare/v5.0...HEAD`
+      `[Unreleased]: https://github.com/JabRef/jabref/compare/v5.1...HEAD`
 
 2. After a stable release, set `pre-release-weight` in `GitVersion.yml` back to `0`.
 3. Commit the changes for the new dev cycle  
