@@ -18,6 +18,9 @@
 
     - `scripts/generate-authors.sh`
     - Commit changes and update `.mailmap` if necessary.
+      - Use `git log | grep -A 15 -B 1 USERNAME` for searching the commit of an unknown user.
+        Try to follow the GitHub user account for user names.
+        In case it is just an additional email address, one can also add a `grep -v` statement to `generate-authors`.
 
 3. `CHANGELOG.md`
 
