@@ -9,6 +9,7 @@
 
 1. Update Journal Abbreviation List
 
+    - Frozen until <https://github.com/JabRef/jabref/pull/5749> is solved.
     - Have <https://github.com/JabRef/abbrv.jabref.org> checked out out at .
     - Have JabRef checked out at `../jabref`
     - `git pull`
