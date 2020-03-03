@@ -50,10 +50,13 @@
 
 ## Do Release
 
-1. `git tag v5.0`
-2. `git push origin v5.0`
-3. Push something else to trigger new build
-4. Download binaries from GitHub Actions
+1. `git tag v5.1`
+2. Add a new commit as indicated at "Prepare for next version" below
+3. `git push origin v5.1` - to push the newly created tag
+4. `git push origin` - to push the `master` branch
+5. Download binaries from GitHub Actions
+
+(Maybe the master branch has to be pushed with the same state as `v5.1`. Needs to be checked at next release)
 
 ## Test Release
 
