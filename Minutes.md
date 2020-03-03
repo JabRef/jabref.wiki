@@ -9,13 +9,26 @@
 - [ ] Prioritize, discuss, and close the mass of open issues
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
 
+## 2020-03-17, 8oo
+
+- [ ] [Everything tagged with devcall]( https://github.com/JabRef/jabref/labels/devcall ) - includes [closed issues](  https://github.com/JabRef/jabref/issues?q=label%3Adevcall+is%3Aclosed ) and [closed PRs]( https://github.com/JabRef/jabref/pulls?q=is%3Apr+is%3Aopen+label%3Adevcall )
+- [ ] [PR status]( https://github.com/JabRef/jabref/pulls )?
+- [ ] Status and main topic for next release. This time [v5.0]( https://github.com/JabRef/jabref/milestone/18 ).
+- [ ] [Old Waiting for feedback issues]( https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback )
+- [ ] Check dependency status
+- [ ] Cleanup [branches]( https://github.com/JabRef/jabref/branches )?
+- [ ] Prioritize, discuss, and close the mass of open issues
+- [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
 ## 2020-03-03, 8oo
 
-- [ ] Release 5.0
-- [ ] JabCon 2020
-- [ ] Use "Added" from KeepAChangelog (https://keepachangelog.com/en/1.0.0/ )
-- [ ] Swags?
-- [ ] Vision 2020
+- [x] Release 5.0 -- we try to do it today. Blog post etc will be finished next week.
+- [x] JabCon 2020
+- [x] Use "Added" from KeepAChangelog (https://keepachangelog.com/en/1.0.0/ )
+- [x] Swags?
+- [x] Vision 2020
+  - Stabilize JabRef 5.0
+  - Increase visibility of JabRef 5.0
 
 ## 2020-02-26
 
