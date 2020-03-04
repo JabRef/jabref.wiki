@@ -54,7 +54,7 @@
 
 1. `git tag v5.1`
 2. `git push origin v5.1` - to push the newly created tag
-3. Create an empty commit: `git commit --allow-empty -m"empty commit"`. This is required for GitVersion to include the version correctly.
+3. Add an empty line to `deployment.yml`. This is required for GitVersion to include the version correctly.
    The release build will run with that information! Therefore, we do NOT alter any file included in the release build.
 4. `git push origin` - to push the `master` branch -- an updated master branch is important for the build of the release to succeed.
 5. Wait the build to complete. DO NOT UPDATE THE `master` BRANCH.
