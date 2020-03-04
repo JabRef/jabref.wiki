@@ -1,6 +1,7 @@
 ### Topics discussed in each telephone conference
 
 - [ ] SnapCraft dev build: Is once a day enough? Or even once a week? I think, we should not spam snap.
+  - Main reason: Increase build time
   - Similar for chocolatey.
 - [ ] [Everything tagged with devcall]( https://github.com/JabRef/jabref/labels/devcall ) - includes [closed issues](  https://github.com/JabRef/jabref/issues?q=label%3Adevcall+is%3Aclosed ) and [closed PRs]( https://github.com/JabRef/jabref/pulls?q=is%3Apr+is%3Aopen+label%3Adevcall )
 - [ ] [PR status]( https://github.com/JabRef/jabref/pulls )?
