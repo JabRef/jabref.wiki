@@ -66,10 +66,8 @@
 
 ## Release to Ubuntu Store
 
-1. In case everything works fine, push master (having the tag)
-2. Then, GitHub actions builds the `snap` file.
-3. Wait until GitHub actions succeeds.
-4. Go to <https://dashboard.snapcraft.io/dev/snaps/7999/> and release the master branch version
+1. GitHub actions build the `snap` file.
+2. Go to <https://dashboard.snapcraft.io/dev/snaps/7999/> and release the master branch version.
 
 ## Prepare for next version
 
