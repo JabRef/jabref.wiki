@@ -33,7 +33,9 @@
     - At the very end of the file:  
       `[5.1]: https://github.com/JabRef/jabref/compare/v5.0...v5.1`
 
-5. `GitVersion.yml`:
+5. Push these changes to trigger a [Citation Style Update](https://github.com/JabRef/jabref/blob/master/.github/workflows/refresh-csl-subtrees.yml). Wait whether the master branch gets updated.
+
+6. `GitVersion.yml`:
 
    - No changes required except if there have been alpha / beta releases, or this release is a pre-release.
    - In this case, the `tag` and the `pre-release-weight` have to be changed according to:
@@ -46,7 +48,7 @@
 
      Reason: we need to have an always increasing build number
 
-6. Create a release commit
+8. Create a release commit
 
     - `git commit -m "Release v5.1"`
 
