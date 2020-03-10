@@ -102,6 +102,8 @@
     - `git commit -m "Show development information"`  
     - `git push origin master`  
 
+4. Add a commit which contains the following description: `+semver: minor ` to increase the version number
+
 ## Publish Binaries
 
 1. FossHub (via developer account)
@@ -124,10 +126,6 @@
 
     - [Create new release](https://github.com/JabRef/jabref/releases) based on tag.
     - Upload binaries to GitHub release page. 
-
-### Prepare next development version
-
-Add a commit which contains the following description: `+semver: minor ` to increase the version number
 
 ## Spread the word
 
