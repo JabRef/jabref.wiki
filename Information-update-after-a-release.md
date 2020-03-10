@@ -6,9 +6,7 @@ The place that should be checked after a release are the following:
 
 - https://www.jabref.org
 - https://blog.jabref.org (for announcement)
-- http://discourse.jabref.org (for announcement)
-- https://sourceforge.net/projects/jabref/
-- https://github.com/JabRef/jabref/wiki/FeatureRequests-Sorted
+- https://discourse.jabref.org (for announcement)
 
 ## Handled by JabRef developers
 
@@ -20,7 +18,7 @@ The place that should be checked after a release are the following:
 ## Information mail required
 
 - https://www.ctan.org/pkg/jabref
-  - email them for an update
+  - email them for an update (@koppor)
 - http://www.computerbild.de/download/JabRef-11693358.html
   - "Update melden"
 
