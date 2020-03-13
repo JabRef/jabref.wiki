@@ -56,7 +56,7 @@ Software Quality Journal, Springer Science and Business Media LLC, 2018, 27, 241
 URL: https://link.springer.com/article/10.1007/s11219-018-9404-z#Sec8
 
 ## Other
-
+- [c't article on LaTeX Editor Gummi](https://www.heise.de/select/ct/2020/5/2000808565776272577) mentions JabRef as tool for literature management with BibTeX
 - [SpringerLink](http://link.springer.com/) has an export citation option for JabRef
 - [ACS](http://pubs.acs.org/) has an export citation option for JabRef - e.g., http://pubs.acs.org/action/showCitFormats?href=http%3A%2F%2Fpubs.acs.org%2Fdoi%2Fabs%2F10.1021%2Facs.estlett.5b00249&doi=10.1021%2Facs.estlett.5b00249
 - [Usage in debian installations](https://qa.debian.org/popcon-graph.php?packages=jabref&show_installed=on&show_vote=on&show_old=on&want_legend=on&want_ticks=on&from_date=&to_date=&hlght_date=&date_fmt=%25Y-%25m&beenhere=1).
