@@ -5,7 +5,7 @@
   - Similar for chocolatey.
 - [ ] [Everything tagged with devcall]( https://github.com/JabRef/jabref/labels/devcall ) - includes [closed issues](  https://github.com/JabRef/jabref/issues?q=label%3Adevcall+is%3Aclosed ) and [closed PRs]( https://github.com/JabRef/jabref/pulls?q=is%3Apr+is%3Aopen+label%3Adevcall )
 - [ ] [PR status]( https://github.com/JabRef/jabref/pulls )?
-- [ ] Status and main topic for next release. This time [v5.0]( https://github.com/JabRef/jabref/milestone/18 ).
+- [ ] Status and main topic for next release. This time [v5.1]( https://github.com/JabRef/jabref/milestone/19 ).
 - [ ] [Old Waiting for feedback issues]( https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback )
 - [ ] Check dependency status
 - [ ] Cleanup [branches]( https://github.com/JabRef/jabref/branches )?
@@ -16,7 +16,8 @@
 
 - [ ] [Everything tagged with devcall]( https://github.com/JabRef/jabref/labels/devcall ) - includes [closed issues](  https://github.com/JabRef/jabref/issues?q=label%3Adevcall+is%3Aclosed ) and [closed PRs]( https://github.com/JabRef/jabref/pulls?q=is%3Apr+is%3Aopen+label%3Adevcall )
 - [ ] [PR status]( https://github.com/JabRef/jabref/pulls )?
-- [ ] Status and main topic for next release. This time [v5.0]( https://github.com/JabRef/jabref/milestone/18 ).
+- [ ]  Can we fund GitHub pro for each dev who asks for? --> https://github.com/pricing
+- [ ] Status and main topic for next release. This time [v5.1]( https://github.com/JabRef/jabref/milestone/19 ).
 - [ ] [Old Waiting for feedback issues]( https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback )
 - [ ] Check dependency status
 - [ ] Cleanup [branches]( https://github.com/JabRef/jabref/branches )?
@@ -940,6 +941,7 @@
   - Remove incremental, filter, always live on, select matches, autocomplete always on
 
 # Discussions for Leisure Time
+
 - [ ] Status of [beginner](https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Abeginner) issues: Are there enough issues open?
 - [ ] Can some [on-hold issues](https://github.com/JabRef/jabref/issues?utf8=%E2%9C%93&q=label%3Aon-hold+) opened again?
 - [ ] Preferences: Structure and Necessity
