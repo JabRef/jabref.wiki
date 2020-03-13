@@ -1,8 +1,5 @@
 ### Topics discussed in each telephone conference
 
-- [ ] SnapCraft dev build: Is once a day enough? Or even once a week? I think, we should not spam snap.
-  - Main reason: Increase build time
-  - Similar for chocolatey.
 - [ ] [Everything tagged with devcall]( https://github.com/JabRef/jabref/labels/devcall ) - includes [closed issues](  https://github.com/JabRef/jabref/issues?q=label%3Adevcall+is%3Aclosed ) and [closed PRs]( https://github.com/JabRef/jabref/pulls?q=is%3Apr+is%3Aopen+label%3Adevcall )
 - [ ] [PR status]( https://github.com/JabRef/jabref/pulls )?
 - [ ] Status and main topic for next release. This time [v5.1]( https://github.com/JabRef/jabref/milestone/19 ).
@@ -14,15 +11,11 @@
 
 ## 2020-03-17, 8oo
 
-- [ ] [Everything tagged with devcall]( https://github.com/JabRef/jabref/labels/devcall ) - includes [closed issues](  https://github.com/JabRef/jabref/issues?q=label%3Adevcall+is%3Aclosed ) and [closed PRs]( https://github.com/JabRef/jabref/pulls?q=is%3Apr+is%3Aopen+label%3Adevcall )
-- [ ] [PR status]( https://github.com/JabRef/jabref/pulls )?
-- [ ]  Can we fund GitHub pro for each dev who asks for? --> https://github.com/pricing
-- [ ] Status and main topic for next release. This time [v5.1]( https://github.com/JabRef/jabref/milestone/19 ).
-- [ ] [Old Waiting for feedback issues]( https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback )
-- [ ] Check dependency status
-- [ ] Cleanup [branches]( https://github.com/JabRef/jabref/branches )?
-- [ ] Prioritize, discuss, and close the mass of open issues
-- [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+- [ ] SnapCraft dev build: Is once a day enough? Or even once a week? I think, we should not spam snap.
+  - Main reason: Increase build time
+  - Similar for chocolatey.
+- [ ] Can we fund GitHub pro for each dev who asks for? --> https://github.com/pricing
+- [ ] Funding to create Apple Developer account (99 Euro / year) and Microsoft account (17 Euro once?)
 
 ## 2020-03-03, 8oo
 
