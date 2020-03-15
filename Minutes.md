@@ -11,11 +11,15 @@
 
 ## 2020-03-17, 8oo
 
+- [ ] Funding to create Apple Developer account (99 Euro / year) and Microsoft account (17 Euro once?)
+- [ ] Can we fund GitHub pro for each dev who asks for? --> https://github.com/pricing
 - [ ] SnapCraft dev build: Is once a day enough? Or even once a week? I think, we should not spam snap.
   - Main reason: Increase build time
   - Similar for chocolatey.
-- [ ] Can we fund GitHub pro for each dev who asks for? --> https://github.com/pricing
-- [ ] Funding to create Apple Developer account (99 Euro / year) and Microsoft account (17 Euro once?)
+- [ ] loss of `freeze` label -> how do we deal with lost issues and how to deal with future issues?
+  Our text sent up to now:
+
+   > We are currently trying to focus on other things. :fire: We will come back later to this topic, therefore closing adding [freeze label](https://github.com/JabRef/jabref/issues?utf8=%E2%9C%93&q=label%3Afreeze+) and closing the issue for now.
 
 ## 2020-03-03, 8oo
 
