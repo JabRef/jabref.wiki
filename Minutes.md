@@ -1,25 +1,54 @@
 ### Topics discussed in each telephone conference
 
-- [ ] [Everything tagged with devcall]( https://github.com/JabRef/jabref/labels/devcall ) - includes [closed issues](  https://github.com/JabRef/jabref/issues?q=label%3Adevcall+is%3Aclosed ) and [closed PRs]( https://github.com/JabRef/jabref/pulls?q=is%3Apr+is%3Aopen+label%3Adevcall )
-- [ ] [PR status]( https://github.com/JabRef/jabref/pulls )?
-- [ ] Status and main topic for next release. This time [v5.1]( https://github.com/JabRef/jabref/milestone/19 ).
-- [ ] [Old Waiting for feedback issues]( https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback )
-- [ ] Check dependency status
-- [ ] Cleanup [branches]( https://github.com/JabRef/jabref/branches )?
-- [ ] Prioritize, discuss, and close the mass of open issues
+- [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3Adevcall
+- [ ] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3Adevcall
+- [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
+- [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
+- [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
+- [ ] Status of features: https://github.com/JabRef/jabref/projects/7
+- [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
+## 2020-03-31, 8oo
+
+- [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3Adevcall
+- [ ] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3Adevcall
+- [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
+- [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
+- [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
+- [ ] Status of features: https://github.com/JabRef/jabref/projects/7
+- [ ] JabCon 2020
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
 
 ## 2020-03-17, 8oo
 
-- [ ] Funding to create Apple Developer account (99 Euro / year) and Microsoft account (17 Euro once?)
-- [ ] Can we fund GitHub pro for each dev who asks for? --> https://github.com/pricing
-- [ ] SnapCraft dev build: Is once a day enough? Or even once a week? I think, we should not spam snap.
+- [x] Funding to create Apple Developer account (99 Euro / year) and Microsoft account (17 Euro once?)
+  - Required for the [JabRef Browser Extension](https://github.com/JabRef/JabRef-Browser-Extension)
+  - "Nag" in the extension for donations
+  - Checkpoint 2021 for usage - build-in at Apple
+  - Current numbers at Firefox: 2000 users/day
+- [x] Can we fund GitHub pro for each dev who asks for? --> https://github.com/pricing
+  - Should be focused on JabRef
+- [x] SnapCraft dev build: Is once a day enough? Or even once a week? I think, we should not spam snap.
   - Main reason: Increase build time
-  - Similar for chocolatey.
-- [ ] loss of `freeze` label -> how do we deal with lost issues and how to deal with future issues?
+  - Other distributions: nightly builds
+  - Decision: nightly builds (once a day); beta releases coupbled to JabRef beta releases.
+  - Similar for chocolatey --> refs https://github.com/JabRef/jabref/pull/5378
+    - offers "beta" channel only
+    - we offer "jabref-nightly"
+- [x] loss of `freeze` label -> how do we deal with lost issues and how to deal with future issues?
   Our text sent up to now:
 
    > We are currently trying to focus on other things. :fire: We will come back later to this topic, therefore closing adding [freeze label](https://github.com/JabRef/jabref/issues?utf8=%E2%9C%93&q=label%3Afreeze+) and closing the issue for now.
+   
+  - "lost" frozen issues: Use the text above to search for
+- Preparation for student projects: Preparation by @koppor, discussion in the dev calls.
+- We create a page guiding lectures.
+  - Link from CONTRIBUTING.md.
+- Reminder: Project board: https://github.com/JabRef/jabref/projects/5
+  - We are going to focus on our priorities
+  - We have a new board "Features" --> https://github.com/JabRef/jabref/projects/7
+  - We freeze https://github.com/koppor/jabref/issues
+    - We move koppor issues to JabRef manually
 
 ## 2020-03-03, 8oo
 
