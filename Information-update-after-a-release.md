@@ -4,7 +4,7 @@ The place that should be checked after a release are the following:
 
 ## Maintained by JabRef developers
 
-- https://www.jabref.org
+- https://www.jabref.org (automatic update in place)
 - https://blog.jabref.org (for announcement)
 - https://discourse.jabref.org (for announcement)
 
@@ -14,13 +14,10 @@ The place that should be checked after a release are the following:
 - http://www.macupdate.com/app/mac/19869/jabref (@koppor)
   - CHANGELOG.md has to be converted to html: `pandoc -f markdown_github -t html -o CHANGELOG.html CHANGELOG.md`. Change `h3` to `h5` afterwards.  
 - See also [Download Mirrors](https://github.com/JabRef/jabref/wiki/Download-Mirrors)
-
-## Information mail required
-
 - https://www.ctan.org/pkg/jabref
   - email them for an update (@koppor)
 - http://www.computerbild.de/download/JabRef-11693358.html
-  - "Update melden"
+  - "Update melden" (@koppor)
 
 ## Handled by others
 
