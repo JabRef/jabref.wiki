@@ -38,7 +38,7 @@ The place that should be checked after a release are the following:
      - https://uk.wikipedia.org/wiki/JabRef
      - https://zh.wikipedia.org/wiki/JabRef
 - http://www.heise.de/download/jabref.html
-- http://filehippo.com/de/download_jabref/67564/
+- https://filehippo.com/de/download_jabref/
 - https://chocolatey.org/packages/JabRef - [@Vaquero84](https://github.com/Vaquero84/) seems to automatically track updates -> https://github.com/Vaquero84/chocolatey-packages/issues/6
 - https://framalibre.org/content/jabref
 
