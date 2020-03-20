@@ -17,6 +17,7 @@
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
 - [ ] Status of features: https://github.com/JabRef/jabref/projects/7
 - [ ] JabCon 2020
+- [ ] Organize online hackathon -- https://www.guaana.com/
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
 
 ## 2020-03-17, 8oo
