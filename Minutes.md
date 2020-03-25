@@ -38,9 +38,7 @@
     - we offer "jabref-nightly"
 - [x] loss of `freeze` label -> how do we deal with lost issues and how to deal with future issues?
   Our text sent up to now:
-
    > We are currently trying to focus on other things. :fire: We will come back later to this topic, therefore closing adding [freeze label](https://github.com/JabRef/jabref/issues?utf8=%E2%9C%93&q=label%3Afreeze+) and closing the issue for now.
-   
   - "lost" frozen issues: Use the text above to search for
 - Preparation for student projects: Preparation by @koppor, discussion in the dev calls.
 - We create a page guiding lectures.
