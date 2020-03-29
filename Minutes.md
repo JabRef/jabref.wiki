@@ -16,6 +16,7 @@
 - [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
 - [ ] Status of features: https://github.com/JabRef/jabref/projects/7
+- [ ] [Snapcraft stable for Ubunto store](https://github.com/JabRef/jabref/issues/5417)
 - [ ] JabCon 2020
 - [ ] Organize online hackathon -- https://www.guaana.com/
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
