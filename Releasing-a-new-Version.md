@@ -48,6 +48,10 @@
 
      Reason: we need to have an always increasing build number
 
+7. `snapcraft.yml`:
+
+  - `grade: stable`
+
 8. Create a release commit
 
     - `git commit -m "Release v5.1"`
@@ -68,8 +72,12 @@
 
 ## Release to Ubuntu Store
 
-1. GitHub actions build the `snap` file.
-2. Go to <https://dashboard.snapcraft.io/dev/snaps/7999/> and release the master branch version.
+1. Checkout new branch `snapcraft` from the tag
+2. Push this branch
+3. GitHub actions build the `snap` file.
+4. Go to <https://dashboard.snapcraft.io/dev/snaps/7999/> and release the build version to `beta`.
+5. On Ubuntu `snap install --beta jabref`
+6. Test whether JabRef shows the right version
 
 ## Prepare for next version
 
@@ -91,12 +99,13 @@
 
       ```
 
-      <s>The 50 empty lines are required to cause conflicts for pull requests not being merged before the release, but affecting the CHANGELOG.</s> No empty lines are possible any more as the diff algorithm is very smart
-
     - At the very end of the file:  
       `[Unreleased]: https://github.com/JabRef/jabref/compare/v5.1...HEAD`
 
 2. After a stable release, set `pre-release-weight` in `GitVersion.yml` back to `0`.
+2. `snapcraft.yml`:
+
+  - `grade: devel`
 3. Commit the changes for the new dev cycle  
 
     - `git commit -m "Show development information"`  
