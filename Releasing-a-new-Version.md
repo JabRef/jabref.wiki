@@ -18,7 +18,6 @@
     - ̀`./combine_journal_lists.py ../jabref/src/main/resources/journals/journalList.csv journals/*.csv`
 
 2. Update `external-libraries.txt`
-
 3. Update `AUTHORS` file
 
     - `scripts/generate-authors.sh`
@@ -34,7 +33,6 @@
       `[5.1]: https://github.com/JabRef/jabref/compare/v5.0...v5.1`
 
 5. Push these changes to trigger a [Citation Style Update](https://github.com/JabRef/jabref/blob/master/.github/workflows/refresh-csl-subtrees.yml). Wait whether the master branch gets updated.
-
 6. `GitVersion.yml`:
 
    - No changes required except if there have been alpha / beta releases, or this release is a pre-release.
@@ -48,7 +46,7 @@
 
      Reason: we need to have an always increasing build number
 
-7. `snapcraft.yml`:
+7. `snapcraft.yml`. Check that `grade` is `stable` (should be)
 
   - `grade: stable`
 
@@ -75,7 +73,7 @@
 1. Checkout new branch `snapcraft` from the tag
 2. Push this branch
 3. GitHub actions build the `snap` file.
-4. Go to <https://dashboard.snapcraft.io/dev/snaps/7999/> and release the build version to `beta`.
+4. @koppor: Go to <https://dashboard.snapcraft.io/dev/snaps/7999/> and release the build version to `beta`.
 5. On Ubuntu `snap install --beta jabref`
 6. Test whether JabRef shows the right version
 
@@ -103,9 +101,6 @@
       `[Unreleased]: https://github.com/JabRef/jabref/compare/v5.1...HEAD`
 
 2. After a stable release, set `pre-release-weight` in `GitVersion.yml` back to `0`.
-2. `snapcraft.yml`:
-
-  - `grade: devel`
 3. Commit the changes for the new dev cycle  
 
     - `git commit -m "Show development information"`  
