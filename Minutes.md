@@ -8,7 +8,7 @@
 - [ ] Status of features: https://github.com/JabRef/jabref/projects/7
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
 
-## 2020-03-31, 8oo
+### 2020-04-14, 8oo
 
 - [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3Adevcall
 - [ ] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3Adevcall
@@ -16,11 +16,20 @@
 - [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
 - [ ] Status of features: https://github.com/JabRef/jabref/projects/7
-- [ ] Should we really link the pull requests in the CHANGELOG.md? Isn't referencing fixed issues enough?
-- [ ] [Snapcraft stable for Ubuntu store](https://github.com/JabRef/jabref/issues/5417)
-- [ ] JabCon 2020
-- [ ] Organize online hackathon -- https://www.guaana.com/
+- [ ] JabCon 2020 - date range: 29.8. to 5.9.
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
+## 2020-03-31, 8oo
+
+- [x] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3Adevcall
+- [x] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3Adevcall
+- [x] Status of PRS: https://github.com/JabRef/jabref/pulls
+- [x] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
+- [x] Status of bugs: https://github.com/JabRef/jabref/projects/5
+- [x] Status of features: https://github.com/JabRef/jabref/projects/7
+- [x] Should we really link the pull requests in the CHANGELOG.md? Isn't referencing fixed issues enough? --> Refined heading of CHANGELOG.md; PR is only linked if no issue is availabe and it is a feature.
+- [x] [Snapcraft stable for Ubuntu store](https://github.com/JabRef/jabref/issues/5417)
+- [x] Organize online hackathon -- https://www.guaana.com/ --> currently no resources available
 
 ## 2020-03-17, 8oo
 
