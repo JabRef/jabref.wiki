@@ -1,4 +1,4 @@
-### Topics discussed in each telephone conference
+## Topics discussed in each telephone conference
 
 - [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3Adevcall
 - [ ] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3Adevcall
@@ -8,7 +8,7 @@
 - [ ] Status of features: https://github.com/JabRef/jabref/projects/7
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
 
-### 2020-04-14, 8oo
+## 2020-04-14, 8oo
 
 - [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3Adevcall
 - [ ] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3Adevcall
