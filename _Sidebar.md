@@ -5,7 +5,7 @@
     - [[Minutes]]
     - [[JabRef in the Media]]
 - Development
-    - [[Setting up the workspace | https://devdocs.jabref.org/guidelines-for-setting-up-a-local-workspace/]]
+    - [[Setting up the workspace | https://devdocs.jabref.org/getting-into-the-code/guidelines-for-setting-up-a-local-workspace]]
     - [[Code Howtos | https://devdocs.jabref.org/code-howtos]]
     - [[Integrating new translations from Crowdin]]
     - [[Using JavaFX | https://devdocs.jabref.org/javafx]]
