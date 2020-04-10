@@ -9,6 +9,12 @@
 - [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
 
+## September 2020
+
+- [Hacktoberfest](https://hacktoberfest.digitalocean.com/) preparation
+  - Label issues with `hacktoberfest`
+  - Think of own JabRef hacktoberfest
+
 ## 2020-04-14, 8oo
 
 - [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3Adevcall
