@@ -1,7 +1,7 @@
 ## Topics discussed in each telephone conference
 
-- [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3Adevcall
-- [ ] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3Adevcall
+- [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3A%22s%3A+devcall%22+
+- [ ] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22s%3A+devcall%22+
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
 - [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
@@ -15,17 +15,24 @@
   - Label issues with `hacktoberfest`
   - Think of own JabRef hacktoberfest
 
-## 2020-04-14, 8oo
+## 2020-04-28, 8oo
 
-- [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3Adevcall
-- [ ] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3Adevcall
+- [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3A%22s%3A+devcall%22+
+- [ ] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22s%3A+devcall%22+
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
 - [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
 - [ ] Status of features: https://github.com/JabRef/jabref/projects/7
 - [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
-- [ ] JabCon 2020 - date range: 29.8. to 5.9.
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
+## 2020-04-14, 8oo
+
+- [x] WTF: What means "s: " before our dev call label? We are in line with other projects (@tobi: https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63). "s: " means status. Overall, this means that we group the mass of our labels to get a better overview. @koppor will create an overview page explaining the labels.
+- [x] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3A%22s%3A+devcall%22+
+- [x] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Aopen+is%3Apr+label%3A%22s%3A+devcall%22
+- [x] Status of PRS: https://github.com/JabRef/jabref/pulls
+- [x] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
 
 ## 2020-03-31, 8oo
 
