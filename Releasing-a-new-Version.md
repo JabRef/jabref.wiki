@@ -101,6 +101,7 @@
       `[Unreleased]: https://github.com/JabRef/jabref/compare/v5.1...HEAD`
 
 2. After a stable release, set `pre-release-weight` in `GitVersion.yml` back to `0`.
+2. Modify the URL of the JabRef archive the Snapcraft workflow downloads.
 3. Commit the changes for the new dev cycle  
 
     - `git commit -m "Show development information"`  
