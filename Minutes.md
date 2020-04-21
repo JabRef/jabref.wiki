@@ -1,7 +1,7 @@
 ## Topics discussed in each telephone conference
 
-- [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3A%22s%3A+devcall%22+
-- [ ] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22s%3A+devcall%22+
+- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A"status%3A+devcall">
+- [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A"status%3A+devcall">
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
 - [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
@@ -17,8 +17,9 @@
 
 ## 2020-04-28, 8oo
 
-- [ ] Devcall issues: https://github.com/JabRef/jabref/issues?q=label%3A%22s%3A+devcall%22+
-- [ ] Devcall PRS: https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22s%3A+devcall%22+
+- [ ] Mob session for JabRef e.V.
+- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A"status%3A+devcall">
+- [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A"status%3A+devcall">
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
 - [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
