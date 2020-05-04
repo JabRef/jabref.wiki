@@ -15,9 +15,8 @@
   - Label issues with `hacktoberfest`
   - Think of own JabRef hacktoberfest
 
-## 2020-04-28, 8oo
+## 2020-05-12, 8:00 to 9:00
 
-- [ ] Mob session for JabRef e.V.
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A"status%3A+devcall">
 - [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A"status%3A+devcall">
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
@@ -26,6 +25,17 @@
 - [ ] Status of features: https://github.com/JabRef/jabref/projects/7
 - [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
+## 2020-04-28, 8oo
+
+- [x] Mob session for JabRef e.V. --> postponed until next call; aim: prepared until JabCon to enable starting the e.V. right-away
+- [x] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
+- all other business
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A"status%3A+devcall">
+- [x] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A"status%3A+devcall">
+- [x] Status of PRS: https://github.com/JabRef/jabref/pulls
+      - Discussion about the lifecycle of a PR: Should draft PRs indicate, that a PR is in active development by the author, an open PR, that a PR is ready for review, and 'Changes requested' should describes itself? What is the future of the label "ready for review"?
+      - Discussion about how to keep first time contributors motivated: should we ask them to refactor 'nitpicks' or should we change them ourself? -> Suggestion: fix small issues ourself (if they are not too common)
 
 ## 2020-04-14, 8oo
 
