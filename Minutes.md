@@ -19,6 +19,7 @@
 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A"status%3A+devcall">
 - [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A"status%3A+devcall">
+- [ ] Pay someone (e.g. [Johan Vos](https://github.com/johanvos)) to fix https://bugs.openjdk.java.net/browse/JDK-8089514
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
 - [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
