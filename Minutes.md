@@ -1,6 +1,6 @@
 ## Topics discussed in each telephone conference
 
-- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A"status%3A+devcall">
+- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A"status%3A+devcall">
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
 - [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
