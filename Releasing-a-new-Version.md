@@ -60,6 +60,7 @@
 2. `git push origin v5.1` - to push the newly created tag
 3. Add an empty line to `deployment.yml`. This is required for GitVersion to include the version correctly.
    The release build will run with that information! Therefore, we do NOT alter any file included in the release build.
+   UPDATE 5/12/2020: With https://github.com/GitTools/GitVersion/issues/1994 being fixed now, step 3+4 might no longer be necessary.
 4. `git push origin` - to push the `master` branch -- an updated master branch is important for the build of the release to succeed.
 5. Wait the build to complete. DO NOT UPDATE THE `master` BRANCH.
 6. Download binaries from GitHub Actions.
