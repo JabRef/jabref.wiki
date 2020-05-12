@@ -15,17 +15,25 @@
   - Label issues with `hacktoberfest`
   - Think of own JabRef hacktoberfest
 
-## 2020-05-12, 8:00 to 9:00
+## 2020-05-26, 8oo
 
-- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A"status%3A+devcall">
+- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A"status%3A+devcall">
-- [ ] Pay someone (e.g. [Johan Vos](https://github.com/johanvos)) to fix https://bugs.openjdk.java.net/browse/JDK-8089514
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
 - [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
 - [ ] Status of features: https://github.com/JabRef/jabref/projects/7
 - [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
+## 2020-05-12, 8:00 to 9:00
+
+- [x] Reminder: Blocker: JabCon 2020-08-30 to 2020-09-05
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A"status%3A+devcall">
+- [x] Pay someone (e.g. [Johan Vos](https://github.com/johanvos)) to fix https://bugs.openjdk.java.net/browse/JDK-8089514
+- [x] Status of PRS: https://github.com/JabRef/jabref/pulls
+- [x] Rule for reviewing: We fix our nitpicks at the end and comment it.
 
 ## 2020-04-28, 8oo
 
