@@ -17,6 +17,8 @@
 
 ## 2020-05-26, 8oo
 
+- [ ] Github Sponsors and https://numfocus.org/projects-overview
+- [ ] Verein
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A"status%3A+devcall">
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
