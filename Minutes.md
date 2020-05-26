@@ -1,9 +1,9 @@
 ## Topics discussed in each telephone conference
 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
-- [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A"status%3A+devcall">
+- [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
-- [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
+- [ ] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
 - [ ] Status of features: https://github.com/JabRef/jabref/projects/7
 - [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
@@ -15,18 +15,27 @@
   - Label issues with `hacktoberfest`
   - Think of own JabRef hacktoberfest
 
-## 2020-05-26, 8oo
+## 2020-06-09, 8oo
 
-- [ ] Github Sponsors and https://numfocus.org/projects-overview
-- [ ] Verein
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
-- [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A"status%3A+devcall">
+- [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
-- [ ] Status of "old Waiting for feedback" issues: https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Awaiting-for-feedback
+- [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
+- [ ] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
 - [ ] Status of features: https://github.com/JabRef/jabref/projects/7
-- [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
+## 2020-05-26, 8oo
+
+- [x] Screenshots for homepage (good features) --> call for action
+- [x] Github Sponsors --> Verein
+- [x] https://numfocus.org/projects-overview
+- [x] Verein
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+  - "citation key" versus "BibTeX key" --> 43 files. Yes, we change!
+- [x] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status of PRS: https://github.com/JabRef/jabref/pulls
 
 ## 2020-05-12, 8:00 to 9:00
 
