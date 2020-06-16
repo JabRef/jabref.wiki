@@ -11,14 +11,20 @@
 
 ## September 2020
 
+
 - [Hacktoberfest](https://hacktoberfest.digitalocean.com/) preparation
   - Label issues with `hacktoberfest`
   - Think of own JabRef hacktoberfest
+
+## JabCon 2020: 2020-08-30 to 2020-09-05
+
+- a week for JabRef
 
 ## 2020-06-23, 8oo
 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [ ] Replace `master` by `main` - see https://tools.ietf.org/id/draft-knodel-terminology-00.html
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
 - [ ] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
