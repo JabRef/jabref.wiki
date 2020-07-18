@@ -22,6 +22,8 @@
 
 ## 2020-07-21, 8oo
 
+- [ ] Handling of PRs
+- [ ] Should we use stale bot?
 - [ ] JabCon 2020
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
