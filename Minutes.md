@@ -16,23 +16,18 @@
   - Label issues with `hacktoberfest`
   - Think of own JabRef hacktoberfest
 
-## JabCon 2020: 2020-08-30 to 2020-09-05
+## JabCon 2020: 2020-09-01 to 2020-09-02
 
-- a week for JabRef
+- two days for JabRef
 
 ## 2020-07-21, 8oo
 
-- [ ] Handling of PRs
-- [ ] Should we use stale bot?
-- [ ] JabCon 2020
-- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
-- [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
-- [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
-- [ ] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
-- [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
-- [ ] Status of features: https://github.com/JabRef/jabref/projects/7
-- [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
-- [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+- [x] JabCon 2020 for core devs: 2020-08-31 to 2020-09-03
+- [x] Handling of PRs
+- [x] Should we use stale bot for issues?
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20 --> we try to release 5.1 before JabCon and v5.2 after JabCon.
 
 ## 2020-07-07, 8oo
 
