@@ -9,11 +9,14 @@
 - [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
 
+## April 2021
+
+- [Google Season of Docs](https://developers.google.com/season-of-docs/docs/admin-guide) application
+
 ## September 2020
 
-
 - [Hacktoberfest](https://hacktoberfest.digitalocean.com/) preparation
-  - Label issues with `hacktoberfest`
+  - Label issues with `hacktoberfest` ?
   - Think of own JabRef hacktoberfest
 
 ## JabCon 2020: 2020-09-01 to 2020-09-02
