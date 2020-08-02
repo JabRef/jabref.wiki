@@ -20,6 +20,9 @@
 
 - two days for JabRef
 
+## 2020-08-10, 8oo
+- [ ] Do we really want to have JabRef as a registered trademark?
+
 ## 2020-07-21, 8oo
 
 - [x] JabCon 2020 for core devs: 2020-08-31 to 2020-09-03
