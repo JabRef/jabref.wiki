@@ -23,8 +23,22 @@
 
 - two days for JabRef
 
-## 2020-08-10, 8oo
-- [ ] Do we really want to have JabRef as a registered trademark?
+## 2020-08-18, 8oo
+
+- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
+- [ ] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+- [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
+- [ ] Status of features: https://github.com/JabRef/jabref/projects/7
+- [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
+- [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
+## 2020-08-04, 8oo
+
+- [x] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20. We had to move some issues to v5.2 to have a change to release v5.1 before JabCon
+- [x] JabCon 2020
+- [x] Do we really want to have JabRef as a registered trademark? -> Yes, the upcoming JabRef e.V. will protect the name
 
 ## 2020-07-21, 8oo
 
