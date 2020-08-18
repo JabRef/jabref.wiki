@@ -19,11 +19,7 @@
   - Label issues with `hacktoberfest` ?
   - Think of own JabRef hacktoberfest
 
-## JabCon 2020: 2020-09-01 to 2020-09-02
-
-- two days for JabRef
-
-## 2020-08-18, 8oo
+## 2020-09-15, 8oo
 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
@@ -33,6 +29,18 @@
 - [ ] Status of features: https://github.com/JabRef/jabref/projects/7
 - [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
+## JabCon 2020: 2020-09-01 to 2020-09-02
+
+- two days for JabRef
+
+## 2020-08-18, 8oo
+
+- [x] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] JabCon preparations
+- [x] Status of PRS: https://github.com/JabRef/jabref/pulls
 
 ## 2020-08-04, 8oo
 
