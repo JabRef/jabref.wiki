@@ -6,7 +6,7 @@ Feel free to add something. We are open to suggestions for including tools in ou
 ## Print Articles
 
 - http://www.heise.de/ct/ausgabe/2016-1-Einfache-Wege-zu-einer-persoenlichen-BibTeX-Literaturdatenbank-3045068.html (German only)
-
+- https://www.heise.de/select/ct/2020/17/2019507441431204749 (German article in c't magazin about JabRef 5.0)
 ## Online Reviews/Listings
 
 - http://alternativeto.net/software/jabref/
