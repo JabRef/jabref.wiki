@@ -17,8 +17,8 @@
     - `git pull`
     - ̀`./combine_journal_lists.py ../jabref/src/main/resources/journals/journalList.csv journals/*.csv`
 
-2. Update `external-libraries.txt`
-3. Update `AUTHORS` file
+2. Update `external-libraries.md`. Howto inside.
+3. Update `AUTHORS` file (should not be necessary any more as we nag at a PR in case authors are added)
 
     - `scripts/generate-authors.sh`
     - Commit changes and update `.mailmap` if necessary.
@@ -28,11 +28,11 @@
 
 4. `CHANGELOG.md`
 
-    - Change version from `[Unreleased]` to `[5.1] – 2020-08-25`.
+    - Change version from `[Unreleased]` to `[5.2] – 2020-10-03`.
     - At the very end of the file:  
-      `[5.1]: https://github.com/JabRef/jabref/compare/v5.0...v5.1`
+      `[5.2]: https://github.com/JabRef/jabref/compare/v5.1...v5.2`
 
-5. Push these changes to trigger a [Citation Style Update](https://github.com/JabRef/jabref/blob/master/.github/workflows/refresh-csl-subtrees.yml). Wait whether the master branch gets updated.
+5. Push these changes to trigger a [Citation Style Update](https://github.com/JabRef/jabref/blob/master/.github/workflows/refresh-csl-subtrees.yml). Wait whether the master branch gets updated. Do a `git pull`.
 6. `GitVersion.yml`:
 
    - No changes required except if there have been alpha / beta releases, or this release is a pre-release.
@@ -46,7 +46,7 @@
 
      Reason: we need to have an always increasing build number
 
-7. `snapcraft.yml`. Check that `grade` is `stable` (should be)
+7. `snap/snapcraft.yml`. Check that `grade` is `stable` (should be)
 
   - `grade: stable`
 
@@ -58,9 +58,10 @@
 
 1. `git tag v5.1`
 2. `git push origin v5.1` - to push the newly created tag
-3. Add an empty line to `deployment.yml`. This is required for GitVersion to include the version correctly.
+3. (Do not do, because a wrong version number is generated) Add an empty line to `deployment.yml`. This is required for GitVersion to include the version correctly.
    The release build will run with that information! Therefore, we do NOT alter any file included in the release build.
-   UPDATE 5/12/2020: With https://github.com/GitTools/GitVersion/issues/1994 being fixed now, step 3+4 might no longer be necessary.
+   UPDATE 5/12/2020: With https://github.com/GitTools/GitVersion/issues/1994 being fixed now, step 3 might no longer be necessary.
+   Step 4 is still necessary, because when GitHub runs GitVersion, the tag has to be present
 4. `git push origin` - to push the `master` branch -- an updated master branch is important for the build of the release to succeed.
 5. Wait the build to complete. DO NOT UPDATE THE `master` BRANCH.
 6. Download binaries from GitHub Actions.
