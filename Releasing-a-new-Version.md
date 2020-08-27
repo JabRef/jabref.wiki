@@ -58,7 +58,7 @@
 
 1. `git tag v5.1`
 2. `git push origin v5.1` - to push the newly created tag
-3. (Do not do, because a wrong version number is generated) Add an empty line to `deployment.yml`. This is required for GitVersion to include the version correctly.
+3. (**Do not do, because a wrong version number is generated then**) Add an empty line to `deployment.yml`. This is required for GitVersion to include the version correctly.
    The release build will run with that information! Therefore, we do NOT alter any file included in the release build.
    UPDATE 5/12/2020: With https://github.com/GitTools/GitVersion/issues/1994 being fixed now, step 3 might no longer be necessary.
    Step 4 is still necessary, because when GitHub runs GitVersion, the tag has to be present
@@ -106,10 +106,9 @@
 2. Modify the URL of the JabRef archive the Snapcraft workflow downloads.
 3. Commit the changes for the new dev cycle  
 
-    - `git commit -m "Show development information"`  
+    - git commit with message: `Show development information\n\n+semver: minor`
+      - `+semver: minor` to increase the version number
     - `git push origin master`  
-
-4. Add a commit which contains the following description: `+semver: minor ` to increase the version number
 
 ## Publish Binaries
 
@@ -117,7 +116,7 @@
 
     - It is very important to do that **BEFORE** GitHub, because of the auto update feature.
     - Use tools/wget
-      - point to the binaries at the build artifacts of CircleCI (the ones at https://builds.jabref.org/ also work)
+      - point to the binaries at the build artifacts of GitHub (the ones at https://builds.jabref.org/ also work)
       - After the upload: adjust them under "files".
     - (currently not working) Semi-automatic upload (see Tools - JSON on FossHub)
       - adapt `upload-to-fosshub.json`
@@ -126,7 +125,7 @@
       - For each file:
         - "Add File"
         - Type: Select fitting type. E.g., "Windows Installer (32 bit)"
-        - Version: `v3.4`
+        - Version: `v5.1`
         - Drag file
 
 2. GitHub  
