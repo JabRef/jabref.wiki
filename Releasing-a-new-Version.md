@@ -75,7 +75,9 @@
 1. Checkout new branch `snapcraft` from the tag
 2. Push this branch
 3. GitHub actions build the `snap` file.
-4. @koppor: Go to <https://dashboard.snapcraft.io/dev/snaps/7999/> and release the build version to `beta`.
+4. @koppor:
+  - Go to <https://snapcraft.io/jabref/releases> and release the build version to `beta`.
+  - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
 5. On Ubuntu `snap install --beta jabref`
 6. Test whether JabRef shows the right version
 
