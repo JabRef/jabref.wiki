@@ -7,7 +7,7 @@
 - Development
     - [[Setting up the workspace | https://devdocs.jabref.org/getting-into-the-code/guidelines-for-setting-up-a-local-workspace]]
     - [[Code Howtos | https://devdocs.jabref.org/code-howtos]]
-    - [[Integrating new translations from Crowdin]]
+    - [[Integrating new translations from Crowdin |  https://docs.jabref.org/faqcontributing/how-to-translate-the-ui]]
     - [[Using JavaFX | https://devdocs.jabref.org/javafx]]
     - [[Creating Custom Icons | https://devdocs.jabref.org/custom-svg-icons]]
 - Release
