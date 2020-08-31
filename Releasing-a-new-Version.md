@@ -110,6 +110,7 @@
 
     - git commit with message: `Show development information\n\n+semver: minor`
       - `+semver: minor` to increase the version number
+      - The commit must not be empty (otherwise no build is triggered)
     - `git push origin master`  
 
 ## Publish Binaries
