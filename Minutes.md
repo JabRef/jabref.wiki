@@ -13,6 +13,11 @@
 
 - [Google Season of Docs](https://developers.google.com/season-of-docs/docs/admin-guide) application
 
+## October 2020
+
+- Planning of release
+- Planning of next quaterly release (January?)
+
 ## September 2020
 
 - [Hacktoberfest](https://hacktoberfest.digitalocean.com/) preparation
