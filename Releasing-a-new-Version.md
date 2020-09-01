@@ -81,38 +81,6 @@
 5. On Ubuntu `snap install --beta jabref`
 6. Test whether JabRef shows the right version
 
-## Prepare for next version
-
-1. `CHANGELOG.md`
-
-    - At the beginning of the file:
-
-      ```md
-      ## [Unreleased]
-     
-      ### Added
-
-      ### Changed
-
-      ### Fixed
-
-      ### Removed
-
-
-      ```
-
-    - At the very end of the file:  
-      `[Unreleased]: https://github.com/JabRef/jabref/compare/v5.1...HEAD`
-
-2. After a stable release, set `pre-release-weight` in `GitVersion.yml` back to `0`.
-2. Modify the URL of the JabRef archive the Snapcraft workflow downloads.
-3. Commit the changes for the new dev cycle  
-
-    - git commit with message: `Show development information\n\n+semver: minor`
-      - `+semver: minor` to increase the version number
-      - The commit must not be empty (otherwise no build is triggered)
-    - `git push origin master`  
-
 ## Publish Binaries
 
 1. FossHub (via developer account)
@@ -141,6 +109,38 @@
    - Create a new yml in https://github.com/microsoft/winget-pkgs/tree/master/manifests/JabRef/JabRef
    - Use [sha256sum](http://manpages.ubuntu.com/manpages/bionic/de/man1/sha256sum.1.html) to calculate the checksum
    - See https://github.com/microsoft/winget-pkgs/pull/505 for an example
+
+## Prepare for next version
+
+1. `CHANGELOG.md`
+
+    - At the beginning of the file:
+
+      ```md
+      ## [Unreleased]
+     
+      ### Added
+
+      ### Changed
+
+      ### Fixed
+
+      ### Removed
+
+
+      ```
+
+    - At the very end of the file:  
+      `[Unreleased]: https://github.com/JabRef/jabref/compare/v5.1...HEAD`
+
+2. After a stable release, set `pre-release-weight` in `GitVersion.yml` back to `0`.
+3. Commit the changes for the new dev cycle  
+
+    - git commit with message: `Show development information\n\n+semver: minor`
+      - `+semver: minor` to increase the version number
+      - The commit must not be empty (otherwise no build is triggered)
+    - `git push origin master`
+4. Remove old binaries at `/var/www/builds.jabref.org/www/master` and `/var/www/builds.jabref.org/www/nightly`
 
 ## Spread the word
 
