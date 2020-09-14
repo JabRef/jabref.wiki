@@ -26,6 +26,7 @@
 
 ## 2020-09-15, 8oo
 
+- [ ] JabRef NPO status 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
