@@ -1,41 +1,59 @@
-## Topics discussed in each telephone conference
+## Topics discussed in each dev call
 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
-- [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
+- [ ] Status of PRS: <https://github.com/JabRef/jabref/pulls>
 - [ ] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
-- [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
-- [ ] Status of features: https://github.com/JabRef/jabref/projects/7
-- [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
+- [ ] Status of <https://github.com/JabRef/jabref/labels/external%20files>
+- [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+- [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
+- [ ] Status and main topic for next release. This time v5.2: https://github.com/JabRef/jabref/milestone/21
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
 
 ## April 2021
 
 - [Google Season of Docs](https://developers.google.com/season-of-docs/docs/admin-guide) application
 
-## October 2020
+## January 2021
 
-- Planning of release
-- Planning of next quaterly release (January?)
+- Planning of this quaterly release
+- Planning of next quaterly release (April?)
 
-## September 2020
+## 2020-09-29, 8oo
 
-- [Hacktoberfest](https://hacktoberfest.digitalocean.com/) preparation
-  - Label issues with `hacktoberfest` ?
-  - Think of own JabRef hacktoberfest
+- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [ ] Status of PRS: <https://github.com/JabRef/jabref/pulls>
+- [ ] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+- [ ] Status of <https://github.com/JabRef/jabref/labels/external%20files>
+- [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+- [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
+- [ ] Status and main topic for next release. This time v5.2: https://github.com/JabRef/jabref/milestone/21
+- [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
 
 ## 2020-09-15, 8oo
 
-- [ ] JabRef NPO status 
-- [ ] Review JabCon 2020
-- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
-- [ ] Devcall PRS: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
-- [ ] Status of PRS: https://github.com/JabRef/jabref/pulls
-- [ ] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
-- [ ] Status of bugs: https://github.com/JabRef/jabref/projects/5
-- [ ] Status of features: https://github.com/JabRef/jabref/projects/7
-- [ ] Status and main topic for next release. This time v5.1: https://github.com/JabRef/jabref/milestone/20
-- [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+- Take failing tests seriously
+  - master may never have failing tests
+  - Fix it in the PR
+  - If not possible to fix, add `@Ignore` and add an Issue referencing the test
+- [x] JabRef NPO status 
+- [x] Review JabCon 2020
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status of PRs: https://github.com/JabRef/jabref/pulls
+- [x] [Hacktoberfest](https://hacktoberfest.digitalocean.com/ ) preparation
+  - Label issues with `hacktoberfest` ? --> only personal interest, not a high effort spent (due to experiences with last year's hacktoberfest)
+  - Not an own JabRef hacktoberfest
+- [x] @koppor sets up <https://www.systemtestportal.org/> to enable structured tests before a release
+  - external file opening
+  - drag'n'drop
+  - copy and paste: mac, linux, windows
+  - Fetcher (Medline)
+  - (more issues repeatedly reported by users)
+- [x] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+- [x] Status and main topic for next release. This time v5.2: https://github.com/JabRef/jabref/milestone/21
+- [x] Candidates for university projects: <https://github.com/JabRef/jabref/projects/9>
 
 ## JabCon 2020: 2020-09-01 to 2020-09-02
 
@@ -1084,8 +1102,5 @@
 
 # Discussions for Leisure Time
 
-- [ ] Status of [beginner](https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3Abeginner) issues: Are there enough issues open?
-- [ ] Can some [on-hold issues](https://github.com/JabRef/jabref/issues?utf8=%E2%9C%93&q=label%3Aon-hold+) opened again?
-- [ ] Preferences: Structure and Necessity
-- [ ] Use nullity annotations from IntelliJ IDEA to have less annoying NPE bug reports. IDEA can automatically set @NotNull and @Nullable annotations throughout the code and then analyse the code to see any violations of the contracts. Downside: adding dependency to IntelliJ annotations...
+- [ ] Use nullity annotations from IntelliJ IDEA to have less annoying NPE bug reports. IDEA can automatically set @NotNull and @Nullable annotations throughout the code and then analyse the code to see any violations of the contracts. Downside: adding dependency to IntelliJ annotations... --> https://github.com/soc/annotation
 - [ ] XMPUtil.main -> CLI strategy (see [#266](https://github.com/JabRef/jabref/pull/266)). Currently, we JabRefMain exposes a CLI interface and also is able to start the GUI. Options: 1) ignore XMPUtil, 2) add XMPUtil as a `jabref xmputil PARAMS` cli option as part of existing cli interface, 3) create a separate jabref-xmputil.jar which is also shipped that has this class as a main class. 
