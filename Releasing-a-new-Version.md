@@ -80,6 +80,7 @@
   - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
 5. On Ubuntu `snap install --beta jabref`
 6. Test whether JabRef shows the right version
+7. Update the download url for the new dev versions in the [snap/snapcraft.yml](https://github.com/JabRef/jabref/blob/master/snap/snapcraft.yaml)
 
 ## Publish Binaries
 
