@@ -3,7 +3,7 @@
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
-- [ ] Review [Kanban-Board for our tasks](https://github.com/JabRef/jabref/projects/11)
+- [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
   - [ ] Overall status
   - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
   - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
@@ -21,12 +21,12 @@
 - Planning of this quaterly release
 - Planning of next quaterly release (April?)
 
-## 2020-09-29, 8oo
+## 2020-10-13, 8oo
 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
-- [ ] Review [Kanban-Board for our tasks](https://github.com/JabRef/jabref/projects/11)
+- [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
   - [ ] Overall status
   - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
   - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
@@ -34,6 +34,11 @@
 - [ ] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Status and main topic for next release. This time v5.2: https://github.com/JabRef/jabref/milestone/21
 - [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+
+## 2020-09-29, 8oo
+
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 
 ## 2020-09-15, 8oo
 
