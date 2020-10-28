@@ -4,13 +4,15 @@
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 - [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
+  - [ ] Archive all done cards
   - [ ] Overall status
-  - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
   - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+    - [ ] Archive all done cards
   - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
-- [ ] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+    - [ ] Archive all done cards
 - [ ] Status and main topic for next release. This time v5.2: https://github.com/JabRef/jabref/milestone/21
-- [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+- [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+- [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
 
 ## April 2021
 
@@ -21,19 +23,38 @@
 - Planning of this quaterly release
 - Planning of next quaterly release (April?)
 
-## 2020-10-13, 8oo
+## 2020-11-10, 8oo
 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 - [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
+  - [ ] Archive all done cards
   - [ ] Overall status
-  - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
   - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+    - [ ] Archive all done cards
   - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
-- [ ] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+    - [ ] Archive all done cards
 - [ ] Status and main topic for next release. This time v5.2: https://github.com/JabRef/jabref/milestone/21
-- [ ] See ["Discussions for Leisure Time"](#discussions-for-leisure-time)
+- [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+- [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+
+## 2020-10-13, 8oo
+
+- [x] Archive old done cards
+  - https://github.com/JabRef/jabref/projects/11
+  - https://github.com/JabRef/jabref/projects/5
+  - https://github.com/JabRef/jabref/projects/7
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [x] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
+  - [x] Overall status
+  - [x] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+  - [x] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+  - [x] Status of features: <https://github.com/JabRef/jabref/projects/7>
+- [x] Status of "old Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+- [x] Status and main topic for next release. This time v5.2: https://github.com/JabRef/jabref/milestone/21
 
 ## 2020-09-29, 8oo
 
