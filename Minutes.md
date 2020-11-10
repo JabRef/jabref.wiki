@@ -23,9 +23,9 @@
 - Planning of this quaterly release
 - Planning of next quaterly release (April?)
 
-## 2020-11-10, 8oo
+## 2020-11-24, 8oo
 
-- [ ] GSOC 2021
+- [ ] Status GSOC application
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
@@ -39,6 +39,17 @@
 - [ ] Status and main topic for next release. This time v5.2: https://github.com/JabRef/jabref/milestone/21
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+
+
+## 2020-11-10, 8oo
+
+- [x] GSOC 2021
+  - Changes in the procedure: https://www.heise.de/news/Google-verkuendet-Aenderungen-fuer-den-Summer-of-Code-2021-4939890.html
+  - Application starts in January
+  - Proposed project: https://github.com/JabRef/jabref/issues/6904
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 
 ## 2020-10-13, 8oo
 
