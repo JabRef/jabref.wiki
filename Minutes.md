@@ -23,12 +23,13 @@
 - Planning of this quaterly release
 - Planning of next quaterly release (April?)
 
-## 2020-11-24, 8oo
+## 2020-11-23, 20oo
 
 - [ ] Status GSOC application
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [ ] https://github.com/JabRef/blog.jabref.org/pull/49/files
 - [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
   - [ ] Archive all done cards
   - [ ] Overall status
