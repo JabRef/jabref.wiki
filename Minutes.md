@@ -23,24 +23,24 @@
 - Planning of this quaterly release
 - Planning of next quaterly release (April?)
 
-## 2020-11-23, 20oo
+## 2020-12-07, 20oo
 
 - [ ] Status GSOC application
-- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
-- [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
-- [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
-- [ ] https://github.com/JabRef/blog.jabref.org/pull/49/files
-- [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
-  - [ ] Archive all done cards
-  - [ ] Overall status
-  - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
-    - [ ] Archive all done cards
-  - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
-    - [ ] Archive all done cards
-- [ ] Status and main topic for next release. This time v5.2: https://github.com/JabRef/jabref/milestone/21
-- [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
-- [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+  - deadline: 2021-01-29
+  - gsummerofcode@gmail.com
+  - Im googe Drive: GSoC 2021 application
 
+## 2020-11-23, 20oo
+
+- [x] Status GSOC application
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [x] https://github.com/JabRef/blog.jabref.org/pull/49/files
+- [x] Uni Basel
+- We need a stale bot
+  - > 180 Tage
+  - each year
 
 ## 2020-11-10, 8oo
 
