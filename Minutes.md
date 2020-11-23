@@ -10,7 +10,7 @@
     - [ ] Archive all done cards
   - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
     - [ ] Archive all done cards
-- [ ] Status and main topic for next release. This time v5.2: https://github.com/JabRef/jabref/milestone/21
+- [ ] Status and main topic for next release. This time v5.2: >https://github.com/JabRef/jabref/milestone/21>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
 
