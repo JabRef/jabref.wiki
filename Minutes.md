@@ -29,6 +29,8 @@
   - deadline: 2021-01-29
   - gsummerofcode@gmail.com
   - Im googe Drive: GSoC 2021 application
+- [ ] XmpBox Jakarta Bug Report to mailing list?
+- [ ] Modularity method too large java bug: What to do?
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
