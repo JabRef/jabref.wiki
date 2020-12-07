@@ -18,33 +18,40 @@
 
 - [Google Season of Docs](https://developers.google.com/season-of-docs/docs/admin-guide) application
 
-## January 2021
+## April 2021
 
 - Planning of this quaterly release
 - Planning of next quaterly release (April?)
 
-## 2020-12-07, 20oo
+## 2021-01-18, 20oo
 
 - [ ] Status GSOC application
   - deadline: 2021-01-29
   - gsummerofcode@gmail.com
   - Im googe Drive: GSoC 2021 application
-- [ ] XmpBox Jakarta Bug Report to mailing list?
-- [ ] Modularity method too large java bug: What to do?
-- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
-- [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
-- [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
-- [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
-  - [ ] Archive all done cards
-  - [ ] Overall status
-  - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
-    - [ ] Archive all done cards
-  - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
-    - [ ] Archive all done cards
-- [ ] Status and main topic for next release. This time v5.2: >https://github.com/JabRef/jabref/milestone/21>
-- [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
-- [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+- [ ] Planning of this quaterly release
+- [ ] Planning of next quaterly release (April?)
 
+## 2021-01-04, 20oo
+
+## 2020-12-21, 20oo
+
+- [ ] Checkup application insights
+
+## 2020-12-07, 20oo
+
+- [x] Status GSOC application
+  - deadline: 2021-01-29
+  - gsummerofcode@gmail.com
+  - Im googe Drive: GSoC 2021 application
+- [x] XmpBox Jakarta Bug Report to mailing list?
+  - javax
+  - @koppor together with @siedlerchr makes a bug report
+- [x] Modularity method too large java bug: What to do?
+  - See https://twitter.com/koppor/status/1333095749899390980?s=20 --> https://bugs.openjdk.java.net/browse/JDK-8240567
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status and main topic for next release. This time v5.2: >https://github.com/JabRef/jabref/milestone/21>
 
 ## 2020-11-23, 20oo
 
