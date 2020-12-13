@@ -40,6 +40,9 @@
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [ ] Should we enable GitHub discussions?
+  - https://github.blog/changelog/2020-12-08-github-discussions-now-available-as-a-public-beta/
+  - Example discussion: https://github.com/githubevents/universe2020/discussions
 - [ ] Checkup application insights
   - What's the status of a howto?
 - [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
