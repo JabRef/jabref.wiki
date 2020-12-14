@@ -54,6 +54,7 @@
     - [ ] Archive all done cards
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+- JabRef will be 20 years old on November, 29 2003 - any thoughts for a three-year celebration?
 
 ## 2020-12-07, 20oo
 
