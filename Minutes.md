@@ -10,7 +10,7 @@
     - [ ] Archive all done cards
   - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
     - [ ] Archive all done cards
-- [ ] Status and main topic for next release. This time v5.2: <https://github.com/JabRef/jabref/milestone/21>
+- [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
 
@@ -36,7 +36,8 @@
 
 ## 2020-12-28, 16oo
 
-- [ ] Status and main topic for next release. This time v5.2: <https://github.com/JabRef/jabref/milestone/21>
+- [ ] Status of release announcement of v5.2
+- [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
