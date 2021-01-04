@@ -17,22 +17,11 @@
 ## April 2021
 
 - [Google Season of Docs](https://developers.google.com/season-of-docs/docs/admin-guide) application
-
-## April 2021
-
 - Planning of this quaterly release
 - Planning of next quaterly release (April?)
+- JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
 
 ## 2021-01-18, 20oo
-
-- [ ] Status GSOC application
-  - deadline: 2021-01-29
-  - gsummerofcode@gmail.com
-  - Im googe Drive: GSoC 2021 application
-- [ ] Planning of this quaterly release
-- [ ] Planning of next quaterly release (April?)
-
-## 2021-01-04, 20oo
 
 - [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
@@ -41,6 +30,12 @@
 - [ ] Should we enable GitHub discussions?
   - https://github.blog/changelog/2020-12-08-github-discussions-now-available-as-a-public-beta/
   - Example discussion: https://github.com/githubevents/universe2020/discussions
+- [ ] Status GSOC application
+  - deadline: 2021-01-29
+  - gsummerofcode@gmail.com
+  - Im googe Drive: GSoC 2021 application
+- [ ] Planning of this quaterly release
+- [ ] Planning of next quaterly release (April?)
 - [ ] Checkup application insights
   - What's the status of a howto?
 - [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
@@ -52,7 +47,13 @@
     - [ ] Archive all done cards
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
-- JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration?
+
+## 2021-01-04, 20oo
+
+- [x] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 
 ## 2020-12-28, 16oo
 
