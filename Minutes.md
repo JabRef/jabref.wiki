@@ -34,6 +34,7 @@
   - deadline: 2021-01-29
   - gsummerofcode@gmail.com
   - Im googe Drive: GSoC 2021 application
+- [ ] Should we pay UX experts to design the next iteration of the entry editor (e.g. via https://www.fiverr.com/categories/graphics-design/web-plus-mobile-design)?
 - [ ] Planning of this quaterly release
 - [ ] Planning of next quaterly release (April?)
 - [ ] Checkup application insights
