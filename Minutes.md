@@ -61,7 +61,10 @@
 - [x] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 - [x] Should we enable GitHub discussions?
   - https://github.blog/changelog/2020-12-08-github-discussions-now-available-as-a-public-beta/
-  - Example discussion: https://github.com/githubevents/universe2020/discussions and https://github.com/MiKTeX/miktex/discussions
+  - Example discussions:
+    - https://github.com/githubevents/universe2020/discussions
+    - https://github.com/MiKTeX/miktex/discussions
+    - https://github.com/telegraf/telegraf/discussions
   - Decision: We keep https://discourse.jabref.org/, because a) it works and b) one of our maintainers is active there.
 - [x] Status GSOC application
   - deadline: 2021-01-29
