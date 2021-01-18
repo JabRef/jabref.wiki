@@ -21,24 +21,28 @@
 - Planning of next quaterly release (April?)
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
 
-## 2021-01-18, 20oo
+## 2021-02-01, 20oo
 
-- [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
-- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
-- [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
-- [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
-- [ ] Should we enable GitHub discussions?
-  - https://github.blog/changelog/2020-12-08-github-discussions-now-available-as-a-public-beta/
-  - Example discussion: https://github.com/githubevents/universe2020/discussions
 - [ ] Status GSOC application
   - deadline: 2021-01-29
   - gsummerofcode@gmail.com
   - Im googe Drive: GSoC 2021 application
 - [ ] Should we pay UX experts to design the next iteration of the entry editor (e.g. via https://www.fiverr.com/categories/graphics-design/web-plus-mobile-design)?
+- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
+  - [ ] Archive all done cards
+  - [ ] Overall status
+  - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+    - [ ] Archive all done cards
+  - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
+    - [ ] Archive all done cards
+- [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+- [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+- [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
 - [ ] Planning of this quaterly release
 - [ ] Planning of next quaterly release (April?)
-- [ ] Checkup application insights
-  - What's the status of a howto?
 - [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
   - [ ] Archive all done cards
   - [ ] Overall status
@@ -48,6 +52,21 @@
     - [ ] Archive all done cards
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+
+## 2021-01-18, 20oo
+
+- [x] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [x] Should we enable GitHub discussions?
+  - https://github.blog/changelog/2020-12-08-github-discussions-now-available-as-a-public-beta/
+  - Example discussion: https://github.com/githubevents/universe2020/discussions and https://github.com/MiKTeX/miktex/discussions
+  - Decision: We keep https://discourse.jabref.org/, because a) it works and b) one of our maintainers is active there.
+- [x] Status GSOC application
+  - deadline: 2021-01-29
+  - gsummerofcode@gmail.com
+  - Im googe Drive: GSoC 2021 application
 
 ## 2021-01-04, 20oo
 
