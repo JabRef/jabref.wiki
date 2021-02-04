@@ -23,13 +23,6 @@
 
 ## 2021-02-01, 20oo
 
-- [ ] Status GSOC application
-  - deadline: 2021-01-29
-  - gsummerofcode@gmail.com 
-  - Finish GSOC Application setup
-  - Finish ideas list
-
-- [ ] Should we pay UX experts to design the next iteration of the entry editor (e.g. via https://www.fiverr.com/categories/graphics-design/web-plus-mobile-design)?
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
@@ -43,17 +36,23 @@
 - [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
-- [ ] Planning of this quaterly release
-- [ ] Planning of next quaterly release (April?)
-- [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
-  - [ ] Archive all done cards
-  - [ ] Overall status
-  - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
-    - [ ] Archive all done cards
-  - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
-    - [ ] Archive all done cards
-- [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
-- [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+
+## 2021-02-01, 20oo
+
+- [x] Status GSOC application
+  - deadline: 2021-01-29
+  - gsummerofcode@gmail.com 
+  - Finish GSOC Application setup
+  - [x] Finish ideas list
+- [x] Should we pay UX experts to design the next iteration of the entry editor (e.g. via https://www.fiverr.com/categories/graphics-design/web-plus-mobile-design)?
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [x] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+
+## 2021-02-08, 20oo
+
+
 
 ## 2021-01-18, 20oo
 
