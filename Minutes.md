@@ -21,6 +21,26 @@
 - Planning of next quaterly release (April?)
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
 
+
+## 2021-03-29, 20oo
+
+- [ ] Scite ai integration https://discourse.jabref.org/t/scite-integration/2624
+- [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [ ] Rename "master" to "main"
+- [ ] GSoC
+- [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
+  - [ ] Archive all done cards
+  - [ ] Overall status
+  - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+    - [ ] Archive all done cards
+  - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
+    - [ ] Archive all done cards
+- [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+- [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+- [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+
+
 ## 2021-03-15, 20oo
 
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
