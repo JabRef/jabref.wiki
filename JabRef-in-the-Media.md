@@ -41,6 +41,7 @@ Feel free to add something. We are open to suggestions for including tools in ou
 
 ## Papers discussing JabRef aspects
 
+* Denim Deshmukh, Ravi Theja Kataray, and Tallari Rohith Girikshith: A Case Study on Maintainability of Open Source Software System JabRef. CS & IT Conference Proceedings: 255-273
 * Mr. DLib integration: Stefan Feyer, Sophie Siebert, Béla Gipp, Akiko Aizawa, Jöran Beel:
 Integration of the Scientific Recommender System Mr. DLib into the Reference Manager JabRef. ECIR 2017: 770-774
 * Discuss the number of clones in JabRef: Benjamin Hummel, Elmar Juergens, Lars Heinemann, Michael Conradt: Index-Based Code Clone Detection: Incremental, Distributed, Scalable. Proceedings of the 26th IEEE International Conference on Software Maintenance (ICSM’10), 2010. http://dx.doi.org/10.1109/ICSM.2010.5609665
