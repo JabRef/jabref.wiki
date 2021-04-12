@@ -31,6 +31,7 @@
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 - [ ] http interface to JabRef
   - Should it be REST Level 3 or less?
+  - Should it be GraphQL?
   - We need to separate org.jabref.logic from org.jabref.gui and craft org.jabref.httpserver
 - [ ] GSoC next teps
 - [ ] JabCon 2021
