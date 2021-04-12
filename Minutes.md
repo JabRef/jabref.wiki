@@ -24,12 +24,16 @@
 - Planning of this quaterly release
 - Planning of next quaterly release
 
-## 2021-04-12, 20oo
+## 2021-04-26, 20oo
 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
-- [ ] Status and main topic for next (quarterly?) release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [ ] http interface to JabRef
+  - Should it be REST Level 3 or less?
+  - We need to separate org.jabref.logic from org.jabref.gui and craft org.jabref.httpserver
+- [ ] GSoC next teps
+- [ ] JabCon 2021
 - [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
   - [ ] Archive all done cards
   - [ ] Overall status
@@ -37,8 +41,20 @@
     - [ ] Archive all done cards
   - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
     - [ ] Archive all done cards
+- [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+
+## 2021-04-12, 20oo
+
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status and main topic for next (quarterly?) release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+- [x] GSoC 2021 - 30 min
+  - Proposal Check until May
+- [x] JabCon 2021
+  - somewhere between 2021-08-31 and 2021-09-12
+  - either Maichingen, Munich, Zwiesel, or #online
 
 ## 2021-03-29, 20oo
 
