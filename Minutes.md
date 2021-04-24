@@ -34,6 +34,7 @@
   - Should it be GraphQL?
   - We need to separate org.jabref.logic from org.jabref.gui and craft org.jabref.httpserver
 - [ ] GSoC next teps
+- [ ] [Microsoft non profit](https://nonprofit.microsoft.com/en-us/getting-started)
 - [ ] JabCon 2021
 - [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
   - [ ] Archive all done cards
