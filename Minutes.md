@@ -24,7 +24,7 @@
 - Planning of this quaterly release
 - Planning of next quaterly release
 
-## 2021-04-26, 20oo
+## 2021-05-10, 20oo
 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
@@ -46,6 +46,30 @@
 - [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+
+## 2021-04-26, 20oo
+
+
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] GSoC next teps
+- [x] JabCon 2021
+  - August 30, - september 2
+- [x] http interface to JabRef --> postponed
+  - Should it be REST Level 3 or less?
+  - Should it be GraphQL?
+  - We need to separate org.jabref.logic from org.jabref.gui and craft org.jabref.httpserver
+-  [x] [Microsoft non profit](https://nonprofit.microsoft.com/en-us/getting-started)
+- [x] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
+  - [x] Archive all done cards
+  - [x] Overall status
+  - [x] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+    - [x] Archive all done cards
+  - [x] Status of features: <https://github.com/JabRef/jabref/projects/7>
+    - [x] Archive all done cards
+- [x] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+- [x] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [x] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 
 ## 2021-04-12, 20oo
 
