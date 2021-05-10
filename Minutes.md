@@ -2,7 +2,7 @@
 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
-- [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
 - [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
   - [ ] Archive all done cards
   - [ ] Overall status
@@ -10,7 +10,7 @@
     - [ ] Archive all done cards
   - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
     - [ ] Archive all done cards
-- [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+- [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
 
@@ -23,6 +23,93 @@
 
 - Planning of this quaterly release
 - Planning of next quaterly release
+
+## 2021-05-24, 20oo
+
+- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+- [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
+  - [ ] Archive all done cards
+  - [ ] Overall status
+  - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+    - [ ] Archive all done cards
+  - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
+    - [ ] Archive all done cards
+- [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+- [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+
+## 2021-05-10, 20oo
+
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] JabCon 2021 - 30.8.2021 to 2.9.2021; location TBD (Sindelfingen is open for guests)
+- [x] GSoC next steps
+  - Two students selected
+  - May, 17th: students announced
+- [x] http interface to JabRef (main use case: SLR)
+  - Should it be REST Level 3 or less | GraphQL | gRPC (== RMI)?
+    --> We should try to use JabRef online for user interface (thus no built-in interface at JabRef)
+  - We need to separate org.jabref.logic from org.jabref.gui ~~and craft org.jabref.httpserver~~
+    - maven central - see <https://github.com/JabRef/jabref/issues/110>
+- Discussion on SLR
+  - Proposal use Microsoft Academic only (because they are very complete and can do snowballing easily)
+  - Re-Implement SLR in JabRef online (TypeScript)
+  - Idea: JabRef SLR (server-side; command-line; cron-job) -> .bib -> JabRef online (same server) -> GraphQL API for external access
+    - Alternative to "-> .bib ->" --> online sync JabRef <-> JabRef online
+- [x] [Microsoft non profit](https://nonprofit.microsoft.com/en-us/getting-started)
+- [x] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
+  - [x] Archive all done cards
+  - [x] Overall status
+  - [x] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+    - [x] Archive all done cards
+  - [x] Status of features: <https://github.com/JabRef/jabref/projects/7>
+    - [x] Archive all done cards
+- [x] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+- [x] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+
+
+
+### Thinking of Alternatives to File Writing
+ 
+#### Decision drivers
+ 
+* check whether file is written correctly
+* after power outage: recognize that something was wrong during writing
+ 
+#### Alternative 1:
+     
+ ren a.bib a.tmp  # renaming keeps the hard links
+ copy a.tmp a.bib # placeholder if something goes wrong --> a.bib is always there
+ write to a.tmp   # 
+ ren a.tmp a.bib  # renaming keeps the hard links
+ 
+* Good, because hard links are kept
+* Bad, because issues with dropbox could arise
+* Bad, because issues with OneDrive surely arise
+ 
+#### Alternative 2:
+
+copy a.bib to a.bak
+write to a.bib # assumption: throws error if something goes wrong
+del a.bak (after successful write)
+
+if something goes wrong at writing: copy a.bak to a.bib
+
+* Good, because easy to implement
+* Good, because in the case of writing errors, users can restore the bib from a.bak (JabRef warns at startup)
+* Bad, because data will be lost in case of power outages
+
+#### Alternative 3:
+    
+(Current solution)
+
+write to a.tmp
+copy a.bib to a.bak
+move a.tmp to a.bib
+del a.bak
+
 
 ## 2021-05-10, 20oo
 
