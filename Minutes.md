@@ -1,6 +1,5 @@
 ## Topics discussed in each dev call
 
-- [ ] GSoC: Short presentation by Mohit
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
@@ -27,6 +26,7 @@
 
 ## 2021-06-07, 20oo
 
+- [ ] GSoC: Short presentation by Mohit
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
