@@ -25,13 +25,12 @@
 - Planning of this quaterly release
 - Planning of next quaterly release
 
-## 2021-06-07, 20oo
+## 2021-06-21, 20oo
 
-- [ ] GSoC: Short presentation by Mohit
+- [ ] Are there failing tests?
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
-  - How are our priorities ordered: no failing tests, keep number of PRs low, work on release-critical issues, work on other issues
 - [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
   - [ ] Archive all done cards
   - [ ] Overall status
@@ -42,6 +41,20 @@
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+
+## 2021-06-07, 20oo
+
+- [x] GSoC: Short presentation by Mohit --> https://github.com/JabRef/JabRef-Word-Addin/projects/1
+- [x] GSoC: PDF integration
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+  - How are our priorities ordered? (high to low)
+    1. No failing tests --> new minutes point --> volunteer assigned each dev call
+    2. Work on release-critical issues --> we have this in our milestone check
+    3. Keep number of PRs low --> we through each devcall
+    4. Work on other issues --> happens :)
+- [x] multi module build (for GraphQL server, small non-GUI CLI, ...)
 
 ## 2021-05-24, 20oo
 
