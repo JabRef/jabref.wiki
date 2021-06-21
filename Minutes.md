@@ -27,6 +27,7 @@
 
 ## 2021-06-21, 20oo
 
+- [ ] JabRef participates in [OpenJDK Quality Outreach](https://wiki.openjdk.java.net/display/quality/Quality+Outreach) program
 - [ ] Are there failing tests?
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
