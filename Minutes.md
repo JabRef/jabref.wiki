@@ -25,9 +25,9 @@
 - Planning of this quaterly release
 - Planning of next quaterly release
 
-## 2021-06-21, 20oo
+## 2021-07-05
 
-- [ ] JabRef participates in [OpenJDK Quality Outreach](https://wiki.openjdk.java.net/display/quality/Quality+Outreach) program
+- [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color desgin. Should we hire someone?
 - [ ] Are there failing tests?
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
@@ -42,6 +42,31 @@
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+- [ ] JabCon Agenda
+
+## 2021-06-21, 20oo
+
+- [x] JabRef participates in [OpenJDK Quality Outreach](https://wiki.openjdk.java.net/display/quality/Quality+Outreach) program
+  - We don't run on JDK17 EA yet (https://github.com/JabRef/jabref/pull/7834) because of https://github.com/gradle/gradle/issues/16857
+- [x] Are there failing tests?
+  - Grobid is down: Host Grobid on Azure --> Christoph + Olly + Benedikt
+  - Fetcher tests failing
+    - TitleFetcherTest --> Carl
+    - CiteSeerTest --> Christoph
+    - Mr Dlib --> they migrate to a new server; will be back in September
+    - AstroPhysicsDataSystemTest "ADS" --> Christoph
+    - IEEETest --> Oliver + Dominik
+    - InspireTest --> Carl
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
+- [ x Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
+  - [x] Archive all done cards
+  - [x] Overall status
+  - [x] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+    - [x] Archive all done cards
+  - [x] Status of features: <https://github.com/JabRef/jabref/projects/7>
+    - [x] Archive all done cards
 
 ## 2021-06-07, 20oo
 
