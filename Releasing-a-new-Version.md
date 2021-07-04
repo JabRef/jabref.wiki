@@ -7,32 +7,20 @@
 
 ## Prepare project files
 
-> Hint: You can work on a branch `master-release`. This will trigger the [GitVersion](https://gitversion.net/docs/) tool, but not indicate a real release. After JabRef works fine, you can push to `master`.
+> Hint: You can work on a branch `main-release`. This will trigger the [GitVersion](https://gitversion.net/docs/) tool, but not indicate a real release. After JabRef works fine, you can push to `main`.
 
 1. Update Journal Abbreviation List
-
-    - Frozen until <https://github.com/JabRef/jabref/pull/5749> is solved.
-    - Have <https://github.com/JabRef/abbrv.jabref.org> checked out out at .
-    - Have JabRef checked out at `../jabref`
-    - `git pull`
-    - ̀`./combine_journal_lists.py ../jabref/src/main/resources/journals/journalList.csv journals/*.csv`
-
-2. Update `external-libraries.md`. Howto inside.
-3. Update `AUTHORS` file (should not be necessary any more as we nag at a PR in case authors are added)
-
-    - `scripts/generate-authors.sh`
-    - Commit changes and update `.mailmap` if necessary.
-      - Use `git log | grep -A 15 -B 1 USERNAME` for searching the commit of an unknown user.
-        Try to follow the GitHub user account for user names.
-        In case it is just an additional email address, one can also add a `grep -v` statement to `generate-authors`.
-
+    - Start "Refresh Journal Lists" action (<https://github.com/JabRef/jabref/actions/workflows/refresh-journal-lists.yml>).
+    - This action will create a pull request. This pull request should be merged automatically by a bot.
+2. Refresh Citation Style Lists 
+   - Start the action (<https://github.com/JabRef/jabref/actions/workflows/refresh-csl-subtrees.yml>).
+   - This action will create a pull request. Merge that pull request.
+3. Update `external-libraries.md`. Howto inside.
 4. `CHANGELOG.md`
-
     - Change version from `[Unreleased]` to `[5.2] – 2020-10-03`.
     - At the very end of the file:  
       `[5.2]: https://github.com/JabRef/jabref/compare/v5.1...v5.2`
-
-5. Push these changes to trigger a [Citation Style Update](https://github.com/JabRef/jabref/blob/master/.github/workflows/refresh-csl-subtrees.yml). Wait whether the master branch gets updated. Do a `git pull`.
+5. Push these changes
 6. `GitVersion.yml`:
 
    - No changes required except if there have been alpha / beta releases, or this release is a pre-release.
@@ -48,22 +36,18 @@
 
 7. `snap/snapcraft.yml`. Check that `grade` is `stable` (should be)
 
-  - `grade: stable`
+   - `grade: stable`
 
 8. Create a release commit
 
-    - `git commit -m "Release v5.1"`
+   - `git commit -m "Release v5.1"`
 
 ## Do Release
 
 1. `git tag v5.1`
 2. `git push origin v5.1` - to push the newly created tag
-3. (**Do not do, because a wrong version number is generated then**) Add an empty line to `deployment.yml`. This is required for GitVersion to include the version correctly.
-   The release build will run with that information! Therefore, we do NOT alter any file included in the release build.
-   UPDATE 5/12/2020: With https://github.com/GitTools/GitVersion/issues/1994 being fixed now, step 3 might no longer be necessary.
-   Step 4 is still necessary, because when GitHub runs GitVersion, the tag has to be present
-4. `git push origin` - to push the `master` branch -- an updated master branch is important for the build of the release to succeed.
-5. Wait the build to complete. DO NOT UPDATE THE `master` BRANCH.
+4. `git push origin` - to push the `main` branch -- an updated master branch is important for the build of the release to succeed (GitVersion)
+5. Wait the build to complete. DO NOT UPDATE THE `main` BRANCH.
 6. Download binaries from GitHub Actions.
 
 ## Test Release
