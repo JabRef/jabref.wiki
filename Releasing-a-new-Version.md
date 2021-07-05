@@ -94,7 +94,7 @@
 
 3. [WinGet](https://github.com/microsoft/winget-cli)
 
-   - Create a new yml in https://github.com/microsoft/winget-pkgs/tree/master/manifests/JabRef/JabRef
+   - Create a new yml in https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JabRef/JabRef
    - Use [sha256sum](http://manpages.ubuntu.com/manpages/bionic/de/man1/sha256sum.1.html) to calculate the checksum
    - See https://github.com/microsoft/winget-pkgs/pull/505 for an example
 
