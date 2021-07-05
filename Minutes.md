@@ -20,29 +20,13 @@
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
 - February: [Google Season of Docs](https://developers.google.com/season-of-docs/docs/admin-guide) application
 
-## July 2021
+## December 2021
 
 - Planning of this quaterly release
 - Planning of next quaterly release
 
 ## 2021-07-05
 
-- [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color desgin. Should we hire someone?
-- [ ] Are there failing tests?
-- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
-- [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
-- [ ] Status and main topic for next release. This time v5.3: <https://github.com/JabRef/jabref/milestone/22>
-- [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
-  - [ ] Archive all done cards
-  - [ ] Overall status
-  - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
-    - [ ] Archive all done cards
-  - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
-    - [ ] Archive all done cards
-- [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
-- [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
-- [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
-- [ ] JabCon Agenda
 
 ## 2021-06-21, 20oo
 
