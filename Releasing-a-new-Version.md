@@ -58,6 +58,7 @@
 1. Checkout new branch `snapcraft` from the tag
 2. Push this branch
 3. GitHub actions build the `snap` file.
+  - https://github.com/JabRef/jabref/blob/main/.github/workflows/snap.yml --> https://github.com/JabRef/jabref/actions/workflows/snap.yml
 4. @koppor:
   - Go to <https://snapcraft.io/jabref/releases> and release the build version to `beta`.
   - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
