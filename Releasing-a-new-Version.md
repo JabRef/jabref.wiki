@@ -52,6 +52,9 @@
 ## Test Release
 
 1. At least, quickly check if contents in __Help - About JabRef__ are properly replaced.
+2. On Mac OS X:
+  - `xcrun stapler validate JabRef-5.3.dmg`
+  - `pkgutil --check-signature JabRef-5.3.pkg`
 
 ## Release to Ubuntu Store
 
