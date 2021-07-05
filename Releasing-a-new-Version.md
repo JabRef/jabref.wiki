@@ -20,8 +20,7 @@
     - Change version from `[Unreleased]` to `[5.2] – 2020-10-03`.
     - At the very end of the file:  
       `[5.2]: https://github.com/JabRef/jabref/compare/v5.1...v5.2`
-5. Push these changes
-6. `GitVersion.yml`:
+5. `GitVersion.yml`:
 
    - No changes required except if there have been alpha / beta releases, or this release is a pre-release.
    - In this case, the `tag` and the `pre-release-weight` have to be changed according to:
@@ -34,11 +33,11 @@
 
      Reason: we need to have an always increasing build number
 
-7. `snap/snapcraft.yml`. Check that `grade` is `stable` (should be)
+6. `snap/snapcraft.yml`. Check that `grade` is `stable` (should be)
 
    - `grade: stable`
 
-8. Create a release commit
+7. Create a release commit
 
    - `git commit -m "Release v5.1"`
 
@@ -46,9 +45,9 @@
 
 1. `git tag v5.1`
 2. `git push origin v5.1` - to push the newly created tag
-4. `git push origin` - to push the `main` branch -- an updated master branch is important for the build of the release to succeed (GitVersion)
-5. Wait the build to complete. DO NOT UPDATE THE `main` BRANCH.
-6. Download binaries from GitHub Actions.
+3. `git push origin` - to push the `main` branch -- an updated main branch is important for the build of the release to succeed (GitVersion). This update will use the tag pushed in the step before.
+4. Wait the build to complete. DO NOT UPDATE THE `main` BRANCH.
+5. Download binaries from GitHub Actions.
 
 ## Test Release
 
