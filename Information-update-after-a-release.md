@@ -13,7 +13,6 @@ The place that should be checked after a release are the following:
 - http://www.heise.de/download/product/jabref-24459 (currently handled by @siedlerchr)
 - http://www.macupdate.com/app/mac/19869/jabref (@koppor)
   - `CHANGELOG.md` has to be converted to html: `pandoc -f markdown_github -t html -o CHANGELOG.html CHANGELOG.md`. Change `h3` to `h5` afterwards.  
-- See also [Download Mirrors](https://github.com/JabRef/jabref/wiki/Download-Mirrors)
 - https://www.ctan.org/pkg/jabref
   - email them for an update (@koppor)
 - http://www.computerbild.de/download/JabRef-11693358.html
