@@ -25,8 +25,39 @@
 - Planning of this quaterly release
 - Planning of next quaterly release
 
+## 2021-07-19
+
+- [ ] Are there failing tests?
+- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [ ] Status and main topic for next release. This time v5.4: <https://github.com/JabRef/jabref/milestone/23>
+- [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
+  - [ ] Archive all done cards
+  - [ ] Overall status
+  - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
+    - [ ] Archive all done cards
+  - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
+    - [ ] Archive all done cards
+- [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+- [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+
 ## 2021-07-05
 
+- [x] JabRef Release v5.3 is out (soon)
+  - Aim: Work on opened pull requests (until JabCon)
+- [x] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color desgin. Should we hire someone? --> Postponed to next week
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- Discussion on `org.jabref.preferences.PreferencesService`
+  - https://devdocs.jabref.org/getting-into-the-code/high-level-documentation
+  - Discussion on granularity. Shuld the PreferenceService the "huge" DTO or should we use the stripped down "small" preference things (such as `org.jabref.logic.importer.ImportFormatPreferences`)
+  - Long run: integrate `org.jabref.preferences` into `org.jabref.logic`
+  - Discussion on keyword seperator --> maybe introcude FetcherPreferences object -- same setting; stored once, but preference service puts it into FetcherPreferences, ImportFormatPreferences, CLS...Preferences. We accept that alias issues could occur.
+  - Preference classes should follow the use case
+  - For each logic package: one preference class (collecting the features of the **package**) - even if not all citizens of the package use all preference, but that helps to reduce the number of preference objects passed --> this avoids the "pseudo-global" "variable"
+  - Discussion on using JavaFX observables at the preferences (to avoid JabRef restart on preferences changes)
+- [x] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 
 ## 2021-06-21, 20oo
 
