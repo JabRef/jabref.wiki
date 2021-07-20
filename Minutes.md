@@ -28,7 +28,6 @@
 ## 2021-08-02
 
 - [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color desgin. Should we hire someone? --> Chris will ask him in the next two weeks, since he was too busy yet.
-
 - [ ] Are there failing tests? 
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
@@ -43,8 +42,6 @@
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
-
-
 
 ## 2021-07-19
 
