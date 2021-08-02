@@ -1,19 +1,34 @@
 ## Topics discussed in each dev call
 
+### What did we achieve since the last call?
+
+- [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
+- [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
+- [ ] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/JabRef/jabref/projects/11> --> will be archived
+
+### What are important things to do?
+
 - [ ] Are there failing tests?
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status and main topic for next release. This time v5.4: <https://github.com/JabRef/jabref/milestone/23>
-- [ ] Review Kanban-Board for our tasks: <https://github.com/JabRef/jabref/projects/11>
-  - [ ] Archive all done cards
-  - [ ] Overall status
-  - [ ] Status of bugs: <https://github.com/JabRef/jabref/projects/5>
-    - [ ] Archive all done cards
-  - [ ] Status of features: <https://github.com/JabRef/jabref/projects/7>
-    - [ ] Archive all done cards
+
+### Other Discussions
+
+### Maintenance tasks
+
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+
+### Planning of next two weeks
+
+- [ ] Assign issues and PRs to JabRef Maintainers: <https://github.com/JabRef/jabref/projects/11>
+
+### Prioritization
+
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+- [ ] Review of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
+- [ ] Review of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
 
 ## 2022
 
