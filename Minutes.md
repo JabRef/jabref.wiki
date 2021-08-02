@@ -27,8 +27,8 @@
 ### Prioritization
 
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
-- [ ] Review of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
-- [ ] Review of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
+- [ ] Review of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5>
+- [ ] Review of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7>
 
 ## 2022
 
