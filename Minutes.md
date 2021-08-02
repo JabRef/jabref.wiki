@@ -19,6 +19,7 @@
 
 - [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+- [ ] Discuss "Discussion" column of "For Future" <https://github.com/JabRef/jabref/projects/10>
 
 ### Planning of next two weeks
 
@@ -29,6 +30,8 @@
 - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
 - [ ] Review of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5>
 - [ ] Review of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7>
+- [ ] Review "Candidates for university projects": <https://github.com/JabRef/jabref/projects/9>
+  - Think of putting something of "Features & Enhancements", "JabRef UI Improvements", or "For Future" here
 
 ## 2022
 
