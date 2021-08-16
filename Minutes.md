@@ -43,9 +43,36 @@
 - Planning of this quaterly release
 - Planning of next quaterly release
 
-## 2021-08-16
+## 2021-09-13
 
 - [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color desgin. Should we hire someone?
+
+## 2021-08-16
+
+### What did we achieve since the last call?
+
+- [x] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
+- [x] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
+- [x] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/JabRef/jabref/projects/11> --> will be archived
+
+### What are important things to do?
+
+- [x] Are there failing tests? Yes
+  - IEEE API because of key limit --> @koppor checks
+  - Mr. DLib --> Jöran wrote that chances are low to get it fixed the next weeks. We keep waiting until a new JabRef release whether to disable it. We created https://github.com/JabRef/jabref/issues/7995
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+  - https://github.com/JabRef/jabref/issues/7942 -- developers follow up later
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status and main topic for next release. This time v5.4: <https://github.com/JabRef/jabref/milestone/23>
+  - Reassigned developers, working on it
+
+### Maintenance tasks
+
+- [x] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+
+### Other Discussions
+
+- [x] JabCon
 
 ## 2021-08-02
 
