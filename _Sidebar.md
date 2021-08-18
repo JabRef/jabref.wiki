@@ -7,7 +7,7 @@
 - Development
     - Please go to our devdocs at https://devdocs.jabref.org
 - GSoC
-  - [[GSoC 2021 - Increased User Experience in PDF Handling]]
+  - [[GSoC 2021 - Improve pdf support in JabRef]]
 - Release
     - [[Releasing a new version]]
     - [[Information update after a release]]
