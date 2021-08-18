@@ -5,11 +5,9 @@
     - [[Minutes]]
     - [[JabRef in the Media]]
 - Development
-    - [[Setting up the workspace | https://devdocs.jabref.org/getting-into-the-code/guidelines-for-setting-up-a-local-workspace]]
-    - [[Code Howtos | https://devdocs.jabref.org/code-howtos]]
-    - [[Integrating new translations from Crowdin |  https://docs.jabref.org/faqcontributing/how-to-translate-the-ui]]
-    - [[Using JavaFX | https://devdocs.jabref.org/javafx]]
-    - [[Creating Custom Icons | https://devdocs.jabref.org/custom-svg-icons]]
+    - Please go to our devdocs at https://devdocs.jabref.org
+- GSoC
+  - [[GSoC 2021 - Increased User Experience in PDF Handling]]
 - Release
     - [[Releasing a new version]]
     - [[Information update after a release]]
