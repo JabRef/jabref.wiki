@@ -1,5 +1,12 @@
 ## Topics discussed in each dev call
 
+### Preparation of the call
+
+- [ ] `git checkout main && git pull`
+- [ ] `gradlew run`
+- [ ] Start IntelliJ
+- [ ] Change screen resolution to 1920x1200 (because this is the maximum resoultion all participants have)
+
 ### What did we achieve since the last call?
 
 - [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
