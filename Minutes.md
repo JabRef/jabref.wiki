@@ -53,6 +53,7 @@
 ## 2021-09-13
 
 - [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color desgin. Should we hire someone?
+- [ ] https://github.com/JabRef/user-documentation/issues/363
 
 ## 2021-08-16
 
