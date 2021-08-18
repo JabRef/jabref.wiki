@@ -7,6 +7,7 @@
 - Development
     - Please go to our devdocs at https://devdocs.jabref.org
 - GSoC
+  - [GSoc 2019 - Bidirectional Integration — Paper Writing — LaTeX and JabRef 5.0](https://gist.github.com/davidemdot/ca69c21081964d5d56cc18bae68251e3)
   - [[GSoC 2021 - Improve pdf support in JabRef]]
 - Release
     - [[Releasing a new version]]
