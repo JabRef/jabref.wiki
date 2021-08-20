@@ -74,6 +74,9 @@ This PR reorders the priorities of the pdf-importers.
 #### [8002] Preferences for Grobid
 This PR makes all interaction with the Grobid-Server Opt-in. This is to make sure JabRef does not send PDF's to the Web-Service without the users clear intent to do so.
 
+#### [8004] Avoid assertTrue in GrobidServiceTest
+Follow up that improves the UnitTests.
+
 
 ### Out of the project
 
@@ -126,6 +129,7 @@ The API of Grobid maily returns [TEI] for most requests. We added BibTeX support
 [7989]: https://github.com/JabRef/jabref/pull/7989
 [8001]: https://github.com/JabRef/jabref/pull/8001
 [8002]: https://github.com/JabRef/jabref/pull/8002
+[8003]: https://github.com/JabRef/jabref/pull/8003
 [2838]: https://github.com/JabRef/jabref/pull/2838
 
 [7797]: https://github.com/JabRef/jabref/pull/7797
