@@ -27,7 +27,7 @@ Thanks to the features implemented by Benedikt Tutzer during Google Summer of Co
 #### [7814] CLI option to write XMP metadata to pdfs
 This expands JabRef's CLI to allow users to write XMP metadata of selected entries in their database to linked PDFs.
 
-#### [2383] Search in PDF Files
+#### [2838] Search in PDF Files
 Started in May 2017 by Linus Dietz, this PR implements a fulltext-search feature based on [Apache Lucene].
 The PR was taken over by Benedikt Tutzer as Part of this GSoC project.
 Tasks done by Benedikt:
