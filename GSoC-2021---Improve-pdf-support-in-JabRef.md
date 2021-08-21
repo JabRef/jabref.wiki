@@ -53,7 +53,7 @@ This PR makes sure only local PDF files are added to the index.
 #### [7981] Improved progress indication for fulltext-index operations
 This PR improves the presentation of the indexing-progress.
 
-#### [7989] [WIP] Improve presentation of fulltext search results
+#### [7989] Improve presentation of fulltext search results _(under review)_
 This PR improves how results are presented to the users.
 
 #### [7947] Implement more pdf importers
@@ -66,15 +66,15 @@ This PR adds multiple importers that can be used to determine metadata from PDF 
 #### [7963] Remove DOI lookup from PdfContentImporter
 As the PdfMergeMetadataImporter now looks-up DOI and ISBN anyhow, there is no need to do that in the individual importers any more. This PR removes the DOI lookup from the previousely existing PdfContentImporter.
 
-#### [7929] Implement an interface to import PDF metadata from multiple sources (XMP, Grobid, ...)
+#### [7929] Implement an interface to import PDF metadata from multiple sources (XMP, Grobid, ...)  _(under review)_
 This implements an n-way merge dialog to allow the user to extract metadata from multiple sources and then select what metadata to store in the database.
 #### [8001] Reordered Pdf-Importer priorities
 This PR reorders the priorities of the pdf-importers.
 
-#### [8002] Preferences for Grobid
+#### [8002] Preferences for Grobid  _(under review)_
 This PR makes all interaction with the Grobid-Server Opt-in. This is to make sure JabRef does not send PDF's to the Web-Service without the users clear intent to do so.
 
-#### [8004] Avoid assertTrue in GrobidServiceTest
+#### [8003] Refactor processCitation in GrobidService to match processPdf
 Follow up that improves the UnitTests.
 
 
@@ -83,6 +83,8 @@ Follow up that improves the UnitTests.
 #### [7797] Added auto-key-generation task to task-progress
 #### [7804] JournalAbbreviation search feature
 #### [7907] Removed references to apache commons logging
+#### [8006] [PoC] Introduced read/write interface for preferences
+This is a proof-of-concept to change how passing preferences objects is handeled in JabRef.
 
 ## Pull requests related to project in other repositories
 The API of Grobid maily returns [TEI] for most requests. We added BibTeX support for the request we use for the metadata extraction.
@@ -98,16 +100,12 @@ The API of Grobid maily returns [TEI] for most requests. We added BibTeX support
 
 ## Statistics
 
-| __Total commits__ |      |
+| __Total commits__ |   32 |
 |-------------------|------|
-| __Lines added__   |      |
-| __Lines removed__ |      |
+| __Lines added__   | 2135 |
+| __Lines removed__ |  418 |
 
-## Commits to JabRef/jabref
-
-| SHA | Date | Message | File(s) changed | Lines + | Lines - |
-|-----|------|---------|:---------------:|:-------:|:-------:|
-|     |      |         |                 |         |         |
+(For commits made by Benedikt Tutzer during GSoC 2021 only. Commits were squashed before counting.)
 
 ## Blog posts
 [Project blogpost]
@@ -130,6 +128,7 @@ The API of Grobid maily returns [TEI] for most requests. We added BibTeX support
 [8001]: https://github.com/JabRef/jabref/pull/8001
 [8002]: https://github.com/JabRef/jabref/pull/8002
 [8003]: https://github.com/JabRef/jabref/pull/8003
+[8006]: https://github.com/JabRef/jabref/pull/8006
 [2838]: https://github.com/JabRef/jabref/pull/2838
 
 [7797]: https://github.com/JabRef/jabref/pull/7797
