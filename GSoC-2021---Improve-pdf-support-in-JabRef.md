@@ -53,7 +53,7 @@ This PR makes sure only local PDF files are added to the index.
 #### [7981] Improved progress indication for fulltext-index operations
 This PR improves the presentation of the indexing-progress.
 
-#### [7989] Improve presentation of fulltext search results _(under review)_
+#### [7989] Improve presentation of fulltext search results
 This PR improves how results are presented to the users.
 
 #### [7947] Implement more pdf importers
@@ -66,7 +66,7 @@ This PR adds multiple importers that can be used to determine metadata from PDF 
 #### [7963] Remove DOI lookup from PdfContentImporter
 As the PdfMergeMetadataImporter now looks-up DOI and ISBN anyhow, there is no need to do that in the individual importers any more. This PR removes the DOI lookup from the previousely existing PdfContentImporter.
 
-#### [7929] Implement an interface to import PDF metadata from multiple sources (XMP, Grobid, ...)  _(under review)_
+#### [7929] Implement an interface to import PDF metadata from multiple sources (XMP, Grobid, ...)
 This implements an n-way merge dialog to allow the user to extract metadata from multiple sources and then select what metadata to store in the database.
 #### [8001] Reordered Pdf-Importer priorities
 This PR reorders the priorities of the pdf-importers.
@@ -100,10 +100,10 @@ The API of Grobid maily returns [TEI] for most requests. We added BibTeX support
 
 ## Statistics
 
-| __Total commits__ |   12 |
+| __Total commits__ |   14 |
 |-------------------|------|
-| __Lines added__   | 2002 |
-| __Lines removed__ |  311 |
+| __Lines added__   | 3273 |
+| __Lines removed__ |  505 |
 
 (For commits made by Benedikt Tutzer during GSoC 2021 to JabRef's main branch only. Commits were squashed before counting.)
 
