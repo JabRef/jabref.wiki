@@ -100,12 +100,12 @@ The API of Grobid maily returns [TEI] for most requests. We added BibTeX support
 
 ## Statistics
 
-| __Total commits__ |   32 |
+| __Total commits__ |   10 |
 |-------------------|------|
-| __Lines added__   | 2135 |
-| __Lines removed__ |  418 |
+| __Lines added__   | 1710 |
+| __Lines removed__ |  211 |
 
-(For commits made by Benedikt Tutzer during GSoC 2021 only. Commits were squashed before counting.)
+(For commits made by Benedikt Tutzer during GSoC 2021 to JabRef's main branch only. Commits were squashed before counting.)
 
 ## Blog posts
 [Project blogpost]
