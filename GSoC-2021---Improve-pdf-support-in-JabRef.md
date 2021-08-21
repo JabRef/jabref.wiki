@@ -14,10 +14,10 @@ Thanks to the features implemented by Benedikt Tutzer during Google Summer of Co
 
 * write XMP metadata to PDFs from the command line
 * extract PDF metadata
-* * by sending the PDF to JabRefs [Grobid] server
-* * by importing embedded BibTeX files
-* * by importing a verbatim BibTeX entry given on the first page of the PDF
-* * by merging the metadata obtained from the methods mentioned above automatically or using a merge dialogue.
+  * by sending the PDF to JabRefs [Grobid] server
+  * by importing embedded BibTeX files
+  * by importing a verbatim BibTeX entry given on the first page of the PDF
+  * by merging the metadata obtained from the methods mentioned above automatically or using a merge dialogue.
 * search the contents of all linked PDF documents
 
 ## Pull requests to _main_ branch
@@ -34,13 +34,13 @@ Tasks done by Benedikt:
 * Fix and update dependencies
 * Redefine what fields are indexed
 * Synchronization of Index with Bib-Database
-* * At startup:
-* * * Add all PDF's to the index that were not indexed before
-* * * Update all index-entries for PDF's that changed since they were indexed
-* * * Remove all index-entries for PDF's that were removed
-* * During use:
-* * * Add PDFs that are linked by the user
-* * * Remove PDFs that are unlinked by the user
+  * At startup:
+    * Add all PDF's to the index that were not indexed before
+    * Update all index-entries for PDF's that changed since they were indexed
+    * Remove all index-entries for PDF's that were removed
+  * During use:
+    * Add PDFs that are linked by the user
+    * Remove PDFs that are unlinked by the user
 * Interface to search in the index
 * Presentation of search results
 
