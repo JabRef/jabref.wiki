@@ -71,7 +71,7 @@ This implements an n-way merge dialog to allow the user to extract metadata from
 #### [8001] Reordered Pdf-Importer priorities
 This PR reorders the priorities of the pdf-importers.
 
-#### [8002] Preferences for Grobid  _(under review)_
+#### [8002] Preferences for Grobid
 This PR makes all interaction with the Grobid-Server Opt-in. This is to make sure JabRef does not send PDF's to the Web-Service without the users clear intent to do so.
 
 #### [8003] Refactor processCitation in GrobidService to match processPdf
@@ -100,10 +100,10 @@ The API of Grobid maily returns [TEI] for most requests. We added BibTeX support
 
 ## Statistics
 
-| __Total commits__ |   10 |
+| __Total commits__ |   12 |
 |-------------------|------|
-| __Lines added__   | 1710 |
-| __Lines removed__ |  211 |
+| __Lines added__   | 2002 |
+| __Lines removed__ |  311 |
 
 (For commits made by Benedikt Tutzer during GSoC 2021 to JabRef's main branch only. Commits were squashed before counting.)
 
