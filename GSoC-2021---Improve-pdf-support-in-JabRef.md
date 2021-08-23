@@ -78,7 +78,7 @@ This PR makes all interaction with the Grobid-Server Opt-in. This is to make sur
 Follow up that improves the UnitTests.
 
 
-### Out of the project
+### More than core scope
 
 #### [7797] Added auto-key-generation task to task-progress
 #### [7804] JournalAbbreviation search feature
@@ -108,7 +108,7 @@ The API of Grobid maily returns [TEI] for most requests. We added BibTeX support
 (For commits made by Benedikt Tutzer during GSoC 2021 to JabRef's main branch only. Commits were squashed before counting.)
 
 ## Blog posts
-[Project blogpost]
+[Project blogpost]: July 04, 2021 – JabRef GSoC’21 Projects
 
 [JabRef]: http://www.jabref.org
 [JabRef/jabref]: http://github.com/JabRef/jabref
