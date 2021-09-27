@@ -55,6 +55,28 @@
 - [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone?
 - [ ] https://github.com/JabRef/user-documentation/issues/363
 
+## 2021-09-27
+
+### Preparation of Uni Basel SE Course
+
+- Background: Repository: https://github.com/unibas-marcelluethi/software-engineering
+- Organization throughout the course
+  - Aim: Review requirements specification as soon as possible
+- [x] Check: https://github.com/JabRef/jabref/projects/9
+
+### What did we achieve since the last call?
+
+- [x] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived (1)
+- [x] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived (0)
+- [x] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/JabRef/jabref/projects/11> --> will be archived
+
+### What are important things to do?
+
+- [x] Are there failing tests? Yes. Fetchers. We will work on it.
+- [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue> (none)
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+> (none)
+- [x] Status and main topic for next release. This time v5.4: <https://github.com/JabRef/jabref/milestone/23>
+
 ## 2021-09-13
 
 ### What did we achieve since the last call?
