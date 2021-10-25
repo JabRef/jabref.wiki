@@ -50,10 +50,15 @@
 - Planning of this quaterly release
 - Planning of next quaterly release
 
-## 2021-10-25
+## 2021-11-08
 
 - [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone?
-- [ ] https://github.com/JabRef/user-documentation/issues/363
+
+## 2021-10-25
+
+- [x] Uni Basel: Good progress
+- [x] Multilanguage support for docs? https://github.com/JabRef/user-documentation/issues/363 --> There are no volunteers for maintaining translations
+
 
 ## 2021-10-18
 
