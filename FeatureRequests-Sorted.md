@@ -127,7 +127,7 @@ While for text processors (word, LibreOffice), this may be a difficult task, I b
 - Cite while you write : <http://sourceforge.net/p/jabref/feature-requests/371/>
 - running bibtex : <http://sourceforge.net/p/jabref/feature-requests/59/>
 - Changge default option of Push to external Application for Oo Plugin : <http://sourceforge.net/p/jabref/feature-requests/848/>
-- request: pushing citations in Mac OS X apps : <http://sourceforge.net/p/jabref/feature-requests/74/>
+- request: pushing citations in macOS apps : <http://sourceforge.net/p/jabref/feature-requests/74/>
 - Option export style : <http://sourceforge.net/p/jabref/feature-requests/310/>
 - Have database-specific style titles : <http://sourceforge.net/p/jabref/feature-requests/871/>
 - Push citation to emacsclient : <http://sourceforge.net/p/jabref/feature-requests/433/>
@@ -139,7 +139,7 @@ While for text processors (word, LibreOffice), this may be a difficult task, I b
 - Enhance call example: <http://sourceforge.net/p/jabref/feature-requests/289/>
 - Universal Binary on Mac OS: <http://sourceforge.net/p/jabref/feature-requests/593/>
 - iPhone app?: <http://sourceforge.net/p/jabref/feature-requests/678/>
-- request: pushing citations in Mac OS X apps: <http://sourceforge.net/p/jabref/feature-requests/74/>
+- request: pushing citations in macOS apps: <http://sourceforge.net/p/jabref/feature-requests/74/>
 - Please create an AppData file for JabRef: <http://sourceforge.net/p/jabref/feature-requests/865/>
 - Add option for pushing to Emacs use server-start: <http://sourceforge.net/p/jabref/feature-requests/205/>
 - clear button should clear search input field: <http://sourceforge.net/p/jabref/feature-requests/601/>
