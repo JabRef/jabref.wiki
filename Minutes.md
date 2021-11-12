@@ -54,7 +54,7 @@
 
 - [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone?
 - [ ] Linus: Privacy Policy of JabRef? (So people can use JabRef on company computers)
-
+- [ ] GSOC 2022: Now open to non students as well
 
 ## 2021-11-08
 
