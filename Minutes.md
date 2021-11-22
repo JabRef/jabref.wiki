@@ -50,11 +50,21 @@
 - Planning of this quaterly release
 - Planning of next quaterly release
 
-## 2021-11-22
+## 2022-01-17
+
+- [ ] GSoC ideas (also for non-students)
+      GSoC Contributors will be able to choose from multiple size projects ~175 hour (medium) and 350 hour (large). See https://groups.google.com/g/google-summer-of-code-mentors-list/c/LcF9-dh-2nc/m/IfxsEBGdAAAJ?utm_medium=email&utm_source=footer&pli=1 for details
+
+## 2021-12-06
 
 - [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone?
-- [ ] Linus: Privacy Policy of JabRef? (So people can use JabRef on company computers)
-- [ ] GSOC 2022: Now open to non students as well
+
+## 2021-11-22
+
+- [x] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. --> we are looking forward to input
+- [x] Linus: Privacy Policy of JabRef? (So people can use JabRef on company computers)
+  --> List of services, why we are using it, link to their privacy policy
+- [x] GSOC 2022: Now open to non students as well
 
 ## 2021-11-08
 
