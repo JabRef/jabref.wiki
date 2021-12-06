@@ -42,22 +42,37 @@
 
 ## 2022
 
+## 2022-06
+
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
-- February: [Google Season of Docs](https://developers.google.com/season-of-docs/docs/admin-guide) application
-
-## December 2021
-
 - Planning of this quaterly release
 - Planning of next quaterly release
 
+## 2022-02
+
+- [Google Season of Docs](https://developers.google.com/season-of-docs/docs/admin-guide) application
+
 ## 2022-01-17
 
+- [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone?
 - [ ] GSoC ideas (also for non-students)
       GSoC Contributors will be able to choose from multiple size projects ~175 hour (medium) and 350 hour (large). See https://groups.google.com/g/google-summer-of-code-mentors-list/c/LcF9-dh-2nc/m/IfxsEBGdAAAJ?utm_medium=email&utm_source=footer&pli=1 for details
 
+## 2022-01-03
+
+## 2021-12-20
+
 ## 2021-12-06
 
-- [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone?
+- [x] Update from University of Basel appreciated
+- [x] Status and main topic for next release. This time v5.4: <https://github.com/JabRef/jabref/milestone/23> --> we shrunk down the list of important issues for v5.4 - and created v6.0 (with Lucene and advanced LO support)
+- [x] hit the 64k Java limit again: https://bugs.openjdk.java.net/browse/JDK-8240567
+
+## 2021-12-06
+
+- [x] Update from University of Basel appreciated
+- [x] Status and main topic for next release. This time v5.4: <https://github.com/JabRef/jabref/milestone/23> --> we shrunk down the list of important issues for v5.4 - and created v6.0 (with Lucene and advanced LO support)
+- [x] Hit the 64k Java limit again: https://bugs.openjdk.java.net/browse/JDK-8240567
 
 ## 2021-11-22
 
