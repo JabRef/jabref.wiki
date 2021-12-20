@@ -62,6 +62,9 @@
 
 ## 2021-12-20
 
+- Good feedback by University of Basel
+- Make a release today --> https://github.com/JabRef/jabref/releases/tag/v5.4
+
 ## 2021-12-06
 
 - [x] Update from University of Basel appreciated
