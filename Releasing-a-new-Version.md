@@ -47,7 +47,7 @@
 2. `git push origin v5.1` - to push the newly created tag
 3. `git push origin` - to push the `main` branch -- an updated main branch is important for the build of the release to succeed (GitVersion). This update will use the tag pushed in the step before.
 4. Wait the build to complete. DO NOT UPDATE THE `main` BRANCH.
-5. Download binaries from GitHub Actions.
+5. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized)
 
 ## Test Release
 
@@ -75,7 +75,7 @@
 
     - It is very important to do that **BEFORE** GitHub, because of the auto update feature.
     - Use tools/wget
-      - point to the binaries at the build artifacts of GitHub (the ones at https://builds.jabref.org/ also work)
+      - point to the binaries at the build artifacts of GitHub (the ones at https://builds.jabref.org/tag/v5.x also work)
       - After the upload: adjust them under "files".
     - (currently not working) Semi-automatic upload (see Tools - JSON on FossHub)
       - adapt `upload-to-fosshub.json`
@@ -94,6 +94,7 @@
 
 3. [WinGet](https://github.com/microsoft/winget-cli)
 
+   - IMPORTANT: Do this after the GitHub Release 
    - Create a new yml in https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JabRef/JabRef
    - Use [sha256sum](http://manpages.ubuntu.com/manpages/bionic/de/man1/sha256sum.1.html) to calculate the checksum
    - See https://github.com/microsoft/winget-pkgs/pull/505 for an example
