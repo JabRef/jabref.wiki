@@ -131,6 +131,8 @@
       - The commit must not be empty (otherwise no build is triggered)
     - `git push origin master`
 4. Remove old binaries at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/nightly`
+5. Edit snapcract.yml under /snap/ and change the download link to point to the new version cylce
+
 
 ## Spread the word
 
