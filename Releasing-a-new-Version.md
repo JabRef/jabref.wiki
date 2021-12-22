@@ -132,7 +132,7 @@
     - `git push origin master`
 4. Remove old binaries at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/nightly`
 5. Edit snapcract.yml under /snap/ and change the download link to point to the new version cylce
-
+6. Edit https://github.com/JabRef/jabref/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml and change to the new version
 
 ## Spread the word
 
