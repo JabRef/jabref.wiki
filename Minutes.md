@@ -45,20 +45,22 @@
 ## 2022-06
 
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
-- Planning of this quaterly release
-- Planning of next quaterly release
+- Planning of this quarterly release
+- Planning of next quarterly release
 
-## 2022-02
+## 2022-01-31
 
+- [ ] GSoC ideas (also for non-students)
+      GSoC Contributors will be able to choose from multiple size projects ~175 hour (medium) and 350 hours (large). See https://opensource.googleblog.com/2021/11/expanding-google-summer-of-code-in-2022.html and https://groups.google.com/g/google-summer-of-code-mentors-list/c/LcF9-dh-2nc/m/IfxsEBGdAAAJ?utm_medium=email&utm_source=footer&pli=1 for details
 - [Google Season of Docs](https://developers.google.com/season-of-docs/docs/admin-guide) application
 
 ## 2022-01-17
 
 - [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone?
-- [ ] GSoC ideas (also for non-students)
-      GSoC Contributors will be able to choose from multiple size projects ~175 hour (medium) and 350 hour (large). See https://groups.google.com/g/google-summer-of-code-mentors-list/c/LcF9-dh-2nc/m/IfxsEBGdAAAJ?utm_medium=email&utm_source=footer&pli=1 for details
 
 ## 2022-01-03
+
+- Working on PRs
 
 ## 2021-12-20
 
