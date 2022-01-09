@@ -52,6 +52,7 @@
 
 - [ ] GSoC ideas (also for non-students)
       GSoC Contributors will be able to choose from multiple size projects ~175 hour (medium) and 350 hours (large). See https://opensource.googleblog.com/2021/11/expanding-google-summer-of-code-in-2022.html and https://groups.google.com/g/google-summer-of-code-mentors-list/c/LcF9-dh-2nc/m/IfxsEBGdAAAJ?utm_medium=email&utm_source=footer&pli=1 for details
+  - [ ] Organization application [starts February 7th and ends February 21th](https://developers.google.com/open-source/gsoc/timeline) 
 - [Google Season of Docs](https://developers.google.com/season-of-docs/docs/admin-guide) application
 
 ## 2022-01-17
