@@ -95,9 +95,11 @@
 3. [WinGet](https://github.com/microsoft/winget-cli)
 
    - IMPORTANT: Do this after the GitHub Release 
-   - Create a new yml in https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JabRef/JabRef
-   - Use [sha256sum](http://manpages.ubuntu.com/manpages/bionic/de/man1/sha256sum.1.html) to calculate the checksum
-   - See https://github.com/microsoft/winget-pkgs/pull/505 for an example
+   - ~Create a new yml in https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JabRef/JabRef~
+   - ~Use [sha256sum](http://manpages.ubuntu.com/manpages/bionic/de/man1/sha256sum.1.html) to calculate the checksum~
+   - ~See https://github.com/microsoft/winget-pkgs/pull/505 for an example~
+   - Get wingetcreate `winget install wingetcreate`
+   - On windows run `wingetcreate.exe update --urls https://github.com/JabRef/jabref/releases/download/v5.5/JabRef-5.5.msi --version 5.5.60000 jabref.jabref` with the proper version and url. A bot should automatically start the upgrade workflow in github.com/microsoft/winget-pkgs.
 
 ## Prepare for next version
 
