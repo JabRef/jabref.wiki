@@ -16,7 +16,7 @@ This wiki is intended for core developers of JabRef.
   * [Setup a local Workspace - step-by-step](https://devdocs.jabref.org/guidelines-for-setting-up-a-local-workspace/)
   * [Code Howtos](https://devdocs.jabref.org/code-howtos): tips and tricks for coders.
   - How to contribute: <https://contribute.jabref.org>.
-  - Information about BibTeX: <https://docs.jabref.org/fields>
+  - Information about BibTeX: <https://docs.jabref.org/advanced/fields>
 
 ## General Information Available in this Wiki
 
