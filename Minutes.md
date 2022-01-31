@@ -48,6 +48,10 @@
 - Planning of this quarterly release
 - Planning of next quarterly release
 
+## 2022-02-14
+
+- [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone?
+
 ## 2022-01-31
 
 - [ ] GSoC ideas (also for non-students)
@@ -57,7 +61,7 @@
 
 ## 2022-01-17
 
-- [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone?
+- Exchange
 
 ## 2022-01-03
 
