@@ -18,7 +18,7 @@
 - [ ] Are there failing tests?
 - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
 - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
-- [ ] Status and main topic for next release. This time v5.4: <https://github.com/JabRef/jabref/milestone/23>
+- [ ] Status and main topic for next release. This time v5.6: <https://github.com/JabRef/jabref/milestone/25>
 
 ### Other Discussions
 
@@ -48,12 +48,10 @@
 - Planning of this quarterly release
 - Planning of next quarterly release
 
-## 2022-02-14
+## 2022-02-18
 
-- [ ] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone?
-- [ ] Checkup GSoC
-  * Time line: https://developers.google.com/open-source/gsoc/timeline
-  * GSoC Contributors will be able to choose from multiple size projects ~175 hour (medium) and 350 hours (large). See https://opensource.googleblog.com/2021/11/expanding-google-summer-of-code-in-2022.html and https://groups.google.com/g/google-summer-of-code-mentors-list/c/LcF9-dh-2nc/m/IfxsEBGdAAAJ?utm_medium=email&utm_source=footer&pli=1 for details
+- [x] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone? --> Postponed to JabCon
+- [x] Checkup GSoC --> application filed; descriptions can still be updated
 
 ## 2022-01-31
 
