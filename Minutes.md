@@ -24,7 +24,9 @@
 
 ### Maintenance tasks
 
-- [ ] Status of PRs: <https://github.com/JabRef/jabref/pulls>
+- [ ] Status of PRs: 
+  - [ ] Code: <https://github.com/JabRef/jabref/pulls>
+  - [ ] Documentation: <https://github.com/JabRef/user-documentation/pulls>
 - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - [ ] Discuss "Discussion" column of "For Future" <https://github.com/JabRef/jabref/projects/10>
 
