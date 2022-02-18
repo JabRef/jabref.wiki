@@ -140,4 +140,5 @@
 
 1. Add news text to the GitHub release
 2. Write a blog entry
-3. Follow https://github.com/JabRef/jabref/wiki/Information-update-after-a-release/
+3. Write a news entry at https://discourse.jabref.org/c/news/5
+4. Follow https://github.com/JabRef/jabref/wiki/Information-update-after-a-release/
