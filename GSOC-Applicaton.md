@@ -1,4 +1,5 @@
-For a successful application to JabRef, provide this information:
+For a successful application to JabRef, provide this information and make sure to make yourself familiar with the [Code Contribution Guide](https://devdocs.jabref.org/)
+
 
 ##  PERSONAL INFORMATION
 - Name, Background, Country of Origin, Previous Experiences
