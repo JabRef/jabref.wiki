@@ -50,6 +50,13 @@
 - Planning of this quarterly release
 - Planning of next quarterly release
 
+## 2022-03-28
+
+- [x] GSoC: Discussions of current candidates
+- [x] Are there failing tests?
+- [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- [x] Status and main topic for next release. This time v5.6: <https://github.com/JabRef/jabref/milestone/25>
+
 ## 2022-02-18
 
 - [x] Christoph: Feedback on https://github.com/JabRef/jabref/pull/7825 --> general color design. Should we hire someone? --> Postponed to JabCon
