@@ -7,48 +7,47 @@
 - [ ] Start IntelliJ
 - [ ] Change screen resolution to 1920x1200 (because this is the maximum resoultion all participants have)
 
-### What did we achieve since the last call?
-
-- [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
-- [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
-- [ ] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/JabRef/jabref/projects/11> --> will be archived
-
-### What are important things to do?
-
-- [ ] Are there failing tests?
-- [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
-- [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
-- [ ] Status and main topic for next release. This time v5.6: <https://github.com/JabRef/jabref/milestone/25>
-
-### Other Discussions
-
-### Maintenance tasks
+### Agenda
 
 - [ ] Status of PRs: 
   - [ ] Code: <https://github.com/JabRef/jabref/pulls>
   - [ ] Documentation: <https://github.com/JabRef/user-documentation/pulls>
-- [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
-- [ ] Discuss "Discussion" column of "For Future" <https://github.com/JabRef/jabref/projects/10>
+- What are important things to do?
+  - [ ] Are there failing tests?
+  - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+  - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+- What did we achieve since the last call?
+  - [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
+  - [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
+  - [ ] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/JabRef/jabref/projects/11> --> will be archived
+- [ ] Status and main topic for next release. This time v5.6: <https://github.com/JabRef/jabref/milestone/25>
+- Maintenance tasks
+  - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
+  - [ ] Discuss "Discussion" column of "For Future" <https://github.com/JabRef/jabref/projects/10>
+- Planning of next two weeks
+  - [ ] Assign issues and PRs to JabRef Maintainers: <https://github.com/JabRef/jabref/projects/11>
+- Prioritization
+  - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
+  - [ ] Review of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5>
+  - [ ] Review of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7>
+  - [ ] Review "Candidates for university projects": <https://github.com/JabRef/jabref/projects/9>
+    - Think of putting something of "Features & Enhancements", "JabRef UI Improvements", or "For Future" here
 
-### Planning of next two weeks
+## JabCon
 
-- [ ] Assign issues and PRs to JabRef Maintainers: <https://github.com/JabRef/jabref/projects/11>
-
-### Prioritization
-
-- [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
-- [ ] Review of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5>
-- [ ] Review of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7>
-- [ ] Review "Candidates for university projects": <https://github.com/JabRef/jabref/projects/9>
-  - Think of putting something of "Features & Enhancements", "JabRef UI Improvements", or "For Future" here
-
-## 2022
+- JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
 
 ## 2022-06
 
-- JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
 - Planning of this quarterly release
 - Planning of next quarterly release
+
+## 2022-04-25
+
+## 2022-04-11
+
+- [x] GSoC: Feedback on new proposal. No proposal for [Apache Thymeleaf](https://github.com/JabRef/www.jabref.org/blob/main/GSoC2022.md#apache-velocity-or-thymeleaf-as-template-engine) existing yet.
+- [x] Status and main topic for next release. This time v5.6: <https://github.com/JabRef/jabref/milestone/25>
 
 ## 2022-03-28
 
