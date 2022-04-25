@@ -42,7 +42,12 @@
 - Planning of this quarterly release
 - Planning of next quarterly release
 
+## 2022-05-09
+
 ## 2022-04-25
+
+- We merged some pull requests
+- We headed to a release
 
 ## 2022-04-11
 
