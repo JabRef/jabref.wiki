@@ -56,19 +56,6 @@
   - `xcrun stapler validate JabRef-5.3.dmg`
   - `pkgutil --check-signature JabRef-5.3.pkg`
 
-## Release to Ubuntu Store
-
-1. Checkout new branch `snapcraft` from the tag
-2. Push this branch
-3. GitHub actions build the `snap` file.
-  - https://github.com/JabRef/jabref/blob/main/.github/workflows/snap.yml --> https://github.com/JabRef/jabref/actions/workflows/snap.yml
-4. @koppor:
-  - Go to <https://snapcraft.io/jabref/releases> and release the build version to `beta`.
-  - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
-5. On Ubuntu `snap install --beta jabref`
-6. Test whether JabRef shows the right version
-7. Update the download url for the new dev versions in the [snap/snapcraft.yml](https://github.com/JabRef/jabref/blob/main/snap/snapcraft.yaml)
-
 ## Publish Binaries
 
 1. FossHub (via developer account)
@@ -100,6 +87,19 @@
    - ~See https://github.com/microsoft/winget-pkgs/pull/505 for an example~
    - Get wingetcreate `winget install wingetcreate`
    - On windows run `wingetcreate.exe update --urls https://github.com/JabRef/jabref/releases/download/v5.5/JabRef-5.5.msi --version 5.5.60000 jabref.jabref` with the proper version and url. A bot should automatically start the upgrade workflow in github.com/microsoft/winget-pkgs.
+
+## Release to Ubuntu Store
+
+1. Checkout new branch `snapcraft` from the tag
+1. Adapt `snapcraft.yml` to point to the `jar` linked at the GitHub tag.
+2. Push this branch
+3. GitHub actions builds the `snap` file.
+   - https://github.com/JabRef/jabref/blob/main/.github/workflows/snap.yml --> https://github.com/JabRef/jabref/actions/workflows/snap.yml
+4. @koppor:
+   - Go to <https://snapcraft.io/jabref/releases> and release the build version to `beta`.
+   - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
+5. On Ubuntu `snap install --beta jabref`
+6. Test whether JabRef shows the right version
 
 ## Prepare for next version
 
@@ -133,12 +133,12 @@
       - The commit must not be empty (otherwise no build is triggered)
     - `git push origin master`
 4. Remove old binaries at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/nightly`
-5. Edit snapcract.yml under /snap/ and change the download link to point to the new version cylce
-6. Edit https://github.com/JabRef/jabref/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml and change to the new version
+5. Edit `snapcract.yml` under `/snap/` and change the download link to point to the new version cycle
+6. Edit <https://github.com/JabRef/jabref/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml> and change to the new version
 
 ## Spread the word
 
 1. Add news text to the GitHub release
-2. Write a blog entry
-3. Write a news entry at https://discourse.jabref.org/c/news/5
-4. Follow https://github.com/JabRef/jabref/wiki/Information-update-after-a-release/
+2. Write a blog entry (at https://github.com/JabRef/blog.jabref.org/).
+3. Write a news entry at <https://discourse.jabref.org/c/news/5>
+4. Follow <https://github.com/JabRef/jabref/wiki/Information-update-after-a-release/>
