@@ -20,7 +20,7 @@
   - [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
   - [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
   - [ ] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/JabRef/jabref/projects/11> --> will be archived
-- [ ] Status and main topic for next release. This time v5.6: <https://github.com/JabRef/jabref/milestone/25>
+- [ ] Status and main topic for next release. This time v5.7: <https://github.com/JabRef/jabref/milestone/26>
 - Maintenance tasks
   - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
   - [ ] Discuss "Discussion" column of "For Future" <https://github.com/JabRef/jabref/projects/10>
