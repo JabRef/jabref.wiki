@@ -9,13 +9,13 @@
 
 ### Agenda
 
+- What are important things to do?
+  - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+  - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+  - [ ] Are there failing tests?
 - [ ] Status of PRs: 
   - [ ] Code: <https://github.com/JabRef/jabref/pulls>
   - [ ] Documentation: <https://github.com/JabRef/user-documentation/pulls>
-- What are important things to do?
-  - [ ] Are there failing tests?
-  - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
-  - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - What did we achieve since the last call?
   - [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
   - [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
@@ -23,26 +23,30 @@
 - [ ] Status and main topic for next release. This time v5.7: <https://github.com/JabRef/jabref/milestone/26>
 - Maintenance tasks
   - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
-  - [ ] Discuss "Discussion" column of "For Future" <https://github.com/JabRef/jabref/projects/10>
-- Planning of next two weeks
-  - [ ] Assign issues and PRs to JabRef Maintainers: <https://github.com/JabRef/jabref/projects/11>
 - Prioritization
   - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
   - [ ] Review of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5>
   - [ ] Review of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7>
   - [ ] Review "Candidates for university projects": <https://github.com/JabRef/jabref/projects/9>
     - Think of putting something of "Features & Enhancements", "JabRef UI Improvements", or "For Future" here
+  - [ ] Discuss "Discussion" column of "For Future" <https://github.com/JabRef/jabref/projects/10>
 
 ## JabCon
 
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
 
-## 2022-06
+## 2022-08
 
-- Planning of this quarterly release
-- Planning of next quarterly release
+- Release before JabCon
+
+## 2022-05-23
+
+- [x] GSoC: We got one mentee - welcome Houssem!
+- Discussions as usual
 
 ## 2022-05-09
+
+- Reviewed PRs, finalized on PR
 
 ## 2022-04-25
 
