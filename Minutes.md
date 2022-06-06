@@ -39,6 +39,10 @@
 
 - Release before JabCon
 
+## 2022-06-06
+
+- Worked on DevCall issues
+
 ## 2022-05-23
 
 - [x] GSoC: We got one mentee - welcome Houssem!
