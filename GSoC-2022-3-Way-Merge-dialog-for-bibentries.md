@@ -4,7 +4,7 @@
 | __Primary repository__ | [JabRef/jabref]                           |
 | __Project name__       | 3-Way-Merge dialog for bibentries         |
 | __Project mentors__    | @Siedlerchr, @calixtus, @koppor et al.    |
-| __Project page__       | [Google Summer of Code 2022 Project Page](https://summerofcode.withgoogle.com/organizations/jabref-ev/programs/2022/proposals/details/yEig9tIv) |
+| __Project page__       | [Google Summer of Code 2022 Project Page](https://summerofcode.withgoogle.com/programs/2022/projects/yn3uYVWW) |
 | __Status__             | Work in progress                          |
 
 ## Project plan
