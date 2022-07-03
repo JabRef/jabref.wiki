@@ -16,6 +16,8 @@
 - [ ] Status of PRs: 
   - [ ] Code: <https://github.com/JabRef/jabref/pulls>
   - [ ] Documentation: <https://github.com/JabRef/user-documentation/pulls>
+  - [ ] JabRef Browser extension: <https://github.com/JabRef/JabRef-Browser-Extension/pulls>
+  - [ ] From time to time: Check outher repositories at <https://github.com/JabRef>
 - What did we achieve since the last call?
   - [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
   - [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
