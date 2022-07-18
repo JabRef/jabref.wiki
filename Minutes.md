@@ -17,7 +17,7 @@
   - [ ] Code: <https://github.com/JabRef/jabref/pulls>
   - [ ] Documentation: <https://github.com/JabRef/user-documentation/pulls>
   - [ ] JabRef Browser extension: <https://github.com/JabRef/JabRef-Browser-Extension/pulls>
-  - [ ] From time to time: Check outher repositories at <https://github.com/JabRef>
+  - [ ] From time to time: Check other repositories at <https://github.com/JabRef>
 - What did we achieve since the last call?
   - [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
   - [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
@@ -37,9 +37,15 @@
 
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
 
-## 2022-08
+## 2022-08-01
 
-- Release before JabCon
+- [ ] Check CiteSeer fetcher
+- [ ] Release before JabCon
+
+## 2022-07-18
+
+- Worked on DevCall issues
+- CiteSeer is down
 
 ## 2022-06-06
 
