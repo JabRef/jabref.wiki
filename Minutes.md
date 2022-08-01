@@ -22,6 +22,7 @@
   - [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
   - [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
   - [ ] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/JabRef/jabref/projects/11> --> will be archived
+  - [ ] "done" cards of candidates of university projects - https://github.com/orgs/JabRef/projects/3/views/1
 - [ ] Status and main topic for next release. This time v5.7: <https://github.com/JabRef/jabref/milestone/26>
 - Maintenance tasks
   - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
@@ -37,10 +38,14 @@
 
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
 
-## 2022-08-01
+## 2022-08-15
 
 - [ ] Check CiteSeer fetcher
 - [ ] Release before JabCon
+
+## 2022-08-01
+
+- Worked on DevCall issues
 
 ## 2022-07-18
 
