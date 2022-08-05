@@ -90,15 +90,9 @@
    - If the bot does not start, create a pull request to the winget-manifests repository with the files provided by wingetcreate. An example PR can be found here: https://github.com/microsoft/winget-pkgs/pull/58769
 
 ## Release to Ubuntu Store
-
-1. Checkout new branch `snapcraft` from the tag
-1. Adapt `snapcraft.yml` to point to the `jar` linked at the GitHub tag.
-2. Push this branch
-3. GitHub actions builds the `snap` file.
-   - https://github.com/JabRef/jabref/blob/main/.github/workflows/snap.yml --> https://github.com/JabRef/jabref/actions/workflows/snap.yml
-4. @koppor:
-   - Go to <https://snapcraft.io/jabref/releases> and release the build version to `beta`.
-   - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
+ - Trigger the [Snap Workflow](https://github.com/JabRef/jabref/actions/workflows/snap.yml) for the release tag e.g. v5.7 manually 
+ - Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. The release version number should be ending in .60000
+ - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
 5. On Ubuntu `snap install --beta jabref`
 6. Test whether JabRef shows the right version
 
