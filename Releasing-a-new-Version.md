@@ -90,11 +90,12 @@
    - If the bot does not start, create a pull request to the winget-manifests repository with the files provided by wingetcreate. An example PR can be found here: https://github.com/microsoft/winget-pkgs/pull/58769
 
 ## Release to Ubuntu Store
- - Trigger the [Snap Workflow](https://github.com/JabRef/jabref/actions/workflows/snap.yml) for the release tag e.g. v5.7 manually 
- - Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. The release version number should be ending in .60000
+
+1. Trigger the [Snap Workflow](https://github.com/JabRef/jabref/actions/workflows/snap.yml) for the release tag e.g. v5.7 manually 
+2. Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. The release version number should be ending in .60000
  - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
-5. On Ubuntu `snap install --beta jabref`
-6. Test whether JabRef shows the right version
+3. On Ubuntu `snap install --beta jabref`
+4. Test whether JabRef shows the right version
 
 ## Prepare for next version
 
@@ -130,6 +131,10 @@
 4. Remove old binaries at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/nightly`
 5. Edit `snapcract.yml` under `/snap/` and change the download link to point to the new version cycle
 6. Edit <https://github.com/JabRef/jabref/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml> and change to the new version
+7. Check the Milestone list at https://github.com/JabRef/jabref/milestones
+   - Go to the milestone of the currently released version.
+   - Move all open issues to the next milestone
+   - Close the milestone
 
 ## Spread the word
 
