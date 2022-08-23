@@ -4,7 +4,7 @@
 
 You can use our IBAN listed in our [imprint](https://www.jabref.org/impressum.html) (currently in German only).
 
-Since September 2020, we are a non-profit organization. Thus, at least in Germany, your donations can be deducted from your tax. Until 200€ you do not need any receit from our side. See <https://www.vlh.de/kaufen-investieren/spenden-beitraege/bei-spenden-bis-200-euro-reicht-ein-einfacher-nachweis.html> for details.
+Since September 2020, we are a non-profit organization. Thus, at least in Germany, your donations can be deducted from your tax. Until €200 you do not need any receipt from our side. See <https://www.vlh.de/kaufen-investieren/spenden-beitraege/bei-spenden-bis-200-euro-reicht-ein-einfacher-nachweis.html> for details.
 
 Please use [this Amazon link](http://www.amazon.de/b?_encoding=UTF8&camp=1638&creative=6742&linkCode=ur2&node=13690631&site-redirect=de&tag=jabref-21) to start your Amazon ordering. This gives us funding without any additional costs for you! Alternatively, visit [our sponsors](http://www.jabref.org/#backing).
 
@@ -13,7 +13,9 @@ To **donate regularly**, please visit either,
 * https://github.com/sponsors/JabRef
 * https://www.jabref.org/paypal
 
-If every reader donated **5€**, the developers would only have to invest their free time and not any material goods for JabRef development.
+GitHub sponsors also offer one-time donation possibilities and is preferred over PayPal due to lower processing fees.
+
+If every reader donated **€5**, the developers would only have to invest their leisure time and not any material goods for JabRef development.
 
 ## Usage of donations
 
