@@ -103,6 +103,6 @@ In this PR, I completed the first and second milestones listed in my proposal, w
 - [x] Improve diff highlighting.
 - [x] Implement keyword merging as described in koppor#12.
 
-
+### References
 [^1]:
     Simon, Martin K., et al. “Analyzing the Importance of JabRef Features from the User Perspective.” ZEUS. 2019
