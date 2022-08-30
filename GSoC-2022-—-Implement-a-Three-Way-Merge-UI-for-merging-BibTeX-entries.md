@@ -10,12 +10,23 @@
 
 
 ## Project Summary
+Merging duplicates and resolving conflicts is a major use case for JabRef users, according to a 2019 research conducted by JabRef developers [^1]
+
+Currently, both features are implemented using a two-way merge UI. This often leads to a poor user experience as users cannot see the merged entry immediately. 
+
+The goal of this project is to design and implement a new UI concept for merging entries that allow for a three-way merge. As well as implementing additional new features for making the merging process as easy and convenient as possible.
 
 ### Pull Requests to *main* branch
 
 ###### GSOC Related
 
-####  [#8945]() — [GSOC22] - A - Implement a fully functional three way merge UI
+####  [#8945](https://github.com/JabRef/jabref/pull/8945) — [GSOC22] - A - Implement a fully functional three way merge UI
+
+In this PR, I completed the first and second milestones listed in my proposal, which include designing and implementing a 3-way merge UI and replacing the existing merge UI with the new one in components that depend on it, which are:
+
+- Duplicate resolver dialog
+- External changes resolver dialog
+- Merge entries dialog
 
 #### [#9022](https://github.com/JabRef/jabref/pull/9022) — [GSOC22] - B - Implement merging fields in the three way merge UI
 
@@ -91,3 +102,7 @@
 - [ ] Implement synchronized scrolling and make soft-wrap optional.
 - [x] Improve diff highlighting.
 - [x] Implement keyword merging as described in koppor#12.
+
+
+[^1]:
+    Simon, Martin K., et al. “Analyzing the Importance of JabRef Features from the User Perspective.” ZEUS. 2019
