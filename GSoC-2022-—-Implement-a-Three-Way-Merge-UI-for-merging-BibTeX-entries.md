@@ -98,8 +98,8 @@ In this PR, I completed the first and second milestones listed in my proposal, w
 
 - [x] Deliver a fully functional 3-way merge #6190.
 - [x] Deliver a new UI concept for merging entries.
-- [ ] Implement Previous Difference/Next Difference.
-- [ ] Implement synchronized scrolling and make soft-wrap optional.
+- [ ] ~~Implement Previous Difference/Next Difference.~~ *(Turns out to be useless as most users don't have that many fields and no one asked for it)*
+- [ ] ~~Implement synchronized scrolling and make soft-wrap optional.~~ *(It was decided that this is useless)*
 - [x] Improve diff highlighting.
 - [x] Implement keyword merging as described in koppor#12.
 
