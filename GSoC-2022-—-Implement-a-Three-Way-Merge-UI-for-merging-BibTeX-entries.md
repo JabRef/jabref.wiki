@@ -29,16 +29,12 @@ In this PR, I completed the first and second milestones listed in my proposal, w
 - Merge entries dialog
 
 #### [#9022](https://github.com/JabRef/jabref/pull/9022) — [GSOC22] - B - Implement merging fields in the three way merge UI
-
 #### [#9021](https://github.com/JabRef/jabref/pull/9021) — [GSOC22] - C - Improve the external changes resolver dialog
-
 #### [#9069](https://github.com/JabRef/jabref/pull/9069) — [GSOC22] - D - Test the Three Way Merge UI
-
 #### [#8994](https://github.com/JabRef/jabref/pull/8994) — Fix external group metadata changes are not merged
-
 #### [#9088](https://github.com/JabRef/jabref/pull/9088) — Show a warning in the merge dialog when authors are the same but formatted differently
-
 #### [#9057](https://github.com/JabRef/jabref/pull/9057) — Add the three-way merge changes to CHANGELOG.md 
+#### [#9110](https://github.com/JabRef/jabref/pull/9110) — Hide diffs when one of the field values is blank a.k.a no conflict 
 
 ###### Outside of GSOC
 
@@ -98,7 +94,7 @@ In this PR, I completed the first and second milestones listed in my proposal, w
 
 - [x] Deliver a fully functional 3-way merge #6190.
 - [x] Deliver a new UI concept for merging entries.
-- [ ] ~~Implement Previous Difference/Next Difference.~~ *(Turns out to be useless as most users don't have that many fields and no one asked for it)*
+- [ ] ~~Implement Previous Difference/Next Difference.~~ *(Turns out to be useless as most users don't have that many fields)*
 - [ ] ~~Implement synchronized scrolling and make soft-wrap optional.~~ *(It was decided that this is useless)*
 - [x] Improve diff highlighting.
 - [x] Implement keyword merging as described in koppor#12.
