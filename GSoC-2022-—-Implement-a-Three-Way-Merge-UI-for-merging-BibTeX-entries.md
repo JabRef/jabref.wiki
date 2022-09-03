@@ -77,14 +77,13 @@ In this PR, I completed the first and second milestones listed in my proposal, w
 - [x] Merge keywords koppor#12.
 - [x] Assign merged entry to all groups of input entries #8024.
 - [x] Fix trimmed spaces in merge dialog koppor#371.
-- [ ] And others. -- ?
 
 #### Aug. 15 - Aug. 28 (2 weeks)
 
 - [ ] Milestone 4: Update user documentation and write tests (required)
 - [ ] Update Find duplicates documentation.
 - [ ] Update Merge entries documentation.
-- [ ] Write tests.
+- [x] Write tests.
 
 #### Aug. 29 - Sep. 12 (2 weeks)
 
