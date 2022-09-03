@@ -50,14 +50,14 @@ In this PR, I completed the first and second milestones listed in my proposal, w
 
 
 | Light Theme  | <img src="https://user-images.githubusercontent.com/21198231/188290779-1c4deb51-80e7-4533-88c9-be9c3a4a02a6.png" height="390px"></img> |
-| ------------- | ------------- |
+| :-------------: | :-------------: |
 | **Dark Theme** |<img src="https://user-images.githubusercontent.com/21198231/188290784-6b22af2d-3510-415e-ad5c-62822eb66115.png" height="390px"></img>|
 
 ____
 #### The External Changes Resolver Dialog
 
 | Light Theme  | <img src="https://user-images.githubusercontent.com/21198231/185716838-33402eeb-c86b-4668-a3e9-0fe5ce7b9fba.png" height="390px"></img> |
-| ------------- | ------------- |
+| :-------------: | :-------------: |
 | **Dark Theme** |<img src="https://user-images.githubusercontent.com/21198231/185716881-528ded9d-8468-44e5-9077-22b761b833b9.png" height="390px"></img>|
 
 ### Blog Posts
