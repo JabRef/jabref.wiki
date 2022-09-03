@@ -44,6 +44,21 @@ In this PR, I completed the first and second milestones listed in my proposal, w
 #### [#8939](https://github.com/JabRef/jabref/pull/8939) — Fix theme switching exception
 #### [#8973](https://github.com/JabRef/jabref/pull/8973) — Improve Automatic Field Editor Dialog
 #### [#8993](https://github.com/JabRef/jabref/pull/8993) — Sync group view mode and main table
+### Screenshots
+
+#### The Duplicate Resolver Dialog
+
+
+| Light Theme  | <img src="https://user-images.githubusercontent.com/21198231/188290779-1c4deb51-80e7-4533-88c9-be9c3a4a02a6.png" height="390px"></img> |
+| ------------- | ------------- |
+| **Dark Theme** |<img src="https://user-images.githubusercontent.com/21198231/188290784-6b22af2d-3510-415e-ad5c-62822eb66115.png" height="390px"></img>|
+
+____
+#### The External Changes Resolver Dialog
+
+| Light Theme  | <img src="https://user-images.githubusercontent.com/21198231/185716838-33402eeb-c86b-4668-a3e9-0fe5ce7b9fba.png" height="390px"></img> |
+| ------------- | ------------- |
+| **Dark Theme** |<img src="https://user-images.githubusercontent.com/21198231/185716881-528ded9d-8468-44e5-9077-22b761b833b9.png" height="390px"></img>|
 
 ### Blog Posts
 - [GSOC22 — Implement a Three Way Merge UI for merging BibTeX entries](https://blog.jabref.org/#august-13-2022-%E2%80%93-gsoc22-%E2%80%94-implement-a-three-way-merge-ui-for-mer)
