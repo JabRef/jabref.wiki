@@ -49,16 +49,16 @@ In this PR, I completed the first and second milestones listed in my proposal, w
 #### The Duplicate Resolver Dialog
 
 
-| Light Theme  | <img src="https://user-images.githubusercontent.com/21198231/188290779-1c4deb51-80e7-4533-88c9-be9c3a4a02a6.png" width="960px"></img> |
+| Light Theme  | <img src="https://user-images.githubusercontent.com/21198231/188290779-1c4deb51-80e7-4533-88c9-be9c3a4a02a6.png" width="1280px"></img> |
 | :-------------: | :-------------: |
-| **Dark Theme** |<img src="https://user-images.githubusercontent.com/21198231/188290784-6b22af2d-3510-415e-ad5c-62822eb66115.png" width="960px"></img>|
+| **Dark Theme** |<img src="https://user-images.githubusercontent.com/21198231/188290784-6b22af2d-3510-415e-ad5c-62822eb66115.png" width="1280px"></img>|
 
 ____
 #### The External Changes Resolver Dialog
 
-| Light Theme  | <img src="https://user-images.githubusercontent.com/21198231/185716838-33402eeb-c86b-4668-a3e9-0fe5ce7b9fba.png" width="720.x"></img> |
+| Light Theme  | <img src="https://user-images.githubusercontent.com/21198231/185716838-33402eeb-c86b-4668-a3e9-0fe5ce7b9fba.png" width="1280px"></img> |
 | :-------------: | :-------------: |
-| **Dark Theme** |<img src="https://user-images.githubusercontent.com/21198231/185716881-528ded9d-8468-44e5-9077-22b761b833b9.png" width="720px"></img>|
+| **Dark Theme** |<img src="https://user-images.githubusercontent.com/21198231/185716881-528ded9d-8468-44e5-9077-22b761b833b9.png" width="1280px"></img>|
 
 ### Blog Posts
 - [GSOC22 — Implement a Three Way Merge UI for merging BibTeX entries](https://blog.jabref.org/#august-13-2022-%E2%80%93-gsoc22-%E2%80%94-implement-a-three-way-merge-ui-for-mer)
