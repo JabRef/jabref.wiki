@@ -9,15 +9,13 @@
 
 ## Coding focus
 
-- Shared Database (refactoring - deadlock) (@Chris)
+- Shared Database (refactoring / deadlock) (@Chris)
 - Lucene Search (@Benedikt) - from remote
 - SLR (@Dominik & @Olly & @Kevin)
 - Fix bugs in groups panel (@Chris)
 - Loading of database (@Olly & @Chris)
 - Finish preferences migration to new pattern (@Carl)
-    - CleanupPreferences
-    - PushToApplicationPreferences
-    - ExternalApplicationPreferences
+    - CleanupPreferences, PushToApplicationPreferences, ExternalApplicationPreferences
 - Fix JLink 64k method too large bug (@Olly)
 
 ## e.V.
@@ -37,14 +35,9 @@
 
 ### On Site
 
-- Olly
-- Carl
-- Chris
-- Kevin
+@Olly, @Carl, @Chris, @Kevin
 
 ### Remote
 
-- Benedikt 
-- Dominik
-- Thilo
+@Benedikt, @Dominik, @Thilo
 
