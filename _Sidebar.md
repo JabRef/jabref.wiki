@@ -18,3 +18,4 @@
   - [GSoc 2019 - Bidirectional Integration — Paper Writing — LaTeX and JabRef 5.0](https://gist.github.com/davidemdot/ca69c21081964d5d56cc18bae68251e3)
 - JabCon Archive
     - [[JabCon 2021]]
+    - [[JabCon 2022]]
