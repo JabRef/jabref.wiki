@@ -35,6 +35,7 @@ In this PR, I completed the first and second milestones listed in my proposal, w
 #### [#9088](https://github.com/JabRef/jabref/pull/9088) — Show a warning in the merge dialog when authors are the same but formatted differently
 #### [#9057](https://github.com/JabRef/jabref/pull/9057) — Add the three-way merge changes to CHANGELOG.md 
 #### [#9110](https://github.com/JabRef/jabref/pull/9110) — Hide diffs when one of the field values is blank a.k.a no conflict 
+#### [#9140](https://github.com/JabRef/jabref/pull/9140) — Clarify the duplicates resolver dialog actions
 
 ###### Outside of GSOC
 
