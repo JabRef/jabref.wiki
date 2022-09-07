@@ -96,9 +96,9 @@ ____
 
 #### Aug. 15 - Aug. 28 (2 weeks)
 
-- [ ] Milestone 4: Update user documentation and write tests (required)
-- [ ] Update Find duplicates documentation.
-- [ ] Update Merge entries documentation.
+- [x] Milestone 4: Update user documentation and write tests (required)
+- [x] Update Find duplicates documentation.
+- [x] Update Merge entries documentation.
 - [x] Write tests.
 
 #### Aug. 29 - Sep. 12 (2 weeks)
