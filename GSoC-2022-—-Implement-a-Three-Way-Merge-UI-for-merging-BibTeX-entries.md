@@ -36,6 +36,7 @@ In this PR, I completed the first and second milestones listed in my proposal, w
 #### [#9057](https://github.com/JabRef/jabref/pull/9057) — Add the three-way merge changes to CHANGELOG.md 
 #### [#9110](https://github.com/JabRef/jabref/pull/9110) — Hide diffs when one of the field values is blank a.k.a no conflict 
 #### [#9140](https://github.com/JabRef/jabref/pull/9140) — Clarify the duplicates resolver dialog actions
+#### [user-documentation#404](https://github.com/JabRef/user-documentation/pull/404) — Update Merge entries dialog documentation
 
 ###### Outside of GSOC
 
