@@ -46,6 +46,8 @@ In this PR, I completed the first and second milestones listed in my proposal, w
 #### [#8939](https://github.com/JabRef/jabref/pull/8939) — Fix theme switching exception
 #### [#8973](https://github.com/JabRef/jabref/pull/8973) — Improve Automatic Field Editor Dialog
 #### [#8993](https://github.com/JabRef/jabref/pull/8993) — Sync group view mode and main table
+#### [#9150](https://github.com/JabRef/jabref/pull/9150) — Fix missing CSS for some dialogs
+
 ### Screenshots
 
 #### The Duplicate Resolver Dialog
