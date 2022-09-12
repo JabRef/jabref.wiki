@@ -30,7 +30,7 @@
   - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
   - [ ] Review of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5>
   - [ ] Review of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7>
-  - [ ] Review "Candidates for university projects": <https://github.com/JabRef/jabref/projects/9>
+  - [ ] Review "Candidates for university projects": <https://github.com/orgs/JabRef/projects/3>
     - Think of putting something of "Features & Enhancements", "JabRef UI Improvements", or "For Future" here
   - [ ] Discuss "Discussion" column of "For Future" <https://github.com/JabRef/jabref/projects/10>
 
