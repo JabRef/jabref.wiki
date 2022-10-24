@@ -11,11 +11,11 @@
   - [[GSoC 2022 - Apache Lucene Search]]
   - [[GSoC 2021 - Improve pdf support in JabRef]]
   - [GSoC 2021 - Microsoft Word Integration](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration)
+  - [GSoc 2019 - Bidirectional Integration — Paper Writing — LaTeX and JabRef 5.0](https://gist.github.com/davidemdot/ca69c21081964d5d56cc18bae68251e3)
 
 - Release
     - [[Releasing a new version]]
     - [[Information update after a release]]
-  - [GSoc 2019 - Bidirectional Integration — Paper Writing — LaTeX and JabRef 5.0](https://gist.github.com/davidemdot/ca69c21081964d5d56cc18bae68251e3)
 - JabCon Archive
     - [[JabCon 2021]]
     - [[JabCon 2022]]
