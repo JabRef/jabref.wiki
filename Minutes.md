@@ -9,6 +9,11 @@
 
 ### Agenda
 
+- What did we achieve since the last call?
+  - [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
+  - [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
+  - [ ] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/JabRef/jabref/projects/11> --> will be archived
+  - [ ] "done" cards of candidates of university projects - https://github.com/orgs/JabRef/projects/3/views/1
 - What are important things to do?
   - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
   - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
@@ -18,11 +23,6 @@
   - [ ] Documentation: <https://github.com/JabRef/user-documentation/pulls>
   - [ ] JabRef Browser extension: <https://github.com/JabRef/JabRef-Browser-Extension/pulls>
   - [ ] From time to time: Check other repositories at <https://github.com/JabRef>
-- What did we achieve since the last call?
-  - [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
-  - [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
-  - [ ] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/JabRef/jabref/projects/11> --> will be archived
-  - [ ] "done" cards of candidates of university projects - https://github.com/orgs/JabRef/projects/3/views/1
 - [ ] Status and main topic for next release. This time v5.8: <https://github.com/JabRef/jabref/milestone/27>
 - Maintenance tasks
   - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
