@@ -14,8 +14,9 @@
   - [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
   - [ ] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/JabRef/jabref/projects/11> --> will be archived
   - [ ] "done" cards of candidates of university projects - https://github.com/orgs/JabRef/projects/3/views/1
+  - [ ] "done" cards of good first issues - https://github.com/orgs/JabRef/projects/5/views/1
 - What are important things to do?
-  - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+  - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>, <https://github.com/JabRef/user-documentation/labels/devcall>
   - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
   - [ ] Are there failing tests?
 - [ ] Status of PRs: 
@@ -37,6 +38,16 @@
 ## JabCon
 
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
+
+## 2022-10-24
+
+- Influx of students trying to work on issues
+- The OSS mentorship is doing "OK". One documentation PR merged: https://github.com/JabRef/user-documentation/pull/406
+- What are important things to do?
+  - [x] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+     - Discussed https://github.com/JabRef/jabref/issues/8701, especially the workspace concept
+  - [x] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+        - Discussion on https://github.com/JabRef/jabref/pull/9275 - Discussion on behavior of pressing ESC when in an input field; our expectation: field is left, but dialog is kept opened.
 
 ## 2022-08-15
 
