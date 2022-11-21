@@ -10,10 +10,10 @@
 ### Agenda
 
 - What did we achieve since the last call?
-  - [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5> --> will be archived
-  - [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7> --> will be archived
-  - [ ] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/JabRef/jabref/projects/11> --> will be archived
-  - [ ] "done" cards of candidates of university projects - https://github.com/orgs/JabRef/projects/3/views/1
+  - [ ] "done" cards of Kanban-Board "Bugs": <https://github.com/orgs/JabRef/projects/7> --> will be archived
+  - [ ] "done" cards of Kanban-Board "Features & Enhancements" <https://github.com/orgs/JabRef/projects/6> --> will be archived
+  - [ ] "done" cards of Kanban-Board "JabRef Maintainers' Focus": <https://github.com/orgs/JabRef/projects/10> --> will be archived
+  - [ ] "done" cards of candidates of university projects - <https://github.com/orgs/JabRef/projects/3/views/1>
   - [ ] "done" cards of good first issues - https://github.com/orgs/JabRef/projects/5/views/1
 - What are important things to do?
   - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>, <https://github.com/JabRef/user-documentation/labels/devcall>
