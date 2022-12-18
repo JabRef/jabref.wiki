@@ -24,7 +24,7 @@
   - [ ] Documentation: <https://github.com/JabRef/user-documentation/pulls>
   - [ ] JabRef Browser extension: <https://github.com/JabRef/JabRef-Browser-Extension/pulls>
   - [ ] From time to time: Check other repositories at <https://github.com/JabRef>
-- [ ] Status and main topic for next release. This time v5.8: <https://github.com/JabRef/jabref/milestone/27>
+- [ ] Status and main topic for next release. This time v6.0: <https://github.com/JabRef/jabref/milestone/24>
 - Maintenance tasks
   - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
 - Prioritization
