@@ -16,9 +16,10 @@
   - [ ] "done" cards of candidates of university projects - <https://github.com/orgs/JabRef/projects/3/views/1>
   - [ ] "done" cards of good first issues - https://github.com/orgs/JabRef/projects/5/views/1
 - What are important things to do?
-  - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>, <https://github.com/JabRef/user-documentation/labels/devcall>
-  - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
+  - [ ] Devcall issues at user documentation: <https://github.com/JabRef/user-documentation/labels/devcall>
+  - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
   - [ ] Are there failing tests?
+  - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: 
   - [ ] Code: <https://github.com/JabRef/jabref/pulls>
   - [ ] Documentation: <https://github.com/JabRef/user-documentation/pulls>
@@ -27,17 +28,22 @@
 - [ ] Status and main topic for next release. This time v6.0: <https://github.com/JabRef/jabref/milestone/24>
 - Maintenance tasks
   - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
-- Prioritization
   - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
   - [ ] Review of Kanban-Board "Bugs": <https://github.com/JabRef/jabref/projects/5>
   - [ ] Review of Kanban-Board "Features & Enhancements" <https://github.com/JabRef/jabref/projects/7>
   - [ ] Review "Candidates for university projects": <https://github.com/orgs/JabRef/projects/3>
     - Think of putting something of "Features & Enhancements", "JabRef UI Improvements", or "For Future" here
-  - [ ] Discuss "Discussion" column of "For Future" <https://github.com/JabRef/jabref/projects/10>
+  - [ ] Discuss "Discussion" column of "For Future" https://github.com/orgs/JabRef/projects/9
 
 ## JabCon
 
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
+
+
+
+## 2022-12
+
+- [x] JabRef got 19 years old on Tuesday, November, 29 2022
 
 ## 2022-10-24
 
