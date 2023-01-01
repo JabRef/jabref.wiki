@@ -5,7 +5,7 @@
 - [ ] `git checkout main && git pull`
 - [ ] `gradlew run`
 - [ ] Start IntelliJ
-- [ ] Change screen resolution to 1920x1080 (FullHD; because this is the maximum resoultion all participants have)
+- [ ] Change screen resolution to 1920x1080 (FullHD; because this is the maximum resultion all participants have)
 
 ### Agenda
 
