@@ -124,7 +124,12 @@
 2. After a stable release, set `pre-release-weight` in `GitVersion.yml` back to `0`.
 3. Commit the changes for the new dev cycle  
 
-    - git commit with message: `Show development information\n\n+semver: minor`
+    - git commit with message:\
+      ```
+      Show development information
+
+      +semver: minor
+      ```
       - Without `semver: minor`, the version number will not be correct in the about dialog etc.
       - `+semver: minor` to increase the version number
       - The commit must not be empty (otherwise no build is triggered)
