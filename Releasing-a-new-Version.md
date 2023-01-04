@@ -48,10 +48,15 @@
 3. `git push origin` - to push the `main` branch -- an updated main branch is important for the build of the release to succeed (GitVersion). This update will use the tag pushed in the step before.
 4. Wait until the build completes. DO NOT UPDATE THE `main` BRANCH.
 6. Ensure that @siedlerchr's Arm64 runner is available, execute [Deployment Arm64 workflow](https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml) for the tag.\
-    Notice for @siedlerchr
+    Notice for @siedlerchr 
+    If the runner was idle for more than 14 days remove old config
+    ```
+    rm .runner
+    ```
+    Configure a new [self hosted runner](https://github.com/organizations/JabRef/settings/actions/runners)
+
     Start runnner:
     ```bash
-    sudo su runner
     cd actions-runner/
     ./run.sh
     ```
@@ -104,7 +109,7 @@
 
 4. Release to Ubuntu Store
    2. Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. 
-     - The release version number should be ending in .60000. If not, there was a push to `main` in the meantime.
+     - The release version number should be ending in .60000. If not, there was a push to `main` meanwhile.
      - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
    3. On Ubuntu `snap install --beta jabref`
    4. Test whether JabRef shows the right version
