@@ -47,6 +47,15 @@
 2. `git push origin v5.1` - to push the newly created tag
 3. `git push origin` - to push the `main` branch -- an updated main branch is important for the build of the release to succeed (GitVersion). This update will use the tag pushed in the step before.
 4. Wait until the build completes. DO NOT UPDATE THE `main` BRANCH.
+
+Notice for @siedlerchr
+Start runnner:
+```
+sudo su runner
+cd actions-runner/
+./run.sh
+```
+
 6. In case @siedlerchr Arm64 runner is available, execute [Deployment Arm64 workflow](https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml) for the tag
 7. Wait until completed
 8. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized)
