@@ -47,16 +47,14 @@
 2. `git push origin v5.1` - to push the newly created tag
 3. `git push origin` - to push the `main` branch -- an updated main branch is important for the build of the release to succeed (GitVersion). This update will use the tag pushed in the step before.
 4. Wait until the build completes. DO NOT UPDATE THE `main` BRANCH.
-
-Notice for @siedlerchr
-Start runnner:
-```
-sudo su runner
-cd actions-runner/
-./run.sh
-```
-
-6. In case @siedlerchr Arm64 runner is available, execute [Deployment Arm64 workflow](https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml) for the tag
+6. Ensure that @siedlerchr's Arm64 runner is available, execute [Deployment Arm64 workflow](https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml) for the tag.\
+    Notice for @siedlerchr
+    Start runnner:
+    ```bash
+    sudo su runner
+    cd actions-runner/
+    ./run.sh
+    ```
 7. Wait until completed
 8. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized)
 
@@ -87,8 +85,12 @@ cd actions-runner/
 
 2. GitHub  
 
-    - [Create new release](https://github.com/JabRef/jabref/releases) based on tag.
-    - Upload binaries to GitHub release page. 
+   - Ensure that https://builds.jabref.org/tags/ contains a single tag directory only.
+   - Do a release creation using the GitHub workflow "Release binaries on GitHub" running on the release tag.
+     This automatically executes following steps:
+
+       - [Create new release](https://github.com/JabRef/jabref/releases) based on tag.
+       - Upload binaries to GitHub release page.
 
 3. [WinGet](https://github.com/microsoft/winget-cli)
 
