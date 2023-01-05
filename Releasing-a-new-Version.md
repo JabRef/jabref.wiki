@@ -103,7 +103,7 @@
    - ~Create a new yml in https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JabRef/JabRef~
    - ~Use [sha256sum](http://manpages.ubuntu.com/manpages/bionic/de/man1/sha256sum.1.html) to calculate the checksum~
    - ~See https://github.com/microsoft/winget-pkgs/pull/505 for an example~
-   - Get wingetcreate `winget install wingetcreate`
+   - Get wingetcreate: `winget install wingetcreate`
    - On windows run `wingetcreate.exe update --urls https://github.com/JabRef/jabref/releases/download/v5.5/JabRef-5.5.msi --version 5.5.60000 jabref.jabref` with the proper version and url. A bot should automatically start the upgrade workflow in github.com/microsoft/winget-pkgs.
    - If the bot does not start, create a pull request to the winget-manifests repository with the files provided by wingetcreate. An example PR can be found here: https://github.com/microsoft/winget-pkgs/pull/58769
 
@@ -161,6 +161,17 @@
 ## Spread the word
 
 1. Add news text to the GitHub release
-2. Write a blog entry (at https://github.com/JabRef/blog.jabref.org/).
+2. Write a blog entry (at https://github.com/JabRef/blog.jabref.org/).<br>
+   See https://blog.jabref.org/#december-18-2022-%E2%80%93-%F0%9F%8E%84-jabref-5-8-release-%F0%9F%8E%84 for an example for the list of contributors.
+   To get the list of contributors (by using [github-contributors-list](https://github.com/mgechev/github-contributors-list))
+   1. [Generate a personal access token](https://github.com/settings/tokens?type=beta)
+   1. Clone <https://github.com/mgechev/github-contributors-list.git>
+   3. `cd github-contributors-list`
+   2. `npm install`
+   4. `cd bin`
+   5. `node githubcontrib --repo jabref --owner jabref --cols 6 --fromDate 2022-12-18 --filter "koppor,calixtus,Siedlerchr,tobiasdiez,but,apps/dependabot,apps/githubactions" --authtoken "github_pat_XXX"`. `githubg_pat_XXX` is your personal access token from step 1.
+   6. Paste HTML
+   7. Preview
+   8. Remove `dependabot` and `githubactions` manually.
 3. Write a news entry at <https://discourse.jabref.org/c/news/5>
 4. Follow <https://github.com/JabRef/jabref/wiki/Information-update-after-a-release/>
