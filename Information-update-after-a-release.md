@@ -17,6 +17,8 @@ The place that should be checked after a release are the following:
   - email them for an update (@koppor)
 - http://www.computerbild.de/download/JabRef-11693358.html
   - "Update melden" (@koppor)
+- https://www.wikidata.org/wiki/Q1676802 
+ - Add new version and set rank to high, set old rank to low (@siedlerchr)
 
 ## Handled by others
 
