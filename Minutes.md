@@ -39,7 +39,19 @@
 
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
 
+## 2023-01-16
 
+- [ ] Form discussion group for GSoC 2023
+  - (internal) https://pad.riseup.net/p/JabRef-GSoC-2023-keep
+
+## 2023-01-02
+
+- [x] Do we need a 5.9 release?
+  - Yes - aim: 2023-01-02
+  - We have a major usability issue when an entry has multiple curly braces
+    - https://github.com/JabRef/jabref/issues/9475
+    - https://github.com/JabRef/jabref/issues/9503
+   - Many things fixed [https://github.com/JabRef/jabref/blob/main](https://github.com/JabRef/jabref/blob/main/CHANGELOG.md#unreleased)
 
 ## 2022-12
 
