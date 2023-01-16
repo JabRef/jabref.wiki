@@ -42,7 +42,6 @@
 ## 2023-01-16
 
 - [ ] Form discussion group for GSoC 2023
-  - (internal) https://pad.riseup.net/p/JabRef-GSoC-2023-keep
 
 ## 2023-01-02
 
