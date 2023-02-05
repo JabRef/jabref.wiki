@@ -1,12 +1,15 @@
 For a successful application to JabRef, provide this information and make sure to make yourself familiar with the [Code Contribution Guide](https://devdocs.jabref.org/)
 
+(Our GSoC 2023 project ideas are listed at https://www.jabref.org/GSoC2023).
 
 ##  PERSONAL INFORMATION
+
 - Name, Background, Country of Origin, Previous Experiences
 - What relevant experience have you got, including university, work and hobby activities?
 - Previous Programming language experience?
 
 ## GSOC INFORMATION
+
 - Did you participate in GSOC or any other project before?
     - If yes, which one? 
 - Timeline/Schedule (some Milestones)
