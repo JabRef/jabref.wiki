@@ -16,8 +16,10 @@
   - [ ] "done" cards of candidates of university projects - <https://github.com/orgs/JabRef/projects/3/views/1>
   - [ ] "done" cards of good first issues - https://github.com/orgs/JabRef/projects/5/views/1
 - What are important things to do?
-  - [ ] Devcall issues at user documentation: <https://github.com/JabRef/user-documentation/labels/devcall>
-  - [ ] Devcall issues: <https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue>
+  - [ ] Devcall issues 
+     - [ ] at user documentation: <https://github.com/JabRef/user-documentation/labels/devcall>
+     - [ ] at melting pot: <https://github.com/JabRef/jabref-issue-melting-pot/labels/devcall>
+     - [ ] at main repo: https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue
   - [ ] Are there failing tests?
   - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: 
@@ -25,7 +27,7 @@
   - [ ] Documentation: <https://github.com/JabRef/user-documentation/pulls>
   - [ ] JabRef Browser extension: <https://github.com/JabRef/JabRef-Browser-Extension/pulls>
   - [ ] From time to time: Check other repositories at <https://github.com/JabRef>
-- [ ] Status and main topic for next release. This time v6.0: <https://github.com/JabRef/jabref/milestone/24>
+- [ ] Status and main topic for next release. This time v5.10/v6.0: <https://github.com/JabRef/jabref/milestone/24>
 - Maintenance tasks
   - [ ] Status of old "Waiting for feedback" issues: <https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen++label%3A%22status%3A+waiting-for-customer-feedback%22+>
   - [ ] Review and tag new issues at <https://github.com/JabRef/jabref/issues>
@@ -38,6 +40,10 @@
 ## JabCon
 
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
+
+## 2023-01-30
+
+(nothing special)
 
 ## 2023-01-16
 
