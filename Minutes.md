@@ -20,7 +20,7 @@
      - [ ] at user documentation: <https://github.com/JabRef/user-documentation/labels/devcall>
      - [ ] at melting pot: <https://github.com/JabRef/jabref-issue-melting-pot/labels/devcall>
      - [ ] at main repo: https://github.com/JabRef/jabref/issues?q=label%3A%22status%3A+devcall%22+is%3Aissue
-  - [ ] Are there failing tests?
+  - [ ] Are there failing tests? --> https://github.com/JabRef/jabref/actions?query=branch%3Amain
   - [ ] Devcall PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+label%3A%22status%3A+devcall%22+>
 - [ ] Status of PRs: 
   - [ ] Code: <https://github.com/JabRef/jabref/pulls>
@@ -40,6 +40,10 @@
 ## JabCon
 
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
+
+## 2023-02-20
+
+(nothing special)
 
 ## 2023-01-30
 
