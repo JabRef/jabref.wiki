@@ -65,7 +65,7 @@ ____
 | **Dark Theme** |<img src="https://user-images.githubusercontent.com/21198231/185716881-528ded9d-8468-44e5-9077-22b761b833b9.png" width="1280px"></img>|
 
 ### Blog Posts
-- [GSOC22 — Implement a Three Way Merge UI for merging BibTeX entries](https://blog.jabref.org/#august-13-2022-%E2%80%93-gsoc22-%E2%80%94-implement-a-three-way-merge-ui-for-mer)
+- [GSOC22 — Implement a Three Way Merge UI for merging BibTeX entries](https://blog.jabref.org/2022/08/13/GSOC22-Three-Way-Merge/)
 
 ### Project plan
 
