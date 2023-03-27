@@ -41,6 +41,10 @@
 
 - JabRef will be 20 years old on November, 29 2023 - any thoughts for a three-year celebration phase?
 
+## 2023-03-27
+
+- MrDlib Fetcher certificate is no longer valid @koppor will contact the authors
+
 ## 2023-02-20
 
 (nothing special)
