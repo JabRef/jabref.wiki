@@ -21,6 +21,9 @@ Good icon design requires years of experience and cannot be covered here. Adapti
 
 ### Step 2. Packing the icons into a font
 
+
+Download the existing icons here: https://assets.adobe.com/public/1455866d-4cd6-4a16-7e86-3f95a9ffce14 
+
 Use the [IcoMoon](https://icomoon.io) tool for packing the icons. Create a new set and import *all* icons. Rearrange them so that they have the same order as in `org.jabref.gui.JabRefMaterialDesignIcon`. This will avoid that you have to change the code points for the existing glyphs. In the settings for your icon set, set the *Grid* to 24. This is important to get the correct spacing. The name of the font is `JabRefMaterialDesign`. When your icon-set is ready, select all of them and download the font-package.
 
 ### Step 3. Replace the existing `JabRefMaterialDesign.ttf`
