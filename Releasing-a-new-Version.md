@@ -169,7 +169,7 @@
    3. `cd github-contributors-list`
    2. `npm install`
    4. `cd bin`
-   5. `node githubcontrib --repo jabref --owner jabref --cols 6 --sha {commit-id-of-last-release} --format md --showlogin true --filter "koppor,calixtus,Siedlerchr,tobiasdiez,but,k3KAW8Pnf7mkmdSMPHz27,HoussemNasri,apps/dependabot,apps/githubactions" --authtoken "github_pat_XXX"`. `githubg_pat_XXX` is your personal access token from step 1.
+   5. `node githubcontrib --repo jabref --owner jabref --cols 6  --format md --fromDate 2023-09-02 --showlogin true --filter "koppor,calixtus,Siedlerchr,tobiasdiez,but,k3KAW8Pnf7mkmdSMPHz27,HoussemNasri,apps/dependabot,apps/githubactions" --authtoken "github_pat_XXX"`. `githubg_pat_XXX` is your personal access token from step 1. On Windows, use `cmd.exe` (git bash does not work). `--sha {commit-id-of-last-release}` also does not work
    6. Paste HTML
    7. Preview
    8. Remove `dependabot` and `githubactions` manually.
