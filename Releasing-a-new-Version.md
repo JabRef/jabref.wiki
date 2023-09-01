@@ -151,7 +151,7 @@
       - The commit must not be empty (otherwise no build is triggered)
     - `git push origin master`
 4. Remove old binaries at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/nightly`
-5. Edit `snapcract.yml` under `/snap/` and change the download link to point to the new version cycle
+5. Edit `snapcraft.yml` under `/snap/` and change the download link to point to the new version cycle
 6. Edit <https://github.com/JabRef/jabref/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml> and change to the new version
 7. Check the Milestone list at https://github.com/JabRef/jabref/milestones
    - Go to the milestone of the currently released version.
