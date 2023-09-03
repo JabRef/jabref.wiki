@@ -97,7 +97,15 @@
        - [Create new release](https://github.com/JabRef/jabref/releases) based on tag.
        - Upload binaries to GitHub release page.
 
-3. [WinGet](https://github.com/microsoft/winget-cli)
+3. Release to Ubuntu Store
+   2. Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. 
+     - The release version number should be ending in .60000. If not, there was a push to `main` meanwhile.
+     - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
+   3. On Ubuntu `snap install --beta jabref`
+   4. Test whether JabRef shows the right version
+
+
+4. [WinGet](https://github.com/microsoft/winget-cli)
 
    - IMPORTANT: Do this after the GitHub Release 
    - ~Create a new yml in https://github.com/microsoft/winget-pkgs/tree/master/manifests/j/JabRef/JabRef~
@@ -107,14 +115,9 @@
    - On windows run `wingetcreate.exe update --urls https://github.com/JabRef/jabref/releases/download/v5.5/JabRef-5.5.msi --version 5.5.60000 jabref.jabref` with the proper version and url. A bot should automatically start the upgrade workflow in github.com/microsoft/winget-pkgs.
    - If the bot does not start, create a pull request to the winget-manifests repository with the files provided by wingetcreate. An example PR can be found here: https://github.com/microsoft/winget-pkgs/pull/58769
 
-4. Release to Ubuntu Store
-   2. Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. 
-     - The release version number should be ending in .60000. If not, there was a push to `main` meanwhile.
-     - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
-   3. On Ubuntu `snap install --beta jabref`
-   4. Test whether JabRef shows the right version
-
 ## Prepare for next version
+
+**Ensure that snapcraft build was released. If you did not, you will get in big trouble**
 
 1. `CHANGELOG.md`
 
