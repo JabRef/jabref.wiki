@@ -1,5 +1,7 @@
 # Donation possibilities
 
+JabRef is entirely run by volunteers in their leisure time.
+
 [![Paypal Donate](https://img.shields.io/badge/donate-paypal-00457c.svg?logo=paypal&style=flat-square)](https://paypal.me/JabRef)
 
 You can use our IBAN listed here:
