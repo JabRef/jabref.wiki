@@ -20,6 +20,7 @@
 3. Update `external-libraries.md`. Howto inside.
 4. `CHANGELOG.md`
     - Change version from `[Unreleased]` to `[5.2] – 2020-10-03`.
+    - Remove empty sections of the release.
     - At the very end of the file:  
       `[5.2]: https://github.com/JabRef/jabref/compare/v5.1...v5.2`
 5. `GitVersion.yml`:
