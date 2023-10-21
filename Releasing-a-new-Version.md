@@ -101,12 +101,11 @@
        - Upload binaries to GitHub release page.
 
 3. Release to Ubuntu Store
-   2. Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. 
+   1. Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. 
      - The release version number should be ending in .60000. If not, there was a push to `main` meanwhile.
      - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
-   3. On Ubuntu `snap install --beta jabref`
-   4. Test whether JabRef shows the right version
-
+   2. On Ubuntu `snap install --beta jabref`
+   3. Test whether JabRef shows the right version
 
 4. [WinGet](https://github.com/microsoft/winget-cli)
 
