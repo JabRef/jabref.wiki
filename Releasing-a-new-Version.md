@@ -178,5 +178,7 @@
    6. Paste HTML
    7. Preview
    8. Remove `dependabot` and `githubactions` manually.
+   9. Double check with <https://github.com/JabRef/jabref/graphs/contributors?from=2023-09-02&to=2023-10-22&type=c>
+   10. Double check with merged PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Amerged>. On 2023-10-22, contributors with PRs being merged on the release date did not show up. Example: https://github.com/JabRef/jabref/pull/10497
 3. Write a news entry at <https://discourse.jabref.org/c/news/5>
 4. Follow <https://github.com/JabRef/jabref/wiki/Information-update-after-a-release/>
