@@ -65,7 +65,9 @@
      ./run.sh
      ```
 7. Execute [Deployment Arm64 workflow](https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml) for the tag with notarization activated (`main` works, too).
-8. Wait until completed
+8. Wait until completed. Watch the **tag** build, not the one of the main branch
+  - For GitHub-based builds, we notarize on the tag only
+  - For ARM64 builds (running on @SiedlerChr's machine), we need to activate notarization manually. Thus, watch out for `main`.
 9. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized)
 
 ## Test Release
