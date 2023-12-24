@@ -42,6 +42,7 @@
 
 7. Create a release commit
 
+   - `git add CHANGELOG.md` (to stage the changes on CHANGELOG.md). Maybe use `git gui`.
    - `git commit -m "Release v5.1"`
 
 ## Do Release
