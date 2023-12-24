@@ -51,21 +51,22 @@
 2. `git push upstream v5.1` - to push the newly created tag
 3. `git push upstream` - to push the `main` branch -- an updated main branch is important for the build of the release to succeed (GitVersion). This update will use the tag pushed in the step before.
 4. Wait until the build completes. DO NOT UPDATE THE `main` BRANCH. The important build is the build for the `tag`. The parallel build on `main` is not important.
-6. Ensure that @siedlerchr's Arm64 runner is available, execute [Deployment Arm64 workflow](https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml) for the tag with notarization activated (`main` works, too).\
-    Notice for @siedlerchr 
-    If the runner was idle for more than 14 days remove old config
-    ```
-    rm .runner
-    ```
-    Configure a new [self hosted runner](https://github.com/organizations/JabRef/settings/actions/runners)
+6. Ensure that @siedlerchr's Arm64 runner is available.
+   - Notice for @siedlerchr:
+     If the runner was idle for more than 14 days remove old config
+     ```
+     rm .runner
+     ```
+     Configure a new [self hosted runner](https://github.com/organizations/JabRef/settings/actions/runners)
 
-    Start runnner:
-    ```bash
-    cd actions-runner/
-    ./run.sh
-    ```
-7. Wait until completed
-8. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized)
+     Start runnner:
+     ```bash
+     cd actions-runner/
+     ./run.sh
+     ```
+7. Execute [Deployment Arm64 workflow](https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml) for the tag with notarization activated (`main` works, too).
+8. Wait until completed
+9. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized)
 
 ## Test Release
 
