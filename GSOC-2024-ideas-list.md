@@ -5,8 +5,13 @@ This page lists a number of ideas for potential projects to be carried out by th
 
 ## Improve handling of ancient documents by OCR and AI
 
-JabRef is a literature management software allowing to both handle meta-data of documents and documents itself. Currently, JabRef supports parsing and indexing normal PDFs using Apache Lucene. However, some PDFs (especially historic articles) can be scans and these cannot be searched. This is inconvenient. In this GSoC project, PDFs being only images or text should be converted to searchable documents.
+JabRef is a literature management software allowing to both handle meta-data of documents and documents itself. Currently, JabRef supports parsing and indexing normal PDFs using Apache Lucene. However, some PDFs (especially historic articles) can be scans and these cannot be searched. This is inconvenient. In this GSoC project, PDFs being only images or scanned text should be converted to searchable documents.
 
+_Expected outcome:_ 
 
+A) Add an option to call an OCR engine from JabRef, e.g., cloud based and local installations.
+B) Add the extracted text as a layer to the PDF so that Lucerne can parse it. C)
+C) Add a configuration interface for tweaking the extractions
+D) Add an option to further process the text with Grobid for training and metadata extraction
 
 
