@@ -15,7 +15,7 @@ C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Ap
 
 **Skills required:**
 
-- Java
+- Java, JavaFX
 - Curiosity
 
 **Possible mentors:**
@@ -28,9 +28,42 @@ C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Ap
 
 ## AI-Powered Summarization of Academic Papers
 
-This project aims to revolutionize the way researchers interact with academic literature in JabRef, utilizing the power of Artificial Intelligence (AI) to enhance user experience and efficiency. The goal would be to implement an AI feature allowing users to request summaries of PDF documents directly within JabRef.
+This project aims to revolutionize the way researchers interact with academic literature in JabRef, utilizing the power of Artificial Intelligence (AI) to enhance user experience and efficiency. The goal would be to implement an AI feature allowing users to request summaries of PDF documents directly within JabRef. Optionally, develop a solution that works locally
 
-_Expected outcome: Develop a module to connect JabRef with configurable online AI services that can generate summaries of academic papers. Ensure this feature is user-friendly, allowing for seamless interaction and customization according to user preferences.
+**Expected outcome:***  Phase 1: Develop a module to connect JabRef with configurable online AI services that can generate summaries of academic papers. Ensure this feature is user-friendly, allowing for seamless interaction and customization according to user preferences.
 
-Expand the functionality to use local Large Language Models (LLMs) and machine learning algorithms for paper summarization and indexing. This step focuses on offline capabilities, providing users with powerful tools without the need for constant internet access.
+Phase 2: Expand the functionality to use local Large Language Models (LLMs) and machine learning algorithms for paper summarization and indexing. This step focuses on offline capabilities, providing users with powerful tools without the need for constant internet access. 
 
+**Possible Mentors:**
+
+[@koppor](https://github.com/koppor), [@Siedlerchr](https://github.com/Siedlerchr)
+
+**Project size:**
+
+- Phase 1 only: 175h (medium) 
+- Phases 1 and 2: 350h (large)
+
+## Welcome Walkthrough
+
+This project aims to create an engaging and informative first start screen for JabRef, enhancing the initial user experience and showcasing the best features of the software. This screen will differ from the standard interface displayed when no database is open, providing a tailored introduction for new users.
+
+**Expected Outcome:**
+
+1. The welcome dialog should ask for: Configuration of Paper Direction, Integration of Online Services (Grobid, Telemetry),  Creation of Example Library, Community Engagement Tool, Link to Donation page  
+2. The welcome group should offer some sensitive User Group-Specific Defaults: Offer pre-configured default preferences catering to different user groups, such as "relaxed users" wanting all features, and "pro-users" who prefer managing BibTeX files without additional features (as per [Issue #9491](https://github.com/JabRef/jabref/issues/9491)).
+
+
+(These are just ideas, during the project, this needs to be refined)
+
+
+**Skills required:**
+
+- Java, JavaFX
+
+**Possible Mentors:**
+
+[@koppor](https://github.com/koppor), [@tobiasdiez](https://github.com/tobiasdiez)
+
+**Project size:**
+
+- 175h (medium)  
