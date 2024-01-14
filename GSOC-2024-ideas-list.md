@@ -7,7 +7,7 @@ This page lists a number of ideas for potential projects to be carried out by th
 
 JabRef, a comprehensive literature management software, currently supports both handling metadata and text-based PDF documents. However, a significant limitation arises with scanned PDFs, particularly historical articles, which are not text-searchable due to their image-based format. This project aims to bridge this gap by integrating advanced OCR (Optical Character Recognition) technology, enabling full-text search in scanned PDFs.
 
-_Expected outcome:_ 
+**Expected outcome:**
 
 A) Develop a common interface within JabRef to accommodate multiple OCR engines, ensuring flexibility and expandability.
 B) Enable expert users to fine-tune OCR settings, catering to specific needs or document formats.
