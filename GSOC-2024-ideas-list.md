@@ -14,4 +14,21 @@ B) Add the extracted text as a layer to the PDF so that Lucerne can parse it. C)
 C) Add a configuration interface for tweaking the extractions
 D) Add an option to further process the text with Grobid for training and metadata extraction
 
+**Skills required:**
+
+- Java
+- Curiosity
+
+**Expected outcome:**
+
+JabRef offers a full text search on scanned PDF files.
+
+**Possible mentors:**
+
+[@Siedlerchr](https://github.com/Siedlerchr), [@koppor](https://github.com/koppor)
+
+**Project size:**
+
+175h (medium)
+
 
