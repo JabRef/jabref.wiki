@@ -160,6 +160,7 @@
    - Go to the milestone of the currently released version.
    - Move all open issues to the next milestone
    - Close the milestone
+8. Update https://github.com/JabRef/jabref/blob/main/.github/workflows/gource.yml to use correct dates.
 
 ## Spread the word
 
