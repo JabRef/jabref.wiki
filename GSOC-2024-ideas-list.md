@@ -1,5 +1,14 @@
 # JabRef in Google Summer of Code 2024
 
+<!-- Why JabRef participates in GSoC -->
+
+We strongly believe in open source and provide interaction with a diverse community. JabRef aims to provide a welcoming experience to open source newcomers.
+We have three years of GSoC participation with great results. All of them are huge steps towards a well-usable research tool.
+
+Participants will grow their technical, coding, and their open source experience. Finally, participants will expand their professional network.
+
+## Projects
+
 This page lists a number of ideas for potential projects to be carried out by the persons participating in Google Summer of Code 2024. This is by no means a closed list, so the possible contributors can feel free to propose alternative activities related to the project (the [list of feature requests](http://discourse.jabref.org/c/features) and the [GitHub issue tracker](https://github.com/JabRef/jabref/issues) might serve as an additional source of inspiration). Students are strongly encouraged to discuss their ideas with the developers and the community to improve their proposal until submission (e.g., using the [Gitter Channel](https://gitter.im/JabRef/jabref) or the [forum](http://discourse.jabref.org/)). It's also a good idea to start working on [one of the smaller issues](https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to make yourself familiar with [the contribution process](https://github.com/JabRef/jabref/blob/master/CONTRIBUTING.md).
 
 
@@ -30,7 +39,9 @@ C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Ap
 
 This project aims to revolutionize the way researchers interact with academic literature in JabRef, utilizing the power of Artificial Intelligence (AI) to enhance user experience and efficiency. The goal would be to implement an AI feature allowing users to request summaries of PDF documents directly within JabRef. Optionally, develop a solution that works locally
 
-**Expected outcome:***  Phase 1: Develop a module to connect JabRef with configurable online AI services that can generate summaries of academic papers. Ensure this feature is user-friendly, allowing for seamless interaction and customization according to user preferences.
+**Expected outcome:**
+
+Phase 1: Develop a module to connect JabRef with configurable online AI services that can generate summaries of academic papers. Ensure this feature is user-friendly, allowing for seamless interaction and customization according to user preferences.
 
 Phase 2: Expand the functionality to use local Large Language Models (LLMs) and machine learning algorithms for paper summarization and indexing. This step focuses on offline capabilities, providing users with powerful tools without the need for constant internet access. 
 
@@ -49,12 +60,10 @@ This project aims to create an engaging and informative first start screen for J
 
 **Expected Outcome:**
 
-1. The welcome dialog should ask for: Configuration of Paper Direction, Integration of Online Services (Grobid, Telemetry),  Creation of Example Library, Community Engagement Tool, Link to Donation page  
+1. The welcome dialog should ask for: Configuration of Paper Direction, Integration of Online Services (Grobid, Telemetry), Creation of Example Library, Community Engagement Tool, Link to Donation page  
 2. The welcome group should offer some sensitive User Group-Specific Defaults: Offer pre-configured default preferences catering to different user groups, such as "relaxed users" wanting all features, and "pro-users" who prefer managing BibTeX files without additional features (as per [Issue #9491](https://github.com/JabRef/jabref/issues/9491)).
 
-
 (These are just ideas, during the project, this needs to be refined)
-
 
 **Skills required:**
 
@@ -66,4 +75,41 @@ This project aims to create an engaging and informative first start screen for J
 
 **Project size:**
 
-- 175h (medium)  
+- 175h (small)
+
+## Improved SLR Support
+
+**Description:**
+
+With the ever-growing number of publications in computer science and other fields of research, conducting secondary studies becomes necessary to summarize the current state of the art. For software engineering research, Kitchenham popularized the systematic literature review (SLR) method to address this issue. The main idea is to systematically identify and analyze the majority of relevant publications on a specific topic. This is usually an activity that takes extensive manual effort. Some tool support does exist, but the full potential of tools has not been exploited yet. JabRef also offers basic functionality for systematic literature reviews that is used by a number of researchers to systematically "harvest" related work based on the fetching capabilities of JabRef. While using the feature, various additional feature requests came up. For instance, created search queries are currently transformed internally by JabRef to the query format of the publisher. It should also be possible to directly input a query at the publisher site, e.g., for IEEE or ACM. <!-- We recommend starting at [rename "database" to "catalog"](https://github.com/koppor/jabref/issues/615) to get an overview of a) the feature and b) the code. --> More information: [Dominik Voigt, Oliver Kopp, Karoline Wild:
+Systematic Literature Tools: Are we there yet? ZEUS 2021: 83-88](https://ceur-ws.org/Vol-2839/paper13.pdf)
+
+**Expected outcome:**
+
+An advanced SLR functionality, where a researcher is supported execute a systematic-literature-review.
+
+ <!-- All issues labeled "SLR" are fixed. The list is available at <https://github.com/koppor/jabref/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3ASLR>. -->
+
+**Possible mentors:**
+
+[@koppor](https://github.com/koppor), [@Siedlerchr](https://github.com/Siedlerchr), [@calixtus](https://github.com/calixtus)
+
+**Project size**: 350h (large)
+
+## Improved CSL Support
+
+**Description:**
+
+JabRef can connect to LibreOffice to offer premier reference management for LibreOffice. Currently, custom styles are supported. In this project, this support should be extended to offer support for the "Citation Style Language" files. A user should be able to choose the CSL style for the reference list and the citation style. Then, the LibreOffice document should adapt accordingly. To increase user experience even more, i) an CSL-based export of library entries and ii) a CSL editor should be integrated into JabRef. This would allow the creation and modification of styles. For more information on CSL refer to https://citationstyles.org/.
+
+**Expected outcome:**
+
+It is possible to select and change a CSL style for a LibreOffice document.
+
+**Possible Mentors:**
+
+[@koppor](https://github.com/koppor), [@Siedlerchr](https://github.com/Siedlerchr), [@calixtus](https://github.com/calixtus)
+
+**Project size:**
+
+90h (small)
