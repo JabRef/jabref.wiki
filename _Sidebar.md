@@ -7,6 +7,7 @@
 - Development
     - Please go to our devdocs at https://devdocs.jabref.org
 - GSoC
+  - [[GSOC 2024 ideas list]]
   - [GSoC 2022 — Implement a Three Way Merge UI for merging BibTeX entries](https://github.com/JabRef/jabref/wiki/GSoC-2022-%E2%80%94-Implement-a-Three-Way-Merge-UI-for-merging-BibTeX-entries)
   - [[GSoC 2022 - Apache Lucene Search]]
   - [[GSoC 2021 - Improve pdf support in JabRef]]
