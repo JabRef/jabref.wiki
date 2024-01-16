@@ -75,7 +75,7 @@ This project aims to create an engaging and informative first start screen for J
 
 **Project size:**
 
-- 175h (small)
+- 175h (medium)
 
 ## Improved SLR Support
 
