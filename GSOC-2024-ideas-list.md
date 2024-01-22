@@ -84,11 +84,17 @@ This project aims to create an engaging and informative first start screen for J
 With the ever-growing number of publications in computer science and other fields of research, conducting secondary studies becomes necessary to summarize the current state of the art. For software engineering research, Kitchenham popularized the systematic literature review (SLR) method to address this issue. The main idea is to systematically identify and analyze the majority of relevant publications on a specific topic. This is usually an activity that takes extensive manual effort. Some tool support does exist, but the full potential of tools has not been exploited yet. JabRef also offers basic functionality for systematic literature reviews that is used by a number of researchers to systematically "harvest" related work based on the fetching capabilities of JabRef. While using the feature, various additional feature requests came up. For instance, created search queries are currently transformed internally by JabRef to the query format of the publisher. It should also be possible to directly input a query at the publisher site, e.g., for IEEE or ACM. <!-- We recommend starting at [rename "database" to "catalog"](https://github.com/koppor/jabref/issues/615) to get an overview of a) the feature and b) the code. --> More information: [Dominik Voigt, Oliver Kopp, Karoline Wild:
 Systematic Literature Tools: Are we there yet? ZEUS 2021: 83-88](https://ceur-ws.org/Vol-2839/paper13.pdf)
 
+One key aspect would be the improvement of the fetcher Infrastructure in JabRef to better adapt to new and changing Publisher/Journal websites and to offer a more direct integration. As an inspiration, see [BibDesk](https://bibdesk.sourceforge.io/) 
+
 **Expected outcome:**
 
-An advanced SLR functionality, where a researcher is supported execute a systematic-literature-review.
+An advanced SLR functionality, where a researcher is supported to execute a systematic-literature-review.
 
  <!-- All issues labeled "SLR" are fixed. The list is available at <https://github.com/koppor/jabref/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3ASLR>. -->
+
+Skills required:
+
+- Java, JavaFX
 
 **Possible mentors:**
 
