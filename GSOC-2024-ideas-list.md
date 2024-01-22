@@ -92,7 +92,7 @@ An advanced SLR functionality, where a researcher is supported to execute a syst
 
  <!-- All issues labeled "SLR" are fixed. The list is available at <https://github.com/koppor/jabref/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3ASLR>. -->
 
-Skills required:
+**Skills required:**
 
 - Java, JavaFX
 
