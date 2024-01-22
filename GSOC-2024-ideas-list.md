@@ -19,7 +19,7 @@ JabRef, a comprehensive literature management software, currently supports both 
 **Expected outcome:**
 
 A) Develop a common interface within JabRef to accommodate multiple OCR engines, ensuring flexibility and expandability.
-B) Enable expert users to fine-tune OCR settings, catering to specific needs or document formats.
+B) Enable expert users to fine-tune OCR settings, catering to specific needs or document formats.  
 C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Apache Lucene to index and look for the content. 
 
 **Skills required:**
