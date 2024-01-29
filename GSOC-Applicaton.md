@@ -1,6 +1,6 @@
 For a successful application to JabRef, provide this information and make sure to make yourself familiar with the [Code Contribution Guide](https://devdocs.jabref.org/)
 
-(Our GSoC 2023 project ideas are listed at https://www.jabref.org/GSoC2023).
+(Our GSoC 2024 project ideas are listed at https://github.com/JabRef/jabref/wiki/GSOC-2024-ideas-list
 
 ##  PERSONAL INFORMATION
 
