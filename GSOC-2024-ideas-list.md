@@ -35,7 +35,7 @@ C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Ap
 
 175h (medium)
 
-## AI-Powered Summarization of Academic Papers
+## AI-Powered Summarization and "Interaction" with Academic Papers
 
 This project aims to revolutionize the way researchers interact with academic literature in JabRef, utilizing the power of Artificial Intelligence (AI) to enhance user experience and efficiency. The goal is to implement an AI feature allowing users to request a) summaries of PDF documents directly within JabRef and b) ask questions based on the "knowledge" inside the local PDFs. Ideally, the solution should work locally without any external Cloud service.
 
