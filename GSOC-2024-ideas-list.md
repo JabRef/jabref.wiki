@@ -37,13 +37,13 @@ C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Ap
 
 ## AI-Powered Summarization of Academic Papers
 
-This project aims to revolutionize the way researchers interact with academic literature in JabRef, utilizing the power of Artificial Intelligence (AI) to enhance user experience and efficiency. The goal would be to implement an AI feature allowing users to request summaries of PDF documents directly within JabRef. Optionally, develop a solution that works locally
+This project aims to revolutionize the way researchers interact with academic literature in JabRef, utilizing the power of Artificial Intelligence (AI) to enhance user experience and efficiency. The goal is to implement an AI feature allowing users to request a) summaries of PDF documents directly within JabRef and b) ask questions based on the "knowledge" inside the local PDFs. Ideally, the solution should work locally without any external Cloud service.
 
 **Expected outcome:**
 
-Phase 1: Develop a module to connect JabRef with configurable online AI services that can generate summaries of academic papers. Ensure this feature is user-friendly, allowing for seamless interaction and customization according to user preferences.
+Phase 1 (90h): Develop a module to connect JabRef with configurable online AI services that can generate summaries of academic papers and answer questions. Ensure this feature is user-friendly, allowing for seamless interaction (summary, asking questions) and customization according to user preferences.  It has to be possible to ask questions covering selected (or even all) PDF files of a local library (.bib file with attached .pdf files).
 
-Phase 2: Expand the functionality to use local Large Language Models (LLMs) and machine learning algorithms for paper summarization and indexing. This step focuses on offline capabilities, providing users with powerful tools without the need for constant internet access. 
+Phase 2 (+90h): Develop a module to connect JabRef a local AI service that can generate summaries of academic papers and answer questions. Ensure this feature is user-friendly, allowing for seamless interaction (summary, asking questions) and customization according to user preferences. There must not be any remote connection. It has to be possible to ask questions covering all PDF files of a local library (.bib file with attached .pdf files).
 
 **Possible Mentors:**
 
