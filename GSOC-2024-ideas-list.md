@@ -47,7 +47,7 @@ Phase 2 (+90h): Develop a module to connect JabRef a local AI service that can g
 
 **Possible Mentors:**
 
-[@koppor](https://github.com/koppor), [@Siedlerchr](https://github.com/Siedlerchr)
+[@koppor](https://github.com/koppor), [@Siedlerchr](https://github.com/Siedlerchr), [@ThiloteE](https://github.com/ThiloteE)
 
 **Project size:**
 
