@@ -39,6 +39,8 @@ C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Ap
 
 This project aims to revolutionize the way researchers interact with academic literature in JabRef, utilizing the power of Artificial Intelligence (AI) to enhance user experience and efficiency. The goal is to implement an AI feature allowing users to request a) summaries of PDF documents directly within JabRef and b) ask questions based on the "knowledge" inside the local PDFs. Ideally, the solution should work locally without any external Cloud service.
 
+More ideas: Support ChatGPT-powered search. See https://oa.mg/chatgpt.
+
 **Expected outcome:**
 
 Phase 1 (90h): Develop a module to connect JabRef with configurable online AI services that can generate summaries of academic papers and answer questions. Ensure this feature is user-friendly, allowing for seamless interaction (summary, asking questions) and customization according to user preferences.  It has to be possible to ask questions covering selected (or even all) PDF files of a local library (.bib file with attached .pdf files).
