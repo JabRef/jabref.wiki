@@ -121,3 +121,13 @@ It is possible to select and change a CSL style for a LibreOffice document.
 **Project size:**
 
 90h (small)
+
+## {Your own project}
+
+You can propose another projects. JabRef offers a variaty of places where it can be improved.
+Think as user or talk to other users.
+Following places are a good start:
+
+- Feature requests prioritized: https://github.com/orgs/JabRef/projects/6
+- General list of feature requests: http://discourse.jabref.org/c/features
+- Candidates of university projects, the large ones: <https://github.com/orgs/JabRef/projects/3/views/3?filterQuery=status%3A%22free+to+take%22+size-of-project%3Alarge&sortedBy%5Bdirection%5D=desc&sortedBy%5BcolumnId%5D=8246261>
