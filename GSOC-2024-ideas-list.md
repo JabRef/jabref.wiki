@@ -7,6 +7,15 @@ We have three years of GSoC participation with great results. All of them are hu
 
 Participants will grow their technical, coding, and their open source experience. Finally, participants will expand their professional network.
 
+### Links
+
+- [GSoC timeline](https://developers.google.com/open-source/gsoc/timeline) 
+ - latest proposal deadline: April, 2nd, 18:00 UTC
+ - coding until: August, 26th, 18:00 UTC (can be extended under conditions)
+- [GSoC stipends](https://developers.google.com/open-source/gsoc/help/student-stipends?hl=en): starting at 750 USD, depending on the country.
+
+(All summarized information is tentative. The definitive information is on the linked pages)
+
 ## Projects
 
 This page lists a number of **ideas** for potential projects to be carried out by the persons participating in Google Summer of Code 2024. This is by no means a closed list, so the possible contributors can **feel free to propose alternative activities related to the project** (the [list of feature requests](http://discourse.jabref.org/c/features) and the [GitHub issue tracker](https://github.com/JabRef/jabref/issues) might serve as an additional source of inspiration). Students are strongly encouraged to discuss their ideas with the developers and the community to improve their proposal until submission (e.g., using the [Gitter Channel](https://gitter.im/JabRef/jabref) or the [forum](http://discourse.jabref.org/)). It's also a good idea to start working on [one of the smaller issues](https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to make yourself familiar with [the contribution process](https://github.com/JabRef/jabref/blob/master/CONTRIBUTING.md).
