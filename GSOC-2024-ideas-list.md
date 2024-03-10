@@ -119,6 +119,8 @@ An advanced SLR functionality, where a researcher is supported to execute a syst
 
 JabRef can connect to LibreOffice to offer premier reference management for LibreOffice. Currently, custom styles are supported. In this project, this support should be extended to offer support for the "Citation Style Language" files. A user should be able to choose the CSL style for the reference list and the citation style. Then, the LibreOffice document should adapt accordingly. To increase user experience even more, i) an CSL-based export of library entries and ii) a CSL editor should be integrated into JabRef. This would allow the creation and modification of styles. For more information on CSL refer to https://citationstyles.org/.
 
+JabRef issue: https://github.com/JabRef/jabref/issues/8893
+
 **Expected outcome:**
 
 It is possible to select and change a CSL style for a LibreOffice document.
