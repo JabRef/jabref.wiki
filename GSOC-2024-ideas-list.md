@@ -10,8 +10,8 @@ Participants will grow their technical, coding, and their open source experience
 ### Links
 
 - [GSoC timeline](https://developers.google.com/open-source/gsoc/timeline) 
- - latest proposal deadline: April, 2nd, 18:00 UTC
- - coding until: August, 26th, 18:00 UTC (can be extended under conditions)
+  - latest proposal deadline: April, 2nd, 18:00 UTC
+  - coding until: August, 26th, 18:00 UTC (can be extended under conditions)
 - [GSoC stipends](https://developers.google.com/open-source/gsoc/help/student-stipends?hl=en): starting at 750 USD, depending on the country.
 
 (All summarized information is tentative. The definitive information is on the linked pages)
