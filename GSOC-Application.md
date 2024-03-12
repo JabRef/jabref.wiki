@@ -6,7 +6,7 @@ For a successful application to JabRef, provide below information and make sure 
 
 ##  PERSONAL INFORMATION
 
-- Name, background, country of origin
+- Name, background, country of residence
 - Previous experiences
   - What relevant experience have you got, including university, work, and hobby activities?
   - Previous programming language and software engineering experience?
