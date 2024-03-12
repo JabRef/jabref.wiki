@@ -15,10 +15,10 @@ For a successful application to JabRef, provide below information and make sure 
 
 - Did you participate in GSOC or any other project before?
     - If yes, which one? 
-- Timeline/Schedule (some milestones)
-- Your proposal should include some milestones
+- Timeline/Schedule (some milestones): Your proposal should include some milestones
 - Do you know about bibtex/biblatex? (Formulate in your own words)
 - Have you used JabRef before?
+- What were your previous contributions to JabRef? (code contributions, documentation contributions, forum support, ...)
 - Do you have any other commitments during GSOC? Exams, jobs, vacation, ...
 - Life after the project. How to you intend to continue contributing to open source in general and JabRef in particular
 
