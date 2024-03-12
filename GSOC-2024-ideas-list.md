@@ -9,6 +9,7 @@ Participants will grow their technical, coding, and their open source experience
 
 ### Links
 
+- Checklist for items contained in the proposal: https://github.com/JabRef/jabref/wiki/GSOC-Application
 - [GSoC timeline](https://developers.google.com/open-source/gsoc/timeline) 
   - latest proposal deadline: April, 2nd, 18:00 UTC
   - coding until: August, 26th, 18:00 UTC (can be extended under conditions)
