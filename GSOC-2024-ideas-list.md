@@ -2,18 +2,25 @@
 
 <!-- Why JabRef participates in GSoC -->
 
-We strongly believe in open source and provide interaction with a diverse community. JabRef aims to provide a welcoming experience to open source newcomers.
-We have three years of GSoC participation with great results. All of them are huge steps towards a well-usable research tool.
+We strongly believe in open source and provide interaction with a diverse community.
+JabRef aims to provide a welcoming experience to open source newcomers.
+We have three years of [Google Sommer of Code (GSoC)](https://summerofcode.withgoogle.com/) participation with great results.
+All of them are huge steps towards a well-usable research tool.
 
-Participants will grow their technical, coding, and their open source experience. Finally, participants will expand their professional network.
+Participants will grow their technical, coding, and their open source experience.
+They will also receive a stipend by Google.
+Finally, participants will expand their professional network.
+
+Below, there are some project ideas to serve as start what could be done within a GSoC project.
+First some links for some more background information.
 
 ### Links
 
-- Checklist for items contained in the proposal: https://github.com/JabRef/jabref/wiki/GSOC-Application
 - [GSoC timeline](https://developers.google.com/open-source/gsoc/timeline) 
   - latest proposal deadline: April, 2nd, 18:00 UTC
   - coding until: August, 26th, 18:00 UTC (can be extended under conditions)
 - [GSoC stipends](https://developers.google.com/open-source/gsoc/help/student-stipends?hl=en): starting at 750 USD, depending on the country.
+- Checklist for items contained in the proposal: https://github.com/JabRef/jabref/wiki/GSOC-Application
 
 (All summarized information is tentative. The definitive information is on the linked pages)
 
