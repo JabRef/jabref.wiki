@@ -33,6 +33,24 @@ This page lists a number of **ideas** for potential projects to be carried out b
 
 JabRef, a comprehensive literature management software, currently supports both handling metadata and text-based PDF documents. However, a significant limitation arises with scanned PDFs, particularly historical articles, which are not text-searchable due to their image-based format. This project aims to bridge this gap by integrating advanced OCR (Optical Character Recognition) technology, enabling full-text search in scanned PDFs.
 
+**Useful links:**
+
+- Java OCR with Tesseract: [Baeldung Guide](https://www.baeldung.com/java-ocr-tesseract)
+- OCRmyPDF Installation and Usage: [GitHub Repository](https://github.com/ocrmypdf/OCRmyPDF#installation)
+- ChatOCR and ChatGPT Integration: [Blog Article](https://www.blogmojo.de/chatgpt-plugin/chatocr/)
+- AI-Powered OCR: [Addepto Blog](https://addepto.com/blog/ai-powered-ocr-optical-character-recognition-enhancing-accuracy-and-efficiency-in-document-analysis/)
+- Tika OCR Integration: [Apache Tika Wiki](https://cwiki.apache.org/confluence/display/tika/tikaocr)
+- Tesseract OCR Library: [Official Documentation](https://tesseract-ocr.github.io/)
+
+**Some aspects:**
+
+1. Add an option to call an OCR engine from JabRef, e.g., cloud based or local installs
+2. Define a common interface to support multiple OCR engines
+3. Provide a good default set of settings for the OCR engines
+4. Support expert configuration of the settings
+5. Add the extracted text as a layer to the pdf so that lucene can parse it
+6. Add an option to further process the text with Grobid for training and metadata extraction
+
 **Expected outcome:**
 
 A) Develop a common interface within JabRef to accommodate multiple OCR engines, ensuring flexibility and expandability.
@@ -41,8 +59,8 @@ C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Ap
 
 **Skills required:**
 
-- Java, JavaFX
-- Curiosity
+- Proficiency in Java programming.
+- A keen interest and curiosity in document processing and AI technologies.
 
 **Possible mentors:**
 
@@ -57,6 +75,12 @@ C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Ap
 This project aims to revolutionize the way researchers interact with academic literature in JabRef, utilizing the power of Artificial Intelligence (AI) to enhance user experience and efficiency. The goal is to implement an AI feature allowing users to request a) summaries of PDF documents directly within JabRef and b) ask questions based on the "knowledge" inside the local PDFs. Ideally, the solution should work locally without any external Cloud service.
 
 More ideas: Support ChatGPT-powered search. See https://oa.mg/chatgpt.
+
+**Useful links:**
+
+- https://smallpdf.com/ai-pdf
+- https://www.scholarcy.com/
+- https://www.baeldung.com/java-ai
 
 **Expected outcome:**
 
@@ -77,12 +101,38 @@ Phase 2 (+90h): Develop a module to connect JabRef a local AI service that can g
 
 This project aims to create an engaging and informative first start screen for JabRef, enhancing the initial user experience and showcasing the best features of the software. This screen will differ from the standard interface displayed when no database is open, providing a tailored introduction for new users.
 
-**Expected Outcome:**
+**Hints**
 
-1. The welcome dialog should ask for: Configuration of Paper Direction, Integration of Online Services (Grobid, Telemetry), Creation of Example Library, Community Engagement Tool, Link to Donation page  
-2. The welcome group should offer some sensitive User Group-Specific Defaults: Offer pre-configured default preferences catering to different user groups, such as "relaxed users" wanting all features, and "pro-users" who prefer managing BibTeX files without additional features (as per [Issue #9491](https://github.com/JabRef/jabref/issues/9491)).
+
+1. **Configuration of Paper Directory:** 
+   - Implement a feature allowing users to easily set up and manage their paper directory, as detailed in [Issue #41](https://github.com/koppor/jabref/issues/41).
+
+2. **Integration of Online Services:**
+   - Include options for update checks, connecting with online services like Grobid (referencing [Issue #566](https://github.com/koppor/jabref/issues/566)), fetchers, and full-text search capabilities.
+   - Incorporate telemetry features with a clear and concise privacy statement.
+
+3. **Creation of Example Library:**
+   - Develop a feature to create an example library, helping new users quickly understand JabRef's functionality.
+
+4. **Community Engagement Tools:**
+   - Add links to the JabRef forum for support and Mastodon for community interaction.
+
+5. **Donation Prompt:**
+   - Encourage support for JabRef through a tastefully integrated donation option.
+
+6. **User Group-Specific Defaults:**
+   - Offer pre-configured default preferences catering to different user groups, such as "relaxed users" wanting all features, and "pro-users" who prefer managing BibTeX files without additional features (as per [Issue #9491](https://github.com/JabRef/jabref/issues/9491)).
 
 (These are just ideas, during the project, this needs to be refined)
+
+**Expected Outcome:**
+
+A welcome dialog with nice and welcoming UX
+
+Examples:
+
+1. The welcome dialog should ask for: Configuration of Paper Direction, Integration of Online Services (Grobid, Telemetry), Creation of Example Library, Community Engagement Tool, Link to Donation page  
+2. The welcome dialog should offer some sensitive User Group-Specific Defaults: Offer pre-configured default preferences catering to different user groups, such as "relaxed users" wanting all features, and "pro-users" who prefer managing BibTeX files without additional features (as per [Issue #9491](https://github.com/JabRef/jabref/issues/9491)).
 
 **Skills required:**
 
