@@ -89,6 +89,7 @@ remote:
 local:
 - https://github.com/kherud/java-llama.cpp
 - https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-bindings/java
+- https://github.com/kermitt2/grobid
 
 other:
 - https://www.baeldung.com/java-ai
