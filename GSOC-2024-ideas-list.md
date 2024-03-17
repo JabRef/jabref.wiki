@@ -78,9 +78,22 @@ More ideas: Support ChatGPT-powered search. See https://oa.mg/chatgpt.
 
 **Useful links:**
 
+remote:
 - https://smallpdf.com/ai-pdf
 - https://www.scholarcy.com/
+- https://scholarai.io/
+- https://ai.google.dev/tutorials/rest_quickstart
+- https://docs.mistral.ai/api/
+- https://github.com/langchain4j/langchain4j
+local:
+- https://github.com/kherud/java-llama.cpp
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-bindings/java
+
+other:
 - https://www.baeldung.com/java-ai
+- https://github.com/lifan0127/ai-research-assistant?tab=readme-ov-file
+
+
 
 **Expected outcome:**
 
