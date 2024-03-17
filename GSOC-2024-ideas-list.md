@@ -85,6 +85,7 @@ remote:
 - https://ai.google.dev/tutorials/rest_quickstart
 - https://docs.mistral.ai/api/
 - https://github.com/langchain4j/langchain4j
+
 local:
 - https://github.com/kherud/java-llama.cpp
 - https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-bindings/java
