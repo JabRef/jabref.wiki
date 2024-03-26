@@ -96,6 +96,7 @@ local:
 other:
 
 - https://github.com/langchain4j/langchain4j - library to access both local and remote models
+- https://github.com/microsoft/semantic-kernel?tab=readme-ov-file#semantic-kernel - library to interact with local and remote models (by Microsoft)
 - https://www.baeldung.com/java-ai
 - https://github.com/lifan0127/ai-research-assistant?tab=readme-ov-file
 
