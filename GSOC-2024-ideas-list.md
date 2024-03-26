@@ -179,17 +179,26 @@ We did an initial project organization at https://github.com/users/koppor/projec
 
 **Project size**: 350h (large) - Can also stripped down to medium.
 
-## Improved CSL Support
+## Improved CSL Support (and more LibreOffice-JabRef improvements)
 
 **Description:**
 
-JabRef can connect to LibreOffice to offer premier reference management for LibreOffice. Currently, custom styles are supported. In this project, this support should be extended to offer support for the "Citation Style Language" files. A user should be able to choose the CSL style for the reference list and the citation style. Then, the LibreOffice document should adapt accordingly. To increase user experience even more, i) an CSL-based export of library entries and ii) a CSL editor should be integrated into JabRef. This would allow the creation and modification of styles. For more information on CSL refer to https://citationstyles.org/.
+JabRef can connect to LibreOffice to offer premier reference management for LibreOffice. Currently, custom styles are supported. In this project, this support should be extended to offer support for the "Citation Style Language" files. A user should be able to choose the CSL style for the reference list and the citation style. Then, the LibreOffice document should adapt accordingly. To increase user experience even more, i) an CSL-based export of library entries and ii) a CSL editor should be integrated into JabRef. This would allow the creation and modification of styles. For more information on CSL refer to https://citationstyles.org/. [JabRef issue: https://github.com/JabRef/jabref/issues/8893]
 
-JabRef issue: https://github.com/JabRef/jabref/issues/8893
+In the LaTeX-world, `.bst` is still popular. JabRef has BST support, but currently not visible in the UI.
+In LibreOffice, it should be possible to select a `.bst` file, which is then used for rendering. [Details: [#624](https://github.com/JabRef/jabref/issues/624)]
+
+The internal format of references is currently a JabRef-custom format. It should be changed to a format used by Zotero. 
+See the discussion at <https://github.com/JabRef/jabref/issues/2146#issuecomment-891432507> for details. This includes:
+i) implementation of that format, ii) implementation of a converter from the "old" JabRef-Format to the new one. The converter could be implemented within OpenOffice (similar to [JabRef_LibreOffice_Converter](https://github.com/teertinker/JabRef_LibreOffice_Converter?tab=readme-ov-file#jabref_libreoffice_converter)).
+
+Finally, one can work on improving the JabRef-LibreOffice-Plugin. See https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Aopenoffice%2Flibreoffice for ideas. For instance, it should be possible to have footnote-based citations (see https://docs.jabref.org/cite/openofficeintegration#known-issues).
 
 **Expected outcome:**
 
-It is possible to select and change a CSL style for a LibreOffice document.
+- It is possible to select and change a CSL style for a LibreOffice document.
+- It is possible to select a .bst files
+- Internal format of citations changed to Zotero-Format
 
 **Possible Mentors:**
 
@@ -197,7 +206,8 @@ It is possible to select and change a CSL style for a LibreOffice document.
 
 **Project size:**
 
-90h (small)
+- 90h (small) (if only CSL style selection and work on Zotero format)
+- 175h (medium) (CSL + .bst + Zotero + other issues fixed)
 
 ## {Your own project}
 
