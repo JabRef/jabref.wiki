@@ -79,19 +79,23 @@ More ideas: Support ChatGPT-powered search. See https://oa.mg/chatgpt.
 **Useful links:**
 
 remote:
+
+- https://scholarai.io/ -- also provides "projects" with a collection of PDFs
 - https://smallpdf.com/ai-pdf
 - https://www.scholarcy.com/
-- https://scholarai.io/
 - https://ai.google.dev/tutorials/rest_quickstart
 - https://docs.mistral.ai/api/
-- https://github.com/langchain4j/langchain4j
+- Scholar GPT (a ChatGPT Plugin)
 
 local:
+
 - https://github.com/kherud/java-llama.cpp
 - https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-bindings/java
 - https://github.com/kermitt2/grobid
 
 other:
+
+- https://github.com/langchain4j/langchain4j - library to access both local and remote models
 - https://www.baeldung.com/java-ai
 - https://github.com/lifan0127/ai-research-assistant?tab=readme-ov-file
 
