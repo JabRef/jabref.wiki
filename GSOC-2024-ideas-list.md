@@ -86,7 +86,6 @@ remote:
 - https://ai.google.dev/tutorials/rest_quickstart
 - https://docs.mistral.ai/api/
 - Scholar GPT (a ChatGPT Plugin)
-- https://github.com/microsoft/semantic-kernel/tree/main/java (
 
 local:
 
