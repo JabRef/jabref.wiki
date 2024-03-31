@@ -86,21 +86,27 @@ remote:
 - https://ai.google.dev/tutorials/rest_quickstart
 - https://docs.mistral.ai/api/
 - Scholar GPT (a ChatGPT Plugin)
+- https://github.com/microsoft/semantic-kernel/tree/main/java (
 
 local:
 
 - https://github.com/kherud/java-llama.cpp
-- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-bindings/java
-- https://github.com/kermitt2/grobid
+- https://github.com/kermitt2/grobid (Optimized for parsing scientific papers; Some functionality already integrated into JabRef)
+- https://github.com/neuml/txtai?tab=readme-ov-file (optimized for RAG; Has Java bindings)
 
 other:
 
 - https://github.com/langchain4j/langchain4j - library to access both local and remote models
-- https://github.com/microsoft/semantic-kernel?tab=readme-ov-file#semantic-kernel - library to interact with local and remote models (by Microsoft)
-- https://www.baeldung.com/java-ai
-- https://github.com/lifan0127/ai-research-assistant?tab=readme-ov-file
+- https://github.com/deepset-ai/haystack (Remote, Local, RAG, [Rest API](https://haystack.deepset.ai/tutorials/20_using_haystack_with_rest_api) with Docker)
+- https://github.com/lifan0127/ai-research-assistant?tab=readme-ov-file (Aria; a Zotero plugin)
+- https://www.baeldung.com/java-ai (List of AI projects in Java)
 
+Popular libraries/frameworks/applications that have been considered, but that don't offer relevant functionality as Rest API or Java bindings:
 
+- https://github.com/run-llama/llama_index (framework specialised for RAG, but offers no Java bindings or Rest API)
+- [semantic-kernel](https://github.com/microsoft/semantic-kernel?tab=readme-ov-file#semantic-kernel) (library to interact with local and remote models (by Microsoft), but Java bindings do not yet offer RAG plugin. See [feature matrix breakdown by programming language](https://learn.microsoft.com/en-us/semantic-kernel/get-started/supported-languages))
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-bindings/java (local RAG, Only Python bindings are maintained. Java bindings are not maintained)
+- https://github.com/stanfordnlp/dspy (The framework for programming—not prompting—foundation models)
 
 **Expected outcome:**
 
