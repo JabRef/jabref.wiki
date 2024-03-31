@@ -105,7 +105,7 @@ Popular libraries/frameworks/applications that have been considered, but that do
 
 - https://github.com/run-llama/llama_index (framework specialised for RAG, but offers no Java bindings or Rest API)
 - [semantic-kernel](https://github.com/microsoft/semantic-kernel?tab=readme-ov-file#semantic-kernel) (library to interact with local and remote models (by Microsoft), but Java bindings do not yet offer RAG plugin. See [feature matrix breakdown by programming language](https://learn.microsoft.com/en-us/semantic-kernel/get-started/supported-languages))
-- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-bindings/java (local RAG, Only Python bindings are maintained. Java bindings are not maintained)
+- https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-bindings/java (local RAG, Only Python bindings are maintained)
 - https://github.com/stanfordnlp/dspy (The framework for programming—not prompting—foundation models)
 
 **Expected outcome:**
