@@ -35,6 +35,7 @@ JabRef, a comprehensive literature management software, currently supports both 
 
 **Useful links:**
 
+- Hand-written text recognition in historical documents: https://github.com/githubharald/SimpleHTR#handwritten-text-recognition-with-tensorflow
 - Java OCR with Tesseract: [Baeldung Guide](https://www.baeldung.com/java-ocr-tesseract)
 - OCRmyPDF Installation and Usage: [GitHub Repository](https://github.com/ocrmypdf/OCRmyPDF#installation)
 - ChatOCR and ChatGPT Integration: [Blog Article](https://www.blogmojo.de/chatgpt-plugin/chatocr/)
