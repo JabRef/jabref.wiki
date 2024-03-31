@@ -91,7 +91,7 @@ remote:
 local:
 
 - https://github.com/kherud/java-llama.cpp
-- https://github.com/kermitt2/grobid (Optimized for parsing scientific papers; Some functionality already integrated into JabRef)
+- https://github.com/kermitt2/grobid (Optimized for parsing scientific papers; See JabRef Grobid integrations [1](https://discourse.jabref.org/t/extract-information-from-pdf-import/2899) and [2](https://discourse.jabref.org/t/creating-bibtex-or-doi-list-from-bibliography/4109))
 - https://github.com/neuml/txtai?tab=readme-ov-file (optimized for RAG; Has Java bindings)
 
 other:
@@ -104,7 +104,7 @@ other:
 Popular libraries/frameworks/applications that have been considered, but that don't offer relevant functionality as Rest API or Java bindings:
 
 - https://github.com/run-llama/llama_index (framework specialised for RAG, but offers no Java bindings or Rest API)
-- [semantic-kernel](https://github.com/microsoft/semantic-kernel?tab=readme-ov-file#semantic-kernel) (library to interact with local and remote models (by Microsoft), but Java bindings do not yet offer RAG plugin. See [feature matrix breakdown by programming language](https://learn.microsoft.com/en-us/semantic-kernel/get-started/supported-languages))
+- [semantic-kernel](https://github.com/microsoft/semantic-kernel?tab=readme-ov-file#semantic-kernel) (library to interact with local and remote models (by Microsoft), but no RAG for Java yet. See [feature matrix breakdown by programming language](https://learn.microsoft.com/en-us/semantic-kernel/get-started/supported-languages))
 - https://github.com/nomic-ai/gpt4all/tree/main/gpt4all-bindings/java (local RAG, Only Python bindings are maintained)
 - https://github.com/stanfordnlp/dspy (The framework for programming—not prompting—foundation models)
 
