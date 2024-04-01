@@ -83,7 +83,7 @@
 2. GitHub  
 
    - Ensure that https://builds.jabref.org/tags/ contains a single tag directory only.
-   - Do a release creation using the GitHub workflow "Release binaries on GitHub" running on the release tag.
+   - Do a release creation using the GitHub workflow [Release binaries on GitHub](https://github.com/JabRef/jabref/actions/workflows/upload-release.yml) running on the **release tag**.
      This automatically executes following steps:
 
        - [Create new release](https://github.com/JabRef/jabref/releases) based on tag.
