@@ -144,7 +144,8 @@
 4. Remove old binaries at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/nightly`
 5. Edit `snapcraft.yml` under `/snap/` and change the download link to point to the new version cycle
 6. Edit <https://github.com/JabRef/jabref/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml> and change to the new version
-7. Update https://github.com/JabRef/jabref/blob/main/.github/workflows/gource.yml to use correct dates.
+7. Update https://github.com/JabRef/jabref/blob/main/.github/workflows/gource.yml to use correct dates and filenames
+  - `gource_title` (2x), `gource_start_date` (2x), `mv` (at "Store video") (2x), `gource_stop_date` (1x)
 8. Check the Milestone list at https://github.com/JabRef/jabref/milestones
    - Go to the milestone of the currently released version.
    - Move all open issues to the next milestone
