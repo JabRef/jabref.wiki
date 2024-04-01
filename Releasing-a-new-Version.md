@@ -98,7 +98,7 @@
 
 4. [WinGet](https://github.com/microsoft/winget-cli)
 
-   - Not necessary anymore, because of <https://github.com/vedantmgoyal2009/vedantmgoyal2009/blob/main/winget-pkgs-automation/packages/j/jabref.jabref.json>.
+   - Not necessary anymore, because of <https://github.com/vedantmgoyal9/vedantmgoyal9/blob/main/WinGetAutomation/Formula/j/jabref.jabref.json>.
 
 ## Prepare for next version
 
