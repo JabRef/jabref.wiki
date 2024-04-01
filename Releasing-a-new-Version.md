@@ -88,6 +88,9 @@
 
        - [Create new release](https://github.com/JabRef/jabref/releases) based on tag.
        - Upload binaries to GitHub release page.
+    - Turn the draft into a public release
+      -  Add CHANGELOG.md text to the GitHub release
+
 
 3. Release to Ubuntu Store
    1. Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. 
@@ -149,7 +152,6 @@
 
 ## Spread the word
 
-1. Add news text to the GitHub release
 2. Write a blog entry (at https://github.com/JabRef/blog.jabref.org/).<br>
    See https://blog.jabref.org/#december-18-2022-%E2%80%93-%F0%9F%8E%84-jabref-5-8-release-%F0%9F%8E%84 for an example for the list of contributors.
    To get the list of contributors (by using [github-contributors-list](https://github.com/mgechev/github-contributors-list))
@@ -158,7 +160,7 @@
    3. `cd github-contributors-list`
    2. `npm install`
    4. `cd bin`
-   5. `node githubcontrib --repo jabref --owner jabref --cols 6  --format md --fromDate 2023-09-02 --showlogin true --filter "koppor,calixtus,Siedlerchr,tobiasdiez,but,k3KAW8Pnf7mkmdSMPHz27,HoussemNasri,dependabot[bot],dependabot,apps/dependabot,apps/githubactions,ThiloteE" --authToken "github_pat_XXX"`. `githubg_pat_XXX` is your personal access token from step 1. On Windows, use `cmd.exe` (git bash does not work). `--sha {commit-id-of-last-release}` also does not work
+   5. `node githubcontrib --repo jabref --owner jabref --cols 6  --format md --fromDate 2023-09-02 --showlogin true --filter "koppor,calixtus,Siedlerchr,tobiasdiez,but,k3KAW8Pnf7mkmdSMPHz27,HoussemNasri,dependabot[bot],dependabot,apps/dependabot,apps/githubactions,ThiloteE" --authToken "github_pat_XXX"`. `github_pat_XXX` is your personal access token from step 1. On Windows, use `cmd.exe` (git bash does not work). `--sha {commit-id-of-last-release}` also does not work
    6. Paste HTML
    7. Preview
    8. Remove `dependabot` and `githubactions` manually.
