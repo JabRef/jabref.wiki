@@ -137,15 +137,15 @@
       - Without `semver: minor`, the version number will not be correct in the about dialog etc.
       - `+semver: minor` to increase the version number
       - The commit must not be empty (otherwise no build is triggered)
-    - `git push origin master`
+    - `git push origin main`
 4. Remove old binaries at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/nightly`
 5. Edit `snapcraft.yml` under `/snap/` and change the download link to point to the new version cycle
 6. Edit <https://github.com/JabRef/jabref/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml> and change to the new version
-7. Check the Milestone list at https://github.com/JabRef/jabref/milestones
+7. Update https://github.com/JabRef/jabref/blob/main/.github/workflows/gource.yml to use correct dates.
+8. Check the Milestone list at https://github.com/JabRef/jabref/milestones
    - Go to the milestone of the currently released version.
    - Move all open issues to the next milestone
    - Close the milestone
-8. Update https://github.com/JabRef/jabref/blob/main/.github/workflows/gource.yml to use correct dates.
 
 ## Spread the word
 
