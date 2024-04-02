@@ -91,7 +91,6 @@
     - Turn the draft into a public release
       -  Add CHANGELOG.md text to the GitHub release
 
-
 3. Release to Ubuntu Store
    1. Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. 
      - The release version number should be ending in .60000. If not, there was a push to `main` meanwhile.
@@ -141,7 +140,7 @@
       - `+semver: minor` to increase the version number
       - The commit must not be empty (otherwise no build is triggered)
     - `git push origin main`
-4. Remove old binaries at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/nightly`
+4. Remove old builds at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/jdk-ea`
 5. Edit `snapcraft.yml` under `/snap/` and change the download link to point to the new version cycle
 6. Edit <https://github.com/JabRef/jabref/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml> and change to the new version
 7. Update https://github.com/JabRef/jabref/blob/main/.github/workflows/gource.yml to use correct dates and filenames
