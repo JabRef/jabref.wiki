@@ -43,6 +43,7 @@ JabRef, a comprehensive literature management software, currently supports both 
 - AI-Powered OCR: [Addepto Blog](https://addepto.com/blog/ai-powered-ocr-optical-character-recognition-enhancing-accuracy-and-efficiency-in-document-analysis/)
 - Tika OCR Integration: [Apache Tika Wiki](https://cwiki.apache.org/confluence/display/tika/tikaocr)
 - Tesseract OCR Library: [Official Documentation](https://tesseract-ocr.github.io/)
+- Surya AI powered SOTA OCR, better than Tesseract but coded in python https://github.com/VikParuchuri/surya
 
 **Some aspects:**
 
