@@ -58,9 +58,10 @@
 ## Test Release
 
 1. At least, quickly check if contents in __Help - About JabRef__ are properly replaced.
-2. On macOS:
-  - `xcrun stapler validate JabRef-5.3.dmg`
-  - `pkgutil --check-signature JabRef-5.3.pkg`
+2. Test <https://builds.jabref.org/main/JabRef-$verion-portable_linux.tar.gz> -- this `.tar.gz` file is also used for the snapcraft release.
+3. On macOS:
+  - `xcrun stapler validate JabRef-$version.dmg`
+  - `pkgutil --check-signature JabRef-$version.pkg`
 
 ## Publish Binaries
 
@@ -92,6 +93,7 @@
       -  Add CHANGELOG.md text to the GitHub release
 
 3. Release to Ubuntu Store
+   1. Ensure that the branch `main` was successfully build. `snapcraft.yml` points to <https://builds.jabref.org/main/>, which needs to contain the released version.
    1. Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. 
      - The release version number should be ending in .60000. If not, there was a push to `main` meanwhile.
      - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
