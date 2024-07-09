@@ -51,15 +51,14 @@
 2. `git push upstream v5.1` - to push the newly created tag
 3. `git push upstream` - to push the `main` branch -- an updated main branch is important for the build of the release to succeed (GitVersion). This update will use the tag pushed in the step before.
 4. Wait until the build completes. DO NOT UPDATE THE `main` BRANCH. The important build is the build for the `tag`. The parallel build on `main` is not important.
-8. Wait until completed. Watch the **tag** build, not the one of the main branch
   - For GitHub-based builds, we notarize on the tag only
-9. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized). <https://builds.jabref.org/tags/>
 
 ## Test Release
 
-1. At least, quickly check if contents in __Help - About JabRef__ are properly replaced.
-2. Test <https://builds.jabref.org/main/JabRef-$verion-portable_linux.tar.gz> -- this `.tar.gz` file is also used for the snapcraft release.
-3. On macOS:
+1. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized). <https://builds.jabref.org/tags/>. Additionally download <https://builds.jabref.org/main/JabRef-$verion-portable_linux.tar.gz> to test the snapcraft build.
+2. At least, quickly check if contents in __Help - About JabRef__ are properly replaced.
+3. Test <https://builds.jabref.org/main/JabRef-$verion-portable_linux.tar.gz> -- this `.tar.gz` file is also used for the snapcraft release.
+4. On macOS:
   - `xcrun stapler validate JabRef-$version.dmg`
   - `pkgutil --check-signature JabRef-$version.pkg`
 
@@ -106,7 +105,7 @@
 
 ## Prepare for next version
 
-**Ensure that snapcraft build was released. If you did not, you will get in big trouble**
+**Ensure that snapcraft build was released. If you did not, you will get in big trouble**. Main reason: Inside `snapcraft.yaml` file, <https://builds.jabref.org/main/> is used as source for the build.
 
 1. `CHANGELOG.md`
 
@@ -146,7 +145,7 @@
       - `+semver: minor` to increase the version number
       - The commit must not be empty (otherwise no build is triggered)
     - `git push origin main`
-7. Remove old builds at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/jdk-ea`
+7. Remove old builds at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/jdk-ea`.
 8. Check the Milestone list at https://github.com/JabRef/jabref/milestones
    - Go to the milestone of the currently released version.
    - Move all open issues to the next milestone
