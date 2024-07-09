@@ -55,9 +55,9 @@
 
 ## Test Release
 
-1. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized). <https://builds.jabref.org/tags/>. Additionally download <https://builds.jabref.org/main/JabRef-$verion-portable_linux.tar.gz> to test the snapcraft build.
-2. At least, quickly check if contents in __Help - About JabRef__ are properly replaced.
-3. Test <https://builds.jabref.org/main/JabRef-$verion-portable_linux.tar.gz> -- this `.tar.gz` file is also used for the snapcraft release.
+1. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized). <https://builds.jabref.org/tags/>. Additionally download <https://builds.jabref.org/main/JabRef-$version-portable_linux.tar.gz> to test the snapcraft build.
+2. At least, quickly check if contents in __Help - About JabRef__ are properly replaced. Also create a new library and create a new entry.
+3. Test <https://builds.jabref.org/main/JabRef-$version-portable_linux.tar.gz> -- this `.tar.gz` file is also used for the snapcraft release.
 4. On macOS:
   - `xcrun stapler validate JabRef-$version.dmg`
   - `pkgutil --check-signature JabRef-$version.pkg`
