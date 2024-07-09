@@ -127,12 +127,16 @@
     - At the very end of the file:  
       `[Unreleased]: https://github.com/JabRef/jabref/compare/v5.1...HEAD`
 
-2. After a stable release, set `pre-release-weight` in `GitVersion.yml` back to `0`.
-3. Commit the changes for the new dev cycle  
+2. Edit `snapcraft.yml` under `/snap/` and change the download link to point to the new version cycle. See https://github.com/JabRef/jabref/pull/11467 for an example.
+3. Edit <https://github.com/JabRef/jabref/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml> and change to the new version
+4. Update https://github.com/JabRef/jabref/blob/main/.github/workflows/gource.yml to use correct dates and filenames
+  - `gource_title` (2x), `gource_start_date` (2x), `mv` (at "Store video") (2x), `gource_stop_date` (1x)
+5. After a stable release, set `pre-release-weight` in `GitVersion.yml` back to `0`.
+6. Commit the changes for the new dev cycle  
 
     - git commit with message:\
       ```
-      Show development information
+      Start new development cycle
 
       +semver: minor
       ```
@@ -140,11 +144,7 @@
       - `+semver: minor` to increase the version number
       - The commit must not be empty (otherwise no build is triggered)
     - `git push origin main`
-4. Remove old builds at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/jdk-ea`
-5. Edit `snapcraft.yml` under `/snap/` and change the download link to point to the new version cycle
-6. Edit <https://github.com/JabRef/jabref/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml> and change to the new version
-7. Update https://github.com/JabRef/jabref/blob/main/.github/workflows/gource.yml to use correct dates and filenames
-  - `gource_title` (2x), `gource_start_date` (2x), `mv` (at "Store video") (2x), `gource_stop_date` (1x)
+7. Remove old builds at `/var/www/builds.jabref.org/www/main` and `/var/www/builds.jabref.org/www/jdk-ea`
 8. Check the Milestone list at https://github.com/JabRef/jabref/milestones
    - Go to the milestone of the currently released version.
    - Move all open issues to the next milestone
