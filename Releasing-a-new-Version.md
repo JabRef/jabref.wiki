@@ -55,7 +55,7 @@
 
 ## Test Release
 
-1. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized). <https://builds.jabref.org/tags/>. Additionally download <https://builds.jabref.org/main/JabRef-$version-portable_linux.tar.gz> to test the snapcraft build.
+1. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized). <https://builds.jabref.org/tags/>. Additionally download <https://builds.jabref.org/main/JabRef-$version-portable_linux.tar.gz> to test the snapcraft build. One can start VMs using some of <https://github.com/JabRef/jabref/tree/main/scripts/vms/>.
 2. At least, quickly check if contents in __Help - About JabRef__ are properly replaced. Also create a new library and create a new entry.
 3. Test <https://builds.jabref.org/main/JabRef-$version-portable_linux.tar.gz> -- this `.tar.gz` file is also used for the snapcraft release.
 4. On macOS:
@@ -96,6 +96,7 @@
    1. Go to <https://snapcraft.io/jabref/releases>. Trigger a new build to ensure that the latest one of `main` is used. Then, release the build version to `stable` and also to `beta` and `candidate`. Click on "Save"!
      - The release version number should be ending in .60000. If not, there was a push to `main` meanwhile.
      - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
+     - One can use <https://github.com/JabRef/jabref/tree/main/scripts/vms/ubuntu> to fire up a VM.
    2. On Ubuntu `snap install --beta jabref`
    3. Test whether JabRef shows the right version
 
