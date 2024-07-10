@@ -91,9 +91,9 @@
     - Turn the draft into a public release
       -  Add CHANGELOG.md text to the GitHub release
 
-3. Release to Ubuntu Store
+3. Snapcraft: Release to Ubuntu Store
    1. Ensure that the branch `main` was successfully build. `snapcraft.yml` points to <https://builds.jabref.org/main/>, which needs to contain the released version.
-   1. Go to <https://snapcraft.io/jabref/releases> and release the build version to `stable` and also to `beta` and `candidate`. 
+   1. Go to <https://snapcraft.io/jabref/releases>. Trigger a new build to ensure that the latest one of `main` is used. Then, release the build version to `stable` and also to `beta` and `candidate`. Click on "Save"!
      - The release version number should be ending in .60000. If not, there was a push to `main` meanwhile.
      - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
    2. On Ubuntu `snap install --beta jabref`
