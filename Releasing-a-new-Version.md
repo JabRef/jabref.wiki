@@ -104,6 +104,10 @@
 
    - Not necessary anymore, because of <https://github.com/vedantmgoyal9/vedantmgoyal9/blob/main/WinGetAutomation/Formula/j/jabref.jabref.json>.
 
+5. FlatPak.
+
+   - Check if <https://github.com/flathub/org.jabref.jabref/> builds.
+
 ## Prepare for next version
 
 **Ensure that snapcraft build was released. If you did not, you will get in big trouble**. Main reason: Inside `snapcraft.yaml` file, <https://builds.jabref.org/main/> is used as source for the build.
