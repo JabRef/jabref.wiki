@@ -7,6 +7,7 @@ The place that should be checked after a release are the following:
 - https://www.jabref.org (automatic update in place)
 - https://blog.jabref.org (for announcement)
 - https://discourse.jabref.org (for announcement)
+- https://github.com/JabRef/user-documentation/blob/main/en/installation.md
 
 ## Handled by JabRef developers
 
