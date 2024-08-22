@@ -111,4 +111,3 @@ Coming Soon!
 [JabRef]: http://www.jabref.org
 [JabRef/jabref]: http://github.com/JabRef/jabref
 
-[Project blogpost]: 
