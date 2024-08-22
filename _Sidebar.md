@@ -11,7 +11,7 @@
   - [[GSoC 2022 - Apache Lucene Search]
 - Completed "Google Summer of Code" (GSoC) projects
   - [[GSoC-2024-‐-Improved-CSL-Support-(and-more-LibreOffice‐JabRef-integration-enhancements)]]
-  - [GSoC 2022 — Implement a Three Way Merge UI for merging BibTeX entries]()
+  - [[GSoC-2022-—-Implement-a-Three-Way-Merge-UI-for-merging-BibTeX-entries]]
   - [[GSoC 2021 - Improve pdf support in JabRef]]
   - [GSoC 2021 - Microsoft Word Integration](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration)
   - [GSoc 2019 - Bidirectional Integration — Paper Writing — LaTeX and JabRef 5.0](https://gist.github.com/davidemdot/ca69c21081964d5d56cc18bae68251e3)
