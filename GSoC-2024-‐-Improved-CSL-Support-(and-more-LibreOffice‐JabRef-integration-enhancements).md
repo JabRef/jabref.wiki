@@ -110,4 +110,4 @@ Coming Soon!
 
 [JabRef]: http://www.jabref.org
 [JabRef/jabref]: http://github.com/JabRef/jabref
-
+[Blog Post]: https://blog.jabref.org/2024/08/23/GSoC-CSL/
