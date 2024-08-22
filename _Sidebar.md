@@ -8,7 +8,7 @@
     - Please go to our devdocs at https://devdocs.jabref.org
 - "Google Summer of Code" project ideas
   - [[GSOC 2024 ideas list]]
-  - [[GSoC 2022 - Apache Lucene Search]
+  - [[GSoC 2022 - Apache Lucene Search]]
 - Completed "Google Summer of Code" (GSoC) projects
   - [[GSoC 2024 ‐ Improved CSL Support (and more LibreOffice‐JabRef integration enhancements)]]
   - [[GSoC 2022 — Implement a Three Way Merge UI for merging BibTeX entries]]
