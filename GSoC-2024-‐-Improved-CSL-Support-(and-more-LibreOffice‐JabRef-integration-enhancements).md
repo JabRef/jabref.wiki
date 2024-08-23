@@ -104,6 +104,11 @@ Highlights:
 | :---------------: | :--------------------------------------------------------------------------------------:  |
 |  **Dark Theme**   | ![image](https://github.com/user-attachments/assets/886a8a16-da96-44ba-b473-4d06a9b27b67) |
 
+## Demo
+
+https://github.com/user-attachments/assets/abab5690-7072-4e88-85a3-91a74ebe15a8
+
+
 ## Statistics
 
 |        Changes        | **During GSoC** |      **All**        |
@@ -113,7 +118,7 @@ Highlights:
   
 Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits?author=subhramit) to JabRef (main).
 
-## Blog posts
+## Blog post
 Coming Soon!
 
 [JabRef]: http://www.jabref.org
