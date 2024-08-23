@@ -117,10 +117,6 @@ Highlights:
   
 #### **Updating bibliography:**
 ![refresh](https://github.com/user-attachments/assets/1c921f30-e5f7-4d6f-a659-f76bf6fe40ff)  
-  
-#### **Full workflow demonstration:**
-https://github.com/user-attachments/assets/abab5690-7072-4e88-85a3-91a74ebe15a8
-
 
 ## Code statistics
 
