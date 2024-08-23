@@ -15,7 +15,6 @@ It supports thousands of citation styles popular in academia, such as _American 
 JabRef's integration with LibreOffice lacked support for citing references using the Citation Style Language, which was a highly requested feature among its user base [(#119)](https://github.com/JabRef/jabref/issues/119), [(#2146)](https://github.com/JabRef/jabref/issues/2146). 
 
 Refined project issue - [(#8893)](https://github.com/JabRef/jabref/issues/8893)  
-Official GSoC project page - https://summerofcode.withgoogle.com/programs/2024/projects/MfPL66UW
 
 This project implements this feature and also enhances the existing Jabref-OO/LO integration in four broad sub-parts: 
 1. Implementing a user-friendly CSL style selection functionality for citations, in-text citations and reference lists
