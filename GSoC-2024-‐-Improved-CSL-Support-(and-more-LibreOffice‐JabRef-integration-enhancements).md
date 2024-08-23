@@ -106,6 +106,19 @@ Highlights:
 
 ## Demo
 
+#### **Selecting a style:**
+![selecting-a-style](https://github.com/user-attachments/assets/fc8ba829-3c26-4e96-9be2-0da1837eab35)  
+  
+#### **Inserting citations:**
+![cite](https://github.com/user-attachments/assets/00cb37a0-d7d4-42cc-aa7c-1c4df893bb1d)  
+  
+#### **Generating bibliography:**
+![bibliography](https://github.com/user-attachments/assets/1859d77a-8ca2-43fb-b7ac-80ef19a2fc48)  
+  
+#### **Updating bibliography:**
+![refresh](https://github.com/user-attachments/assets/1c921f30-e5f7-4d6f-a659-f76bf6fe40ff)  
+  
+#### **Full workflow demonstration:**
 https://github.com/user-attachments/assets/abab5690-7072-4e88-85a3-91a74ebe15a8
 
 
