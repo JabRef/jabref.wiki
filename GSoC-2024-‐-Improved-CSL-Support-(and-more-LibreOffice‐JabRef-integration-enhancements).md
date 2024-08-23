@@ -55,7 +55,7 @@ Highlights:
 - Added support for underlined CSL styles
 - Added support for alphanumeric CSL styles
 - Implemented "smart spaces" feature for CSL citation insertion
-- Miscellaneous refinement and additions (e.g. new icon for "add bibliography", fixed extra newlines in case of numeric styles, added auto-select last selected style tab feature, disabled irrelevant buttons when CSL style is selected, upgraded to StAX parsing for information from .csl files etc.)
+- Miscellaneous refinement and additions (e.g. new icon for "add bibliography", fixed extra newlines in case of numeric styles, added auto-select last selected style tab feature, disabled irrelevant buttons when CSL style is selected, etc.)
 
 #### [#11636](https://github.com/JabRef/jabref/pull/11636) - CSL4LibreOffice - D [GSoC '24]
 
