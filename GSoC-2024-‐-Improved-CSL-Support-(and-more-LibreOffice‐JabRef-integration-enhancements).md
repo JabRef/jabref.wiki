@@ -122,7 +122,7 @@ Highlights:
 https://github.com/user-attachments/assets/abab5690-7072-4e88-85a3-91a74ebe15a8
 
 
-## Statistics
+## Code Statistics
 
 |        Changes        | **During GSoC** |      **All**        |
 |-----------------------|-----------------|---------------------|
