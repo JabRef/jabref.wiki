@@ -74,7 +74,6 @@ Highlights:
 ###### Outside core scope
 
 #### [#11635](https://github.com/JabRef/jabref/pull/11635) - Persist selection of databases in SLR
-#### [#11665](https://github.com/JabRef/jabref/pull/11665) - Upgrade EndNote XML exporter to StAX
 #### [#11614](https://github.com/JabRef/jabref/pull/11614) - Fix authorsAlpha
 #### [#11667](https://github.com/JabRef/jabref/pull/11667) - Selected SLR catalogs: maintain preferences abstraction level
 #### [#11456](https://github.com/JabRef/jabref/pull/11456) - Add FAQ to devdocs (Code Howtos)
@@ -123,8 +122,8 @@ Highlights:
 
 |        Changes        | **During GSoC** |      **All**        |
 |-----------------------|-----------------|---------------------|
-| **(+) Lines added**   |      3646       |        6218         |
-| **(-) Lines removed** |      1217       |        1647         |  
+| **(+) Lines added**   |      3409       |        5981         |
+| **(-) Lines removed** |      1044       |        1474         |  
   
 Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits?author=subhramit) to JabRef (main).
 
