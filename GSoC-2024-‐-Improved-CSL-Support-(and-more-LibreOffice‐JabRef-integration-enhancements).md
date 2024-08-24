@@ -131,5 +131,5 @@ Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits
 ## Blog post
 Coming Soon!
 
-[JabRef]: http://www.jabref.org
-[JabRef/jabref]: http://github.com/JabRef/jabref
+[JabRef]: https://www.jabref.org
+[JabRef/jabref]: https://github.com/JabRef/jabref
