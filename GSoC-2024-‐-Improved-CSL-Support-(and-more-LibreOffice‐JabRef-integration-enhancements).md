@@ -103,7 +103,7 @@ Highlights:
 
 | **Light Theme** | ![image](https://github.com/user-attachments/assets/08ecfc5c-0870-46d6-8acb-5e4c4d845ff7) |
 | :-------------: | :--------------------------------------------------------------------------------------:  |
-| **Dark Theme**  | ![image](https://github.com/user-attachments/assets/886a8a16-da96-44ba-b473-4d06a9b27b67) |
+| **Dark Theme**| ![image](https://github.com/user-attachments/assets/886a8a16-da96-44ba-b473-4d06a9b27b67) |
 
 ## Demo
 
