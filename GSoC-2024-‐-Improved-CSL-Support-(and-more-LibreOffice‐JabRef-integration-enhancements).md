@@ -128,7 +128,7 @@ Highlights:
 Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits?author=subhramit) to JabRef (main).
 
 ## Blog post
-Coming Soon!
+You can check out the blog post [here](https://blog.jabref.org/2024/08/26/GSoC-CSL).
 
 [JabRef]: https://www.jabref.org
 [JabRef/jabref]: https://github.com/JabRef/jabref
