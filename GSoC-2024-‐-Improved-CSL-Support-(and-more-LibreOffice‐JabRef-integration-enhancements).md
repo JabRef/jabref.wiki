@@ -116,7 +116,17 @@ Highlights:
 ![bibliography](https://github.com/user-attachments/assets/1859d77a-8ca2-43fb-b7ac-80ef19a2fc48)  
   
 #### **Updating bibliography:**
-![refresh](https://github.com/user-attachments/assets/1c921f30-e5f7-4d6f-a659-f76bf6fe40ff)  
+![refresh](https://github.com/user-attachments/assets/1c921f30-e5f7-4d6f-a659-f76bf6fe40ff)   
+
+## Challenges and important learnings
+
+Although it is difficult to pick out a few highlights from all the learning that I had during the project, as during the entirety of it was an invaluable learning experience - whether it be during the coding activities or during the weekly interactions with my mentors, following are a few things that I enjoyed learning a lot:
+1. LibreOffice programming in Java (particularly challenging: embedding "reference marks" into the text and then parsing them back)
+2. The MVVM architectural design pattern
+3. Storing user preferences in OS registry
+4. Parsing XML files and its two popular approaches - using DOM and using StAX
+5. Writing parameterized tests using JUnit 5
+6. Communicating and working with a team spread across different timezones
 
 ## Code statistics
 
