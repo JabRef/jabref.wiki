@@ -116,7 +116,7 @@ Highlights:
 ![bibliography](https://github.com/user-attachments/assets/1859d77a-8ca2-43fb-b7ac-80ef19a2fc48)  
   
 #### **Updating bibliography:**
-![refresh](https://github.com/user-attachments/assets/1c921f30-e5f7-4d6f-a659-f76bf6fe40ff)   
+![refresh](https://github.com/user-attachments/assets/5551fc8d-38d4-4371-9dad-fc52c390dd87)  <br><br>
 
 ## Challenges and learning highlights
 
