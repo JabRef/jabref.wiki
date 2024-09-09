@@ -51,11 +51,11 @@ Throughout the development process, I gained valuable insights into Software Eng
 - Users can copy messages.
 - Errors from LLM are handled gracfully (retry generation, cancel generation).
 
-![Chatting with AI screenshot](imgs/chatting.png)
+![Chatting with AI screenshot](https://github.com/user-attachments/assets/bc70df28-b513-4613-9552-6434224df2ce)
 
-![Processing errors from AI](imgs/chatting-error.png)
+![Processing errors from AI](https://github.com/user-attachments/assets/3a44485c-adf2-4cfb-bafd-820d153703e5)
 
-![Chatting with a group](imgs/group-chat.png)
+![Chatting with a group](https://github.com/user-attachments/assets/4e4f538c-4eab-4c14-b4fc-77f50b7f8d10)
 
 ### AI summary generation
 
@@ -65,11 +65,11 @@ Throughout the development process, I gained valuable insights into Software Eng
 - JabRef records the time and model you used for generating summary.
 - The summary can be regenerated.
 
-![Summary](imgs/summary.png)
+![Summary](https://github.com/user-attachments/assets/f4045c82-4ece-4ee7-8ac6-3ebe65d464f0)
 
-![Waiting for summary in AI summary tab](imgs/summary-waiting.png)
+![Waiting for summary in AI summary tab](https://github.com/user-attachments/assets/23c080dc-9171-4ec6-8b34-72021df07460)
 
-![Summary generation background task](imgs/summary-background-task.png)
+![Summary generation background task](https://github.com/user-attachments/assets/9cb117e7-d463-4896-84c3-0c7ea18ce59a)
 
 ### Embeddings generation
 
@@ -77,9 +77,9 @@ Throughout the development process, I gained valuable insights into Software Eng
 - Embeddings are generated in the background.
 - We also calculate the estimated time left for the result.
 
-![Waiting for embedding generation in AI chat](imgs/chatting-embeddings-waiting.png)
+![Waiting for embedding generation in AI chat](https://github.com/user-attachments/assets/27945c8b-d2ce-4bf7-a584-086eed2e132e)
 
-![Embeddings generation background task](imgs/embeddings-background-task.png)
+![Embeddings generation background task](https://github.com/user-attachments/assets/22357795-da13-4c6d-869c-d0da79239c2c)
 
 ### Privacy notice
 
@@ -89,9 +89,9 @@ Throughout the development process, I gained valuable insights into Software Eng
 - AI features will be enabled, when user clicks "I agree".
 - "AI chat" and "AI summary" tabs can be hidden in the entry editor.
 
-![Privacy notice](imgs/privacy-notice.png)
+![Privacy notice](https://github.com/user-attachments/assets/31a89825-5052-4f70-892b-0d68d5384be3)
 
-![Entry editor settings](imgs/entry-editor-settings.png)
+![Entry editor settings](https://github.com/user-attachments/assets/8e00c8c8-0f1e-4099-9718-dce8c13834f1)
 
 ### AI preferences and AI providers
 
@@ -101,9 +101,9 @@ Throughout the development process, I gained valuable insights into Software Eng
 - The API token is stored securely in Java keyring.
 - The chat model and API token are linked to the selected AI provider. So, when users change AI provider, the correct model and API token is loaded.
 
-![List of AI providers](imgs/ai-providers.png)
+![List of AI providers](https://github.com/user-attachments/assets/ad172c2d-4a60-4449-9ace-bc2aa5756138)
 
-![Basic AI preferences](imgs/basic-preferences.png)
+![Basic AI preferences](https://github.com/user-attachments/assets/10bbc686-8387-4d64-bb8f-c91f425cf9db)
 
 ### Expert settings
 
@@ -114,7 +114,7 @@ Throughout the development process, I gained valuable insights into Software Eng
 - The temperature can be modified in order to make AI generate more probable or more diverse (creative) answers.
 - There are also settings to configure the document splitter and retrieval augmented generation (RAG).
 
-![Expert settings](imgs/expert-settings.png)
+![Expert settings](https://github.com/user-attachments/assets/4800880c-c67c-44d3-85c2-77d2d7eadb88)
 
 ## Future work
 
