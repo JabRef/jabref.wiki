@@ -17,12 +17,10 @@ Since September 2020, we are a non-profit organization. Thus, at least in German
     Registereintrag: Nummer VR 724867, Vereinsregister des Amtsgerichts Stuttgart
     Steuernummer: 56002/44536 vom Finanzamt Böblingen (wird trotz Gemeinnützigkeit zugeteilt)
 
-Please use [this Amazon link](http://www.amazon.de/b?_encoding=UTF8&camp=1638&creative=6742&linkCode=ur2&node=13690631&site-redirect=de&tag=jabref-21) to start your Amazon ordering. This gives us funding without any additional costs for you! Alternatively, visit [our sponsors](http://www.jabref.org/#backing).
-
 To **donate regularly**, please visit either,
 
 * https://github.com/sponsors/JabRef
-* https://www.jabref.org/paypal
+* <s>https://www.jabref.org/paypal</s> - not working due to new PayPal API
 
 GitHub sponsors also offer one-time donation possibilities and is preferred over PayPal due to lower processing fees.
 
