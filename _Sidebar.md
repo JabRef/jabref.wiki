@@ -11,6 +11,7 @@
   - [[GSoC 2022 - Apache Lucene Search]]
 - Completed "Google Summer of Code" (GSoC) projects
   - [GSoC 2024 ‐ Improved CSL Support (and more LibreOffice‐JabRef integration enhancements)](https://github.com/JabRef/jabref/wiki/GSoC-2024-%E2%80%90-Improved-CSL-Support-(and-more-LibreOffice%E2%80%90JabRef-integration-enhancements))
+  - [GSoC 2024 - Lucene Search Backend Integration](https://github.com/JabRef/jabref/wiki/GSoC-2024-%E2%80%90-Lucene-Search-Backend-Integration)
   - [GSoC 2024 ‐ AI‐Powered Summarization and “Interaction” with Academic Papers](https://github.com/JabRef/jabref/wiki/GSoC-2024-%E2%80%90-AI%E2%80%90Powered-Summarization-and-%E2%80%9CInteraction%E2%80%9D-with-Academic-Papers)
   - [[GSoC 2022 — Implement a Three Way Merge UI for merging BibTeX entries]]
   - [[GSoC 2021 - Improve pdf support in JabRef]]
