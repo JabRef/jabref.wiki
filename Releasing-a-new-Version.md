@@ -11,12 +11,10 @@
 
 > Hint: You can work on a branch `main-release`. This will trigger the [GitVersion](https://gitversion.net/docs/) tool, but not indicate a real release. After JabRef works fine, you can push to `main`.
 
-1. Update Journal Abbreviation List
-    - Start "Refresh Journal Lists" action (<https://github.com/JabRef/jabref/actions/workflows/refresh-journal-lists.yml>).
-    - This action will create a pull request. This pull request should be merged automatically by a bot.
-2. Refresh Citation Style Lists 
-   - Start the action (<https://github.com/JabRef/jabref/actions/workflows/refresh-csl-subtrees.yml>).
-   - This action will create a pull request. Merge that pull request.
+1. Update Journal Abbreviation List and CSL styles
+- These are managed by Dependabot. Trigger Dependabot manually under https://github.com/JabRef/jabref/network/updates  for .gitmodules
+
+
 3. Update `external-libraries.md`. Howto inside.
 4. `CHANGELOG.md`
     - Change version from `[Unreleased]` to `[5.2] – 2020-10-03`.
