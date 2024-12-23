@@ -23,8 +23,8 @@
       `[5.2]: https://github.com/JabRef/jabref/compare/v5.1...v5.2`
 5. `GitVersion.yml`:
 
-   - No changes required except if there have been alpha / beta releases, or this release is a pre-release.
-   - In this case, the `tag` and the `pre-release-weight` have to be changed according to:
+   - No changes required except if a) there was an alpha or beta release before or b) this release is an alpha or beta release
+   - In both cases, the `tag` and the `pre-release-weight` have to be changed according to:
 
      | New release | `tag`   | `pre-release-weight` |
      |-------------|---------|----------------------|
