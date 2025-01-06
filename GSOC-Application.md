@@ -1,6 +1,8 @@
-Our GSoC 2024 project ideas are listed at https://github.com/JabRef/jabref/wiki/GSOC-2024-ideas-list.
+Our GSoC 2025 project ideas are listed at <https://github.com/JabRef/jabref/wiki/GSOC-2025-ideas-list>.
 Interested? Check our [Contribution Guideline](https://devdocs.jabref.org/contributing#contribute-code) and prepare a first improvement.
 In parallel, you can think of the project you would like to work on.
+
+Please take contributions before the application phase serious and as a possibility to get to know the project and the people better.
 
 For a successful application to JabRef, provide below information and make sure to make yourself familiar with the [Contribution Guideline](https://devdocs.jabref.org/contributing.html).
 
