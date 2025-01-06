@@ -32,49 +32,25 @@ This page lists a number of **ideas** for potential projects to be carried out b
 
 
 
-## Improve handling of ancient documents by OCR and AI
+## Improved Journal Abbrevations
 
-JabRef, a comprehensive literature management software, currently supports both handling metadata and text-based PDF documents. However, a significant limitation arises with scanned PDFs, particularly historical articles, which are not text-searchable due to their image-based format. This project aims to bridge this gap by integrating advanced OCR (Optical Character Recognition) technology, enabling full-text search in scanned PDFs.
+Currently, JabRef has a single list of journal abbreviations. This list is a combined list of the `.csv` files at <https://github.com/JabRef/abbrv.jabref.org/tree/main/journals>.
+Instead of the dropdown of JabRef should not show a single "JabRef built in list", but should show the various lists we offer: build-in lists, external lists, custom lists. 
+Then, one can enable and disable with a click. This eases the users to find issues in abbreviations lists and allows allows users to customize the lists according to their field (e.g., physics, information science, ...).
 
-**Useful links:**
-
-- A Document AI Package: https://github.com/deepdoctection/deepdoctection
-- Hand-written text recognition in historical documents: https://github.com/githubharald/SimpleHTR#handwritten-text-recognition-with-tensorflow
-- Java OCR with Tesseract: [Baeldung Guide](https://www.baeldung.com/java-ocr-tesseract)
-- OCRmyPDF Installation and Usage: [GitHub Repository](https://github.com/ocrmypdf/OCRmyPDF#installation)
-- ChatOCR and ChatGPT Integration: [Blog Article](https://www.blogmojo.de/chatgpt-plugin/chatocr/)
-- AI-Powered OCR: [Addepto Blog](https://addepto.com/blog/ai-powered-ocr-optical-character-recognition-enhancing-accuracy-and-efficiency-in-document-analysis/)
-- Tika OCR Integration: [Apache Tika Wiki](https://cwiki.apache.org/confluence/display/tika/tikaocr)
-- Tesseract OCR Library: [Official Documentation](https://tesseract-ocr.github.io/)
-- Surya AI powered SOTA OCR, better than Tesseract but coded in python https://github.com/VikParuchuri/surya
-
-**Some aspects:**
-
-1. Add an option to call an OCR engine from JabRef, e.g., cloud based or local installs
-2. Define a common interface to support multiple OCR engines
-3. Provide a good default set of settings for the OCR engines
-4. Support expert configuration of the settings
-5. Add the extracted text as a layer to the pdf so that lucene can parse it
-6. Add an option to further process the text with Grobid for training and metadata extraction
-
-**Expected outcome:**
-
-A) Develop a common interface within JabRef to accommodate multiple OCR engines, ensuring flexibility and expandability.
-B) Enable expert users to fine-tune OCR settings, catering to specific needs or document formats.  
-C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Apache Lucene to index and look for the content. 
+Full JabRef issue: https://github.com/JabRef/jabref/issues/12364
 
 **Skills required:**
 
-- Proficiency in Java programming.
-- A keen interest and curiosity in document processing and AI technologies.
+- Java, JavaFX
 
-**Possible mentors:**
+**Possible Mentors:**
 
-[@Siedlerchr](https://github.com/Siedlerchr), [@koppor](https://github.com/koppor)
+[@calixtus](https://github.com/calixtus), [@koppor](https://github.com/koppor)
 
 **Project size:**
 
-175h (medium)
+- 90h (small)
 
 
 ## Welcome Walkthrough
@@ -136,32 +112,7 @@ Internal note: This is issue https://github.com/JabRef/jabref/issues/10209
 - 175h (medium)
 
 
-## Improved SLR Support
-
-**Description:**
-
-With the ever-growing number of publications in computer science and other fields of research, conducting secondary studies becomes necessary to summarize the current state of the art. For software engineering research, Kitchenham popularized the systematic literature review (SLR) method to address this issue. The main idea is to systematically identify and analyze the majority of relevant publications on a specific topic. This is usually an activity that takes extensive manual effort. Some tool support does exist, but the full potential of tools has not been exploited yet. JabRef also offers basic functionality for systematic literature reviews that is used by a number of researchers to systematically "harvest" related work based on the fetching capabilities of JabRef. While using the feature, various additional feature requests came up. For instance, created search queries are currently transformed internally by JabRef to the query format of the publisher. It should also be possible to directly input a query at the publisher site, e.g., for IEEE or ACM. More information: [Dominik Voigt, Oliver Kopp, Karoline Wild:
-Systematic Literature Tools: Are we there yet? ZEUS 2021: 83-88](https://ceur-ws.org/Vol-2839/paper13.pdf)
-
-One key aspect would be the improvement of the fetcher Infrastructure in JabRef to better adapt to new and changing Publisher/Journal websites and to offer a more direct integration. As an inspiration, see [BibDesk](https://bibdesk.sourceforge.io/) 
-
-**Expected outcome:**
-
-An advanced SLR functionality, where a researcher is supported to execute a systematic-literature-review.
-
-We did an initial project organization at https://github.com/users/koppor/projects/2.
-
-**Skills required:**
-
-- Java, JavaFX
-
-**Possible mentors:**
-
-[@koppor](https://github.com/koppor), [@Siedlerchr](https://github.com/Siedlerchr), [@calixtus](https://github.com/calixtus)
-
-**Project size**: 350h (large) - Can also stripped down to medium.
-
-## Improved LibreOffice-JabRef
+## Improved LibreOffice-JabRef connection
 
 **Description:**
 
@@ -194,9 +145,82 @@ More details at https://github.com/JabRef/jabref/pull/12309#issuecomment-2551715
 - 90h (small) (if only work on Zotero format)
 - 175h (medium) (Zotero + .bst + other issues fixed)
 
+
+## Improve handling of ancient documents by OCR and AI
+
+JabRef, a comprehensive literature management software, currently supports both handling metadata and text-based PDF documents. However, a significant limitation arises with scanned PDFs, particularly historical articles, which are not text-searchable due to their image-based format. This project aims to bridge this gap by integrating advanced OCR (Optical Character Recognition) technology, enabling full-text search in scanned PDFs.
+
+**Useful links:**
+
+- A Document AI Package: https://github.com/deepdoctection/deepdoctection
+- Hand-written text recognition in historical documents: https://github.com/githubharald/SimpleHTR#handwritten-text-recognition-with-tensorflow
+- Java OCR with Tesseract: [Baeldung Guide](https://www.baeldung.com/java-ocr-tesseract)
+- OCRmyPDF Installation and Usage: [GitHub Repository](https://github.com/ocrmypdf/OCRmyPDF#installation)
+- ChatOCR and ChatGPT Integration: [Blog Article](https://www.blogmojo.de/chatgpt-plugin/chatocr/)
+- AI-Powered OCR: [Addepto Blog](https://addepto.com/blog/ai-powered-ocr-optical-character-recognition-enhancing-accuracy-and-efficiency-in-document-analysis/)
+- Tika OCR Integration: [Apache Tika Wiki](https://cwiki.apache.org/confluence/display/tika/tikaocr)
+- Tesseract OCR Library: [Official Documentation](https://tesseract-ocr.github.io/)
+- Surya AI powered SOTA OCR, better than Tesseract but coded in python https://github.com/VikParuchuri/surya
+
+**Some aspects:**
+
+1. Add an option to call an OCR engine from JabRef, e.g., cloud based or local installs
+2. Define a common interface to support multiple OCR engines
+3. Provide a good default set of settings for the OCR engines
+4. Support expert configuration of the settings
+5. Add the extracted text as a layer to the pdf so that Apache Lucene can parse it
+6. Add an option to further process the text with Grobid for training and metadata extraction
+
+**Expected outcome:**
+
+A) Develop a common interface within JabRef to accommodate multiple OCR engines, ensuring flexibility and expandability.
+B) Enable expert users to fine-tune OCR settings, catering to specific needs or document formats.  
+C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Apache Lucene to index and look for the content. 
+
+**Skills required:**
+
+- Proficiency in Java programming.
+- A keen interest and curiosity in document processing and AI technologies.
+
+**Possible mentors:**
+
+[@Siedlerchr](https://github.com/Siedlerchr), [@InAnYan](https://github.com/InAnYan/), [@calixtus](https://github.com/calixtus)
+
+**Project size:**
+
+175h (medium)
+
+
+## Improved SLR Support
+
+**Description:**
+
+With the ever-growing number of publications in computer science and other fields of research, conducting secondary studies becomes necessary to summarize the current state of the art. For software engineering research, Kitchenham popularized the systematic literature review (SLR) method to address this issue. The main idea is to systematically identify and analyze the majority of relevant publications on a specific topic. This is usually an activity that takes extensive manual effort. Some tool support does exist, but the full potential of tools has not been exploited yet. JabRef also offers basic functionality for systematic literature reviews that is used by a number of researchers to systematically "harvest" related work based on the fetching capabilities of JabRef. While using the feature, various additional feature requests came up. For instance, created search queries are currently transformed internally by JabRef to the query format of the publisher. It should also be possible to directly input a query at the publisher site, e.g., for IEEE or ACM. More information: [Dominik Voigt, Oliver Kopp, Karoline Wild: Systematic Literature Tools: Are we there yet? ZEUS 2021: 83-88](https://ceur-ws.org/Vol-2839/paper13.pdf)
+
+One key aspect would be the improvement of the fetcher Infrastructure in JabRef to better adapt to new and changing Publisher/Journal websites and to offer a more direct integration. As an inspiration, see [BibDesk](https://bibdesk.sourceforge.io/).
+
+**Expected outcome:**
+
+An advanced SLR functionality, where a researcher is supported to execute a systematic-literature-review.
+
+We did an initial project organization at https://github.com/users/koppor/projects/2.
+
+**Skills required:**
+
+- Java, JavaFX
+
+**Possible mentors:**
+
+[@koppor](https://github.com/koppor), [@calixtus](https://github.com/calixtus)
+
+**Project size:**
+
+175h (medium)
+
+
 ## {Your own project}
 
-You can propose another projects. JabRef offers a variaty of places where it can be improved.
+You can propose another projects. JabRef offers a variety of places where it can be improved.
 Think as user or talk to other users.
 Following places are a good start:
 
