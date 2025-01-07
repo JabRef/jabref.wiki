@@ -18,21 +18,23 @@ First some links for some more background information.
 
 ### Links
 
+- [What is Google Summer of Code?](https://google.github.io/gsocguides/student/index)
 - [GSoC timeline](https://developers.google.com/open-source/gsoc/timeline) 
   - latest proposal deadline: TBA
   - coding until: TBA 18:00 UTC (can be extended under conditions)
 - [GSoC stipends](https://developers.google.com/open-source/gsoc/help/student-stipends?hl=en): starting at 750 USD, depending on the country.
-- Checklist for items contained in the proposal: https://github.com/JabRef/jabref/wiki/GSOC-Application
+- [Google's guide on making first contact](https://google.github.io/gsocguides/student/making-first-contact)
+- [Checklist for items contained in the proposal](https://github.com/JabRef/jabref/wiki/GSOC-Application)
+- [Google's guide on wrting a good proposal](https://google.github.io/gsocguides/student/writing-a-proposal)
 
-(All summarized information is tentative. The definitive information is on the linked pages)
+(All summarized information is tentative. The definitive information is on the linked pages.)
 
 ## Projects
 
 This page lists a number of **ideas** for potential projects to be carried out by the persons participating in Google Summer of Code 2025. This is by no means a closed list, so the possible contributors can **feel free to propose alternative activities related to the project** (the [list of feature requests](http://discourse.jabref.org/c/features) and the [GitHub issue tracker](https://github.com/JabRef/jabref/issues) might serve as an additional source of inspiration). Students are strongly encouraged to discuss their ideas with the developers and the community to improve their proposal until submission (e.g., using the [Gitter Channel](https://gitter.im/JabRef/jabref) or the [forum](http://discourse.jabref.org/)). It's also a good idea to start working on [one of the smaller issues](https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to make yourself familiar with [the contribution process](https://github.com/JabRef/jabref/blob/master/CONTRIBUTING.md).
+Successful pull requests increase the chance of being accepted as mentee.
 
-
-
-## Improved Journal Abbrevations
+### Improved Journal Abbrevations
 
 Currently, JabRef has a single list of journal abbreviations. This list is a combined list of the `.csv` files at <https://github.com/JabRef/abbrv.jabref.org/tree/main/journals>.
 Instead of the dropdown of JabRef should not show a single "JabRef built in list", but should show the various lists we offer: build-in lists, external lists, custom lists. 
@@ -53,7 +55,7 @@ Full JabRef issue: https://github.com/JabRef/jabref/issues/12364
 - 90h (small)
 
 
-## Welcome Walkthrough
+### Welcome Walkthrough
 
 This project aims to create an engaging and informative first start screen for JabRef, enhancing the initial user experience and showcasing the best features of the software. This screen will differ from the standard interface displayed when no database is open, providing a tailored introduction for new users.
 
@@ -91,7 +93,7 @@ Examples:
 - 175h (medium)
 
 
-## Using PostgreSQL as full backend for JabRef
+### Using PostgreSQL as full backend for JabRef
 
 Currently, JabRef holds all entries in memory. It even converts LaTeX to unicode and vice versa to support better search. While this is a great UX, this leads to a huge memory consumption. The more "proper" way is to use a database (such as PostgreSQL) to store the entries. Then, not all entries need to be loaded in mememory. The first step is to introduce a data-access layer: The maintable should read from SQL database, not from all in-memory. Possible future work may be: https://www.zotero.org/support/dev/client_coding/direct_sqlite_database_access
 
@@ -112,7 +114,7 @@ Internal note: This is issue https://github.com/JabRef/jabref/issues/10209
 - 175h (medium)
 
 
-## Improved LibreOffice-JabRef connection
+### Improved LibreOffice-JabRef connection
 
 **Description:**
 
@@ -146,7 +148,7 @@ More details at https://github.com/JabRef/jabref/pull/12309#issuecomment-2551715
 - 175h (medium) (Zotero + .bst + other issues fixed)
 
 
-## Improve handling of ancient documents by OCR and AI
+### Improve handling of ancient documents by OCR and AI
 
 JabRef, a comprehensive literature management software, currently supports both handling metadata and text-based PDF documents. However, a significant limitation arises with scanned PDFs, particularly historical articles, which are not text-searchable due to their image-based format. This project aims to bridge this gap by integrating advanced OCR (Optical Character Recognition) technology, enabling full-text search in scanned PDFs.
 
@@ -191,7 +193,7 @@ C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Ap
 175h (medium)
 
 
-## Improved SLR Support
+### Improved SLR Support
 
 **Description:**
 
@@ -218,7 +220,7 @@ We did an initial project organization at https://github.com/users/koppor/projec
 175h (medium)
 
 
-## {Your own project}
+### {Your own project}
 
 You can propose another projects. JabRef offers a variety of places where it can be improved.
 Think as user or talk to other users.
