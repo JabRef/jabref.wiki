@@ -1,20 +1,20 @@
 # JabRef in Google Summer of Code 2025
 
+JabRef is a powerful, open-source, cross-platform citation and reference management tool designed to help researchers stay organized and efficient. With JabRef, you can effortlessly collect, organize, and manage your literature sources, giving you more time to focus on what truly matters: your research.
+
+By contributing to JabRef, you contribute to advancing global research. Trusted by over 10,000 researchers worldwide, JabRef plays a vital role in shaping the future of academic and scientific discovery.
+
+Built in Java, JabRef emphasizes high-quality, modern, and maintainable code. Your skills and creativity can help push the boundaries of what JabRef can achieve. Join us and leave your mark on a tool that powers research communities around the world.
+
 <!-- Why JabRef participates in GSoC -->
 
-We strongly believe in open source and provide interaction with a diverse community.
-JabRef aims to provide a welcoming experience to open source newcomers.
-We have three years of [Google Summer of Code (GSoC)](https://summerofcode.withgoogle.com/) participation with great results.
-All of them are huge steps towards a well-usable research tool.
+We are passionate about open source and pride ourselves on fostering collaboration within a diverse and inclusive community. JabRef is dedicated to providing a welcoming environment for newcomers to open source, making it an ideal starting point for anyone eager to contribute.
 
-Participants will grow their technical, coding, and their open source experience.
-They will also receive a stipend by Google.
-Finally, participants will expand their professional network.
+With [four successful years](https://www.gsocorganizations.dev/organization/jabref-e.v./) of [Google Summer of Code (GSoC)](https://summerofcode.withgoogle.com/) participation, we’ve achieved significant milestones in enhancing JabRef as a user-friendly research tool. Each project has been a meaningful step toward empowering researchers worldwide.
 
-[JabRef e.V. successfully was active the past years in GSoC](https://www.gsocorganizations.dev/organization/jabref-e.v./).
+As a GSoC participant with JabRef, you'll have the opportunity to grow your technical skills, coding expertise, and open source experience. Beyond the invaluable learning, participants receive a stipend from Google and gain access to a global professional network that can open doors for their future.
 
-Below, there are some project ideas to serve as start what could be done within a GSoC project.
-First some links for some more background information.
+Below, you’ll find some project ideas to inspire your contributions to JabRef through GSoC. We’ve also included links to provide more background information and context.
 
 ### Links
 
