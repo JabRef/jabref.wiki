@@ -132,7 +132,7 @@ More details at https://github.com/JabRef/jabref/pull/12309#issuecomment-2551715
 **Expected outcome:**
 
 - Internal format of citations changed to Zotero-Format
-- It is possible to select a .bst files
+- It is possible to select `.bst` files
 
 **Possible Mentors:**
 
