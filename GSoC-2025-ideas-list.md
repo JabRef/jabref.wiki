@@ -143,7 +143,7 @@ More details at https://github.com/JabRef/jabref/pull/12309#issuecomment-2551715
 **Project size:**
 - **350h (large)**: If (Project 1 + Project 2 + Project 3) **OR** (Project 1 + Project 2 + Project 4)
 
-- **175h (medium)**: If (Project 1 + Project 2)
+- **175h (medium)**: If (Project 1 + Project 2) **OR** (Project 1 + Project 3)
 
 - **90h (small)**: If Project 1 **OR** Project 3 **OR** Project 4
 
