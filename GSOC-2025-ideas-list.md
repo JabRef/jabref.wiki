@@ -119,33 +119,33 @@ JabRef can connect to LibreOffice to offer premier reference management by allow
 We have a collection of independent projects available for the LibreOffice/OpenOffice integration feature of JabRef.
 
 1. Currently, custom styles (JStyles) and CSL styles are supported. In the LaTeX-world, BST styles (specified via `.bst` files) are still popular. JabRef already has BST support, but it is currently not accessible via the UI.
-Expected deliverable: It should be possible to select a `.bst` file, which is then used for rendering into the LibreOffice document. [Details: [#624](https://github.com/JabRef/jabref/issues/624)]
 
-2. In this project, the support should be extended to be compatible with Zotero. 
+    - Expected deliverable: It should be possible to select a `.bst` file, which is then used for rendering into the LibreOffice document. [Details: [#624](https://github.com/JabRef/jabref/issues/624)]
 
-3. In case of CSL styles, reference management software like Zotero and Mendeley can read each other's citations in LibreOffice. This is made possible by following a specific format of document annotations, embedding information in CSL JSON. In JabRef, the internal format of references is currently a JabRef-custom format. It should be changed to a format used by Zotero, so that it can also be cross-compatible with other software. 
+2. JabRef in LibreOffice should support auto-updation of references when switching from CSL-based formats to JStyle (or BST)-based formats and back. Currently, if the user messes up and realizes that they had to use another style family, the workaround is to re-cite all entries again with the new style, then refresh bibliography. This may not be very user-friendly when citation styles need to be updated when submitting papers to different journals (one use-case), or simply because of last minute change in decisions. For this project, the starting step will be unifying the "reference mark" (document annotation) format for all these style types, so that the entry information can be parsed across styles. This project thus goes very well coupled with Project 1.
+
+    - Expected deliverable: On changing style type (CSL/BST/JStyle), all references in the documents should seamlessly adapt to the new style. 
+
+3. In case of CSL styles, reference management software like [Zotero](https://www.zotero.org/) and [Mendeley](https://www.mendeley.com/) can read each other's citations in LibreOffice. This is made possible by following a specific format of document annotations, embedding information in CSL JSON. In JabRef, the internal format of references is currently a JabRef-custom format. It should be changed to a format used by Zotero, so that cross-compatibility can be ensured. 
 See the discussion at <https://github.com/JabRef/jabref/issues/2146#issuecomment-891432507> for details. This includes:
 i) Implementation of that format, ii) Implementation of a converter from the "old" JabRef-Format to the new one. The converter could be implemented within OpenOffice (similar to [JabRef_LibreOffice_Converter](https://github.com/teertinker/JabRef_LibreOffice_Converter?tab=readme-ov-file#jabref_libreoffice_converter)).
 
-JabRef in LibreOffice should support switching from CSL-based formats to JStyle-based formats and back. All references need to be updated then. Currently, if the user messes up and realizes that they had to use another style family (hopefully, the user detects such an obvious error very early into his work looking at the citations or the bibliography), they have a simple enough workaround : re-cite all entries again with the new style, then refresh bibliography.
+    - Expected deliverable: One can seamlessly switch working with LibreOffice documents having citations from Zotero and JabRef.
 
-Finally, one can work on improving the JabRef-LibreOffice-Plugin. See https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Aopenoffice%2Flibreoffice for ideas. For instance, it should be possible to have footnote-based citations (see https://docs.jabref.org/cite/openofficeintegration#known-issues).
+4. Finally, one can work on improving the JabRef-LibreOffice-Plugin. See https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Aopenoffice%2Flibreoffice for ideas. For instance, it should be possible to have footnote-based citations (see https://docs.jabref.org/cite/openofficeintegration#known-issues).
 
 More details at https://github.com/JabRef/jabref/pull/12309#issuecomment-2551715624.
-
-**Expected outcome:**
-
-- Internal format of citations changed to Zotero-Format
-- It is possible to select `.bst` files
 
 **Possible Mentors:**
 
 [@Siedlerchr](https://github.com/Siedlerchr), [@subhramit](https://github.com/subhramit)
 
 **Project size:**
+- **350h (large)**: If (Project 1 + Project 2 + Project 3) **OR** (Project 1 + Project 2 + Project 4)
 
-- 90h (small) (if only work on Zotero format)
-- 175h (medium) (Zotero + .bst + other issues fixed)
+- **175h (medium)**: If (Project 1 + Project 2)
+
+- **90h (small)**: If Project 1 **OR** Project 3 **OR** Project 4
 
 
 ### Improve handling of ancient documents by OCR and AI
