@@ -132,20 +132,17 @@ i) Implementation of that format, ii) Implementation of a converter from the "ol
 
     - Expected deliverable: One can seamlessly switch working with LibreOffice documents having citations from Zotero and JabRef.
 
-4. Finally, one can work on improving the JabRef-LibreOffice-Plugin. See https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Aopenoffice%2Flibreoffice for ideas. For instance, it should be possible to have footnote-based citations (see https://docs.jabref.org/cite/openofficeintegration#known-issues).
-
-More details at https://github.com/JabRef/jabref/pull/12309#issuecomment-2551715624.
 
 **Possible Mentors:**
 
 [@Siedlerchr](https://github.com/Siedlerchr), [@subhramit](https://github.com/subhramit)
 
 **Project size:**
-- **350h (large)**: If (Project 1 + Project 2 + Project 3) **OR** (Project 1 + Project 2 + Project 4)
+- **350h (large)**: If (Project 1 + Project 2 + Project 3)
 
 - **175h (medium)**: If (Project 1 + Project 2) **OR** (Project 1 + Project 3)
 
-- **90h (small)**: If Project 1 **OR** Project 3 **OR** Project 4
+- **90h (small)**: If Project 1 **OR** Project 3
 
 
 ### Improve handling of ancient documents by OCR and AI
