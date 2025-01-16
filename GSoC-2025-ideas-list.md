@@ -132,6 +132,9 @@ i) Implementation of that format, ii) Implementation of a converter from the "ol
 
     - Expected deliverable: One can seamlessly switch working with LibreOffice documents having citations from Zotero and JabRef.
 
+**Skills required:**
+
+- Java, JavaFX
 
 **Possible Mentors:**
 
