@@ -30,30 +30,6 @@ Below, you’ll find some project ideas to inspire your contributions to JabRef 
 This page lists a number of **ideas** for potential projects to be carried out by the persons participating in Google Summer of Code 2025. This is by no means a closed list, so the possible contributors can **feel free to propose alternative activities related to the project** (the [list of feature requests](http://discourse.jabref.org/c/features) and the [GitHub issue tracker](https://github.com/JabRef/jabref/issues) might serve as an additional source of inspiration). Students are strongly encouraged to discuss their ideas with the developers and the community to improve their proposal until submission (e.g., using the [Gitter Channel](https://gitter.im/JabRef/jabref) or the [forum](http://discourse.jabref.org/)). It's also a good idea to start working on [one of the smaller issues](https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to make yourself familiar with [the contribution process](https://github.com/JabRef/jabref/blob/master/CONTRIBUTING.md).
 Successful pull requests increase the chance of being accepted as a mentee.
 
-### Improved Journal Abbreviations
-
-Currently, JabRef has a single list of journal abbreviations. This list is a combined list of the `.csv` files at <https://github.com/JabRef/abbrv.jabref.org/tree/main/journals>.
-Instead of the dropdown of JabRef should not show a single "JabRef built in list", but should show the various lists we offer: built-in lists, external lists, custom lists. 
-Then, one can enable and disable with a click. This eases the users to find issues in abbreviation lists and allows users to customize the lists according to their field (e.g., physics, information science, ...).
-
-Fore more context, see: https://github.com/JabRef/jabref/issues/12364
-
-**Skills required:**
-
-- Java, JavaFX
-
-**Possible Mentors:**
-
-[@calixtus](https://github.com/calixtus), [@koppor](https://github.com/koppor)
-
-**Project size:**
-
-- 90h (small)
-
-**Expected Outcome:**
-
-A UI view which allows selecting/including journal abbreviations by category. 
-
 ### Welcome Walkthrough
 
 This project aims to create an engaging and informative first start screen for JabRef, enhancing the initial user experience and showcasing the best features of the software. This screen will differ from the standard interface displayed when no database is open, providing a tailored introduction for new users.
@@ -228,6 +204,31 @@ We did an initial project organization at https://github.com/users/koppor/projec
 **Project size:**
 
 175h (medium)
+
+
+### Improved Journal Abbreviations
+
+Currently, JabRef has a single list of journal abbreviations. This list is a combined list of the `.csv` files at <https://github.com/JabRef/abbrv.jabref.org/tree/main/journals>.
+Instead of the dropdown of JabRef should not show a single "JabRef built in list", but should show the various lists we offer: built-in lists, external lists, custom lists. 
+Then, one can enable and disable with a click. This eases the users to find issues in abbreviation lists and allows users to customize the lists according to their field (e.g., physics, information science, ...).
+
+Fore more context, see: https://github.com/JabRef/jabref/issues/12364
+
+**Skills required:**
+
+- Java, JavaFX
+
+**Possible Mentors:**
+
+[@calixtus](https://github.com/calixtus), [@koppor](https://github.com/koppor)
+
+**Project size:**
+
+- 90h (small)
+
+**Expected Outcome:**
+
+A UI view which allows selecting/including journal abbreviations by category. 
 
 
 ### {Your own project}
