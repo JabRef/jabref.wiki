@@ -30,13 +30,13 @@ Below, you’ll find some project ideas to inspire your contributions to JabRef 
 This page lists a number of **ideas** for potential projects to be carried out by the persons participating in Google Summer of Code 2025. This is by no means a closed list, so the possible contributors can **feel free to propose alternative activities related to the project** (the [list of feature requests](http://discourse.jabref.org/c/features) and the [GitHub issue tracker](https://github.com/JabRef/jabref/issues) might serve as an additional source of inspiration). Students are strongly encouraged to discuss their ideas with the developers and the community to improve their proposal until submission (e.g., using the [Gitter Channel](https://gitter.im/JabRef/jabref) or the [forum](http://discourse.jabref.org/)). It's also a good idea to start working on [one of the smaller issues](https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to make yourself familiar with [the contribution process](https://github.com/JabRef/jabref/blob/master/CONTRIBUTING.md).
 Successful pull requests increase the chance of being accepted as mentee.
 
-### Improved Journal Abbrevations
+### Improved Journal Abbreviations
 
 Currently, JabRef has a single list of journal abbreviations. This list is a combined list of the `.csv` files at <https://github.com/JabRef/abbrv.jabref.org/tree/main/journals>.
-Instead of the dropdown of JabRef should not show a single "JabRef built in list", but should show the various lists we offer: build-in lists, external lists, custom lists. 
-Then, one can enable and disable with a click. This eases the users to find issues in abbreviations lists and allows allows users to customize the lists according to their field (e.g., physics, information science, ...).
+Instead of the dropdown of JabRef should not show a single "JabRef built in list", but should show the various lists we offer: built-in lists, external lists, custom lists. 
+Then, one can enable and disable with a click. This eases the users to find issues in abbreviation lists and allows users to customize the lists according to their field (e.g., physics, information science, ...).
 
-Full JabRef issue: https://github.com/JabRef/jabref/issues/12364
+Fore more context, see: https://github.com/JabRef/jabref/issues/12364
 
 **Skills required:**
 
@@ -50,6 +50,9 @@ Full JabRef issue: https://github.com/JabRef/jabref/issues/12364
 
 - 90h (small)
 
+**Expected Outcome:**
+
+A UI view which allows selecting/including journal abbreviations by category. 
 
 ### Welcome Walkthrough
 
@@ -58,7 +61,7 @@ This project aims to create an engaging and informative first start screen for J
 **Hints**
 
 1. Configuration of Paper Directory: 
-  - Implement a feature allowing users to easily set up and manage their [paper directory](https://docs.jabref.org/finding-sorting-and-cleaning-entries/filelinks#directories-for-files). See the [Issue #41](https://github.com/koppor/jabref/issues/41) for an idea how it could look like. 
+  - Implement a feature allowing users to easily set up and manage their [paper directory](https://docs.jabref.org/finding-sorting-and-cleaning-entries/filelinks#directories-for-files). See the [Issue #41](https://github.com/koppor/jabref/issues/41) for an idea of what it could look like. 
 2. Integration of Online Services: 
    - Include options for update checks, connecting with online services like Grobid, fetchers, and full-text search capabilities.
    - Incorporate telemetry features with a clear and concise privacy statement.
@@ -97,7 +100,7 @@ Examples:
 
 ### Using PostgreSQL as full backend for JabRef
 
-Currently, JabRef holds all entries in memory. It even converts LaTeX to unicode and vice versa to support better search. While this is a great UX, this leads to a huge memory consumption. The more "proper" way is to use a database (such as PostgreSQL) to store the entries. Then, not all entries need to be loaded in memory. The first step is to introduce a data-access layer: The maintable should read from SQL database, not from all in-memory. Possible future work may be: https://www.zotero.org/support/dev/client_coding/direct_sqlite_database_access
+Currently, JabRef holds all entries in memory. It even converts LaTeX to Unicode and vice versa to support better search. While this is a great UX, this leads to a huge memory consumption. The more "proper" way is to use a database (such as PostgreSQL) to store the entries. Then, not all entries need to be loaded in memory. The first step is to introduce a data-access layer: The maintable should read from SQL database, not from all in-memory. Possible future work may be: https://www.zotero.org/support/dev/client_coding/direct_sqlite_database_access
 
 There can be an initial phase to evluate whether PostgreSQL is the right DBMS as backend for JabRef. For instance, DuckDB and SQLite were also discussed. Currently, PostgeSQL turned out best (especially for handling regular expression search on the database itself), but things may have changed in 2025.
 
@@ -128,7 +131,7 @@ We have a collection of independent projects available for the LibreOffice/OpenO
 
     - Expected deliverable: It should be possible to select a `.bst` file, which is then used for rendering into the LibreOffice document. [Details: [#624](https://github.com/JabRef/jabref/issues/624)]
 
-2. JabRef in LibreOffice should support auto-updation of references when switching from CSL-based formats to JStyle (or BST)-based formats and back. Currently, if the user messes up and realizes that they had to use another style family, the workaround is to re-cite all entries again with the new style, then refresh bibliography. This may not be very user-friendly when citation styles need to be updated when submitting papers to different journals (one use-case), or simply because of last minute change in decisions. For this project, the starting step will be unifying the "reference mark" (document annotation) format for all these style types, so that the entry information can be parsed across styles. This project thus goes very well coupled with Project 1.
+2. JabRef in LibreOffice should support auto-updation of references when switching from CSL-based formats to JStyle (or BST)-based formats and back. Currently, if the user messes up and realizes that they had to use another style family, the workaround is to re-cite all entries again with the new style, then refresh the bibliography. This may not be very user-friendly when citation styles need to be updated when submitting papers to different journals (one use-case), or simply because of last-minute change in decisions. For this project, the starting step will be unifying the "reference mark" (document annotation) format for all these style types, so that the entry information can be parsed across styles. This project thus goes very well coupled with Project 1.
 
     - Expected deliverable: On changing style type (CSL/BST/JStyle), all references in the documents should seamlessly adapt to the new style. 
 
@@ -228,9 +231,9 @@ We did an initial project organization at https://github.com/users/koppor/projec
 
 ### {Your own project}
 
-You can propose another projects. JabRef offers a variety of places where it can be improved.
-Think as user or talk to other users.
-Following places are a good start:
+You can propose another projects. JabRef offers various places where it can be improved.
+Think as a user or talk to other users.
+The following places are a good start:
 
 - Feature requests prioritized: https://github.com/orgs/JabRef/projects/6
 - General list of feature requests: http://discourse.jabref.org/c/features
