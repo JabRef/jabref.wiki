@@ -57,15 +57,21 @@ This project aims to create an engaging and informative first start screen for J
 
 **Hints**
 
-1. Configuration of Paper Directory: - Implement a feature allowing users to easily set up and manage their paper directory, as detailed in [Issue #41](https://github.com/koppor/jabref/issues/41).
-2. Integration of Online Services: - Include options for update checks, connecting with online services like Grobid (referencing [Issue #566](https://github.com/koppor/jabref/issues/566)), fetchers, and full-text search capabilities.
+1. Configuration of Paper Directory: 
+  - Implement a feature allowing users to easily set up and manage their [paper directory](https://docs.jabref.org/finding-sorting-and-cleaning-entries/filelinks#directories-for-files). See the [Issue #41](https://github.com/koppor/jabref/issues/41) for an idea how it could look like. 
+2. Integration of Online Services: 
+   - Include options for update checks, connecting with online services like Grobid, fetchers, and full-text search capabilities.
    - Incorporate telemetry features with a clear and concise privacy statement.
-3. Creation of Example Library: - Develop a feature to create an example library, helping new users quickly understand JabRef's functionality.
-4. Community Engagement Tools: - Add links to the JabRef forum for support and Mastodon for community interaction.
-5. Donation Prompt:- Encourage support for JabRef through a tastefully integrated donation option.
-6. User Group-Specific Defaults: - Offer pre-configured default preferences catering to different user groups, such as "relaxed users" wanting all features, and "pro-users" who prefer managing BibTeX files without additional features (as per [Issue #9491](https://github.com/JabRef/jabref/issues/9491)).
+3. Creation of Example Library: 
+   - Develop a feature to create an example library, helping new users quickly understand JabRef's functionality.
+4. Community Engagement Tools: 
+   - Add links to the JabRef forum for support and Mastodon for community interaction.
+5. Donation Prompt:
+   - Encourage support for JabRef through a tastefully integrated donation option.
+6. User Group-Specific Defaults: 
+   - Offer pre-configured default preferences catering to different user groups, such as "relaxed users" wanting all features, and "pro-users" who prefer managing BibTeX files without additional features
 
-(These are just ideas, during the project, this needs to be refined)
+(These are just ideas, during the pro, this needs to be refined )
 
 **Expected Outcome:**
 
