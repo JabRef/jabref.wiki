@@ -28,7 +28,7 @@ Below, you’ll find some project ideas to inspire your contributions to JabRef 
 ## Projects
 
 This page lists a number of **ideas** for potential projects to be carried out by the persons participating in Google Summer of Code 2025. This is by no means a closed list, so the possible contributors can **feel free to propose alternative activities related to the project** (the [list of feature requests](http://discourse.jabref.org/c/features) and the [GitHub issue tracker](https://github.com/JabRef/jabref/issues) might serve as an additional source of inspiration). Students are strongly encouraged to discuss their ideas with the developers and the community to improve their proposal until submission (e.g., using the [Gitter Channel](https://gitter.im/JabRef/jabref) or the [forum](http://discourse.jabref.org/)). It's also a good idea to start working on [one of the smaller issues](https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to make yourself familiar with [the contribution process](https://github.com/JabRef/jabref/blob/master/CONTRIBUTING.md).
-Successful pull requests increase the chance of being accepted as mentee.
+Successful pull requests increase the chance of being accepted as a mentee.
 
 ### Improved Journal Abbreviations
 
@@ -61,7 +61,8 @@ This project aims to create an engaging and informative first start screen for J
 **Hints**
 
 1. Configuration of Paper Directory: 
-  - Implement a feature allowing users to easily set up and manage their [paper directory](https://docs.jabref.org/finding-sorting-and-cleaning-entries/filelinks#directories-for-files). See the [Issue #41](https://github.com/koppor/jabref/issues/41) for an idea of what it could look like. 
+  - Implement a feature allowing users to easily set up and manage their [paper directory](https://docs.jabref.org/finding-sorting-and-cleaning-entries/filelinks#directories-for-files). 
+  - This should include a dialog asking for a directory if none is set. 
 2. Integration of Online Services: 
    - Include options for update checks, connecting with online services like Grobid, fetchers, and full-text search capabilities.
    - Incorporate telemetry features with a clear and concise privacy statement.
