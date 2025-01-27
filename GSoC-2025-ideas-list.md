@@ -61,8 +61,8 @@ This project aims to create an engaging and informative first start screen for J
 **Hints**
 
 1. Configuration of Paper Directory: 
-  - Implement a feature allowing users to easily set up and manage their [paper directory](https://docs.jabref.org/finding-sorting-and-cleaning-entries/filelinks#directories-for-files). 
-  - This should include a dialog asking for a directory if none is set. 
+   - Implement a feature allowing users to easily set up and manage their [paper directory](https://docs.jabref.org/finding-sorting-and-cleaning-entries/filelinks#directories-for-files). 
+   - This should include a dialog asking for a directory if none is set. 
 2. Integration of Online Services: 
    - Include options for update checks, connecting with online services like Grobid, fetchers, and full-text search capabilities.
    - Incorporate telemetry features with a clear and concise privacy statement.
