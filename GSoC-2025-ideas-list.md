@@ -30,6 +30,53 @@ Below, you’ll find some project ideas to inspire your contributions to JabRef 
 This page lists a number of **ideas** for potential projects to be carried out by the persons participating in Google Summer of Code 2025. This is by no means a closed list, so the possible contributors can **feel free to propose alternative activities related to the project** (the [list of feature requests](http://discourse.jabref.org/c/features) and the [GitHub issue tracker](https://github.com/JabRef/jabref/issues) might serve as an additional source of inspiration). Students are strongly encouraged to discuss their ideas with the developers and the community to improve their proposal until submission (e.g., using the [Gitter Channel](https://gitter.im/JabRef/jabref) or the [forum](http://discourse.jabref.org/)). It's also a good idea to start working on [one of the smaller issues](https://github.com/JabRef/jabref/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to make yourself familiar with [the contribution process](https://github.com/JabRef/jabref/blob/master/CONTRIBUTING.md).
 Successful pull requests increase the chance of being accepted as a mentee.
 
+
+
+### Improve handling of ancient documents by OCR and AI
+
+JabRef, a comprehensive literature management software, currently supports both handling metadata and text-based PDF documents. However, a significant limitation arises with scanned PDFs, particularly historical articles, which are not text-searchable due to their image-based format. This project aims to bridge this gap by integrating advanced OCR (Optical Character Recognition) technology, enabling full-text search in scanned PDFs.
+
+**Useful links:**
+
+- A Document AI Package: https://github.com/deepdoctection/deepdoctection
+- Hand-written text recognition in historical documents: https://github.com/githubharald/SimpleHTR#handwritten-text-recognition-with-tensorflow
+- Java OCR with Tesseract: [Baeldung Guide](https://www.baeldung.com/java-ocr-tesseract)
+- OCRmyPDF Installation and Usage: [GitHub Repository](https://github.com/ocrmypdf/OCRmyPDF#installation)
+- ChatOCR and ChatGPT Integration: [Blog Article](https://www.blogmojo.de/chatgpt-plugin/chatocr/)
+- AI-Powered OCR: [Addepto Blog](https://addepto.com/blog/ai-powered-ocr-optical-character-recognition-enhancing-accuracy-and-efficiency-in-document-analysis/)
+- Tika OCR Integration: [Apache Tika Wiki](https://cwiki.apache.org/confluence/display/tika/tikaocr)
+- Tesseract OCR Library: [Official Documentation](https://tesseract-ocr.github.io/)
+- Surya AI powered SOTA OCR, better than Tesseract but coded in python https://github.com/VikParuchuri/surya
+
+**Some aspects:**
+
+1. Add an option to call an OCR engine from JabRef, e.g., cloud based or local installs
+2. Define a common interface to support multiple OCR engines
+3. Provide a good default set of settings for the OCR engines
+4. Support expert configuration of the settings
+5. Add the extracted text as a layer to the pdf so that Apache Lucene can parse it
+6. Add an option to further process the text with Grobid for training and metadata extraction
+
+**Expected outcome:**
+
+A) Develop a common interface within JabRef to accommodate multiple OCR engines, ensuring flexibility and expandability.
+B) Enable expert users to fine-tune OCR settings, catering to specific needs or document formats.  
+C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Apache Lucene to index and look for the content. 
+
+**Skills required:**
+
+- Proficiency in Java programming.
+- A keen interest and curiosity in document processing and AI technologies.
+
+**Possible mentors:**
+
+[@Siedlerchr](https://github.com/Siedlerchr), [@InAnYan](https://github.com/InAnYan/), [@calixtus](https://github.com/calixtus)
+
+**Project size:**
+
+175h (medium)
+
+
 ### Welcome Walkthrough
 
 This project aims to create an engaging and informative first start screen for JabRef, enhancing the initial user experience and showcasing the best features of the software. This screen will differ from the standard interface displayed when no database is open, providing a tailored introduction for new users.
@@ -133,50 +180,6 @@ i) Implementation of that format, ii) Implementation of a converter from the "ol
 
 - **90h (small)**: If Project 1 **OR** Project 3
 
-
-### Improve handling of ancient documents by OCR and AI
-
-JabRef, a comprehensive literature management software, currently supports both handling metadata and text-based PDF documents. However, a significant limitation arises with scanned PDFs, particularly historical articles, which are not text-searchable due to their image-based format. This project aims to bridge this gap by integrating advanced OCR (Optical Character Recognition) technology, enabling full-text search in scanned PDFs.
-
-**Useful links:**
-
-- A Document AI Package: https://github.com/deepdoctection/deepdoctection
-- Hand-written text recognition in historical documents: https://github.com/githubharald/SimpleHTR#handwritten-text-recognition-with-tensorflow
-- Java OCR with Tesseract: [Baeldung Guide](https://www.baeldung.com/java-ocr-tesseract)
-- OCRmyPDF Installation and Usage: [GitHub Repository](https://github.com/ocrmypdf/OCRmyPDF#installation)
-- ChatOCR and ChatGPT Integration: [Blog Article](https://www.blogmojo.de/chatgpt-plugin/chatocr/)
-- AI-Powered OCR: [Addepto Blog](https://addepto.com/blog/ai-powered-ocr-optical-character-recognition-enhancing-accuracy-and-efficiency-in-document-analysis/)
-- Tika OCR Integration: [Apache Tika Wiki](https://cwiki.apache.org/confluence/display/tika/tikaocr)
-- Tesseract OCR Library: [Official Documentation](https://tesseract-ocr.github.io/)
-- Surya AI powered SOTA OCR, better than Tesseract but coded in python https://github.com/VikParuchuri/surya
-
-**Some aspects:**
-
-1. Add an option to call an OCR engine from JabRef, e.g., cloud based or local installs
-2. Define a common interface to support multiple OCR engines
-3. Provide a good default set of settings for the OCR engines
-4. Support expert configuration of the settings
-5. Add the extracted text as a layer to the pdf so that Apache Lucene can parse it
-6. Add an option to further process the text with Grobid for training and metadata extraction
-
-**Expected outcome:**
-
-A) Develop a common interface within JabRef to accommodate multiple OCR engines, ensuring flexibility and expandability.
-B) Enable expert users to fine-tune OCR settings, catering to specific needs or document formats.  
-C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Apache Lucene to index and look for the content. 
-
-**Skills required:**
-
-- Proficiency in Java programming.
-- A keen interest and curiosity in document processing and AI technologies.
-
-**Possible mentors:**
-
-[@Siedlerchr](https://github.com/Siedlerchr), [@InAnYan](https://github.com/InAnYan/), [@calixtus](https://github.com/calixtus)
-
-**Project size:**
-
-175h (medium)
 
 
 ### Improved SLR Support
