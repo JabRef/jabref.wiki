@@ -76,6 +76,48 @@ C) Incorporate the OCR-extracted text as a searchable layer in PDFs, allowing Ap
 
 175h (medium)
 
+### **Integrating JabRef's Integrity Check with VS Code via Language Server Protocol (LSP)**
+
+**Synopsis**
+
+JabRef is a widely used open-source reference manager supporting BibTeX and BibLaTeX. One of its features is the *Integrity Check*, which helps users identify potential issues in their bibliographic entries. This project aims to leverage JabRef's Integrity Check to provide real-time feedback in Visual Studio Code (VS Code) by implementing a Language Server Protocol (LSP)-based extension.
+
+**Benefits to the Community**
+
+Currently, users rely on JabRef’s graphical interface to run integrity checks manually. By integrating these checks into VS Code, users can receive immediate feedback while editing BibTeX/BibLaTeX files, improving the quality of bibliographic data and ensuring compliance with best practices. The integration will also make JabRef’s functionality more accessible to users who prefer VS Code for LaTeX editing.
+
+**Deliverables**
+
+- A **VS Code extension** that communicates with an LSP server to analyze BibTeX/BibLaTeX files.
+- An **LSP server** that integrates JabRef’s Integrity Check and returns structured diagnostics (e.g., warnings and errors).
+- **Real-time feedback** in VS Code’s Problems panel, highlighting issues in bibliography files.
+- **Unit tests** and documentation to ensure maintainability and ease of use.
+
+**Technical Details**
+
+- The **LSP server** will be implemented in Java, leveraging JabRef’s existing Integrity Check logic.
+- The **VS Code extension** will be written in TypeScript and communicate with the LSP server.
+- Diagnostics will be provided in **real-time** as users edit `.bib` files.
+- Optional: **Quick fixes** for common integrity issues.
+
+**Expected Outcomes**
+
+By the end of GSoC, the VS Code extension should be functional and capable of detecting integrity issues in `.bib` files. The project will enhance the JabRef ecosystem by expanding its usability in modern LaTeX workflows.
+
+**Skills Required**
+
+- Java (for LSP server and integration with JabRef)
+- TypeScript (for VS Code extension development)
+- Experience with Language Server Protocol (LSP) is a plus
+- Familiarity with LaTeX/BibTeX/BibLaTeX is beneficial
+
+**Possible mentors:**
+
+[@koppor](https://github.com/koppor), [@calixtus](https://github.com/calixtus)
+
+**Project size:**
+
+175h (medium)
 
 ### Welcome Walkthrough
 
