@@ -39,8 +39,8 @@ You should understand and communicate other people’s work that may be related 
 ## Biographical information
 
 - Background
-- Do you have any other commitments during GSOC? Exams, jobs, vacation, ...
-- Did you participate in GSOC or any other project before?
+- Do you have any other commitments during GSoC? Exams, jobs, vacation, ...
+- Did you participate in GSoC or any other project before?
     - If yes, which one?
 - Previous experiences
   - What relevant experience have you got, including university, work, and hobby activities?
