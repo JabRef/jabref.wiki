@@ -2,9 +2,9 @@ Our GSoC 2025 project ideas are listed at <https://github.com/JabRef/jabref/wiki
 Interested? Check our [Contribution Guideline](https://devdocs.jabref.org/contributing#contribute-code) and prepare a first improvement.
 In parallel, you can think of the project you would like to work on.
 
-Please take contributions before the application phase serious and as a possibility to get to know the project and the people better.
+Please take contributions before the application phase seriously and as a possibility to get to know the project and the people better.
 
-For a successful application to JabRef, provide below information and make sure to make yourself familiar with the [Contribution Guideline](https://devdocs.jabref.org/contributing.html).
+For a successful application to JabRef, provide below information and make sure to make yourself familiar with the [Contribution Guidelines](https://devdocs.jabref.org/contributing.html).
 
 Please ensure that you include everything mentioned at [Elements of a Quality Proposal](https://google.github.io/gsocguides/student/writing-a-proposal#elements-of-a-quality-proposal). In the following a higher-level structure is given.
 
@@ -26,7 +26,7 @@ Start your proposal with a short summary, designed to convince the reviewer to r
 - Intended project size
 
 What helps, are initial sketches of the first steps or the solution.
-For instance, if you are interested in the AI-assisted summary of PDFs, you could try to use an existing service, state example questions and expected answers, etc. Think of how to test the thing, how the documentation could be like, ... - You can use a hobby project of you as example.
+For instance, if you are interested in the AI-assisted summary of PDFs, you could try to use an existing service, state example questions and expected answers, etc. Think of how to test the thing, how the documentation could be like, ... - You can use a hobby project of yours as example.
 
 ## Benefits to Community
 
