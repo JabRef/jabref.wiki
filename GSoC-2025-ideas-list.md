@@ -20,7 +20,7 @@ Below, you’ll find some project ideas to inspire your contributions to JabRef 
   - coding until: TBA 18:00 UTC (can be extended under conditions)
 - [GSoC stipends](https://developers.google.com/open-source/gsoc/help/student-stipends?hl=en): starting at 750 USD, depending on the country.
 - [Google's guide on making first contact](https://google.github.io/gsocguides/student/making-first-contact)
-- [Checklist for items contained in the proposal](https://github.com/JabRef/jabref/wiki/GSOC-Application)
+- [Checklist for items contained in the proposal](https://github.com/JabRef/jabref/wiki/GSoC-Application)
 - [Google's guide on wrting a good proposal](https://google.github.io/gsocguides/student/writing-a-proposal)
 
 (All summarized information is tentative. The definitive information is on the linked pages.)
