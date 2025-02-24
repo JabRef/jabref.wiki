@@ -99,6 +99,7 @@ Currently, users rely on JabRef’s graphical interface to run integrity checks 
 - The **VS Code extension** will be written in TypeScript and communicate with the LSP server.
 - Diagnostics will be provided in **real-time** as users edit `.bib` files.
 - Optional: **Quick fixes** for common integrity issues.
+- Related work: https://plugins.jetbrains.com/plugin/9473-texify-idea offers BibTeX error reporting in IntelliJ idea.
 
 **Expected Outcomes**
 
