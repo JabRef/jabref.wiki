@@ -221,7 +221,7 @@ i) Implementation of that format, ii) Implementation of a converter from the "ol
 [@Siedlerchr](https://github.com/Siedlerchr), [@subhramit](https://github.com/subhramit)
 
 **Project size:**
-- **350h (large)**: If (Project 1 + Project 2 + Project 3) **OR** (Project 1 + Project 2 + Project 4) **OR** (Project 2 + Project 3 + Project 4) **OR** (Project 1 + Project 3 + Project 4)
+- **350h (large)**: Project 1 + Project 2 + Project 3 + Project 4
 
 - **175h (medium)**: If (Project 1 + Project 2) **OR** (Project 2 + Project 3) **OR** (Project 1 + Project 3) 
 
