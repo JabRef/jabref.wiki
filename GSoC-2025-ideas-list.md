@@ -198,7 +198,7 @@ We have a collection of independent projects available for the LibreOffice/OpenO
 
     - Expected deliverable: It should be possible to select a `.bst` file, which is then used for rendering into the LibreOffice document. [Details: [#624](https://github.com/JabRef/jabref/issues/624)]
 
-2. **Improved support for CSL styles:** Support for CSL styles the LibreOffice integration has been a popular new feature for JabRef that [users look forward to](https://discourse.jabref.org/t/error-when-connecting-to-libreoffice/5431/14?u=subhramit). this project aims to enhance the integration further by introducing:
+2. **Improved support for CSL styles:** Support for CSL styles in the LibreOffice integration has been a popular new feature for JabRef that [users look forward to](https://discourse.jabref.org/t/error-when-connecting-to-libreoffice/5431/14?u=subhramit). this project aims to enhance the integration further by introducing:
 
     a) **Footnote-based citation support for CSL styles:** Currently, using CSL styles in footnotes of the LibreOffice document causes unexpected behavior, especially for numeric styles. There should be a proper definition of the "global order" of the citations so that they can be used in footnotes. This problem is already solved for JStyles (see a high-level overview [here](https://devdocs.jabref.org/code-howtos/openoffice/order-of-appearance.html)), so the solution needs to be extended/adapted for CSL styles (and BST styles, if project 1 is also undertaken).
 
