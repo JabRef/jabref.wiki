@@ -124,7 +124,11 @@ By the end of GSoC, the VS Code extension should be functional and capable of de
 
 This project aims to create an engaging and informative first start screen for JabRef, enhancing the initial user experience and showcasing the best features of the software. This screen will differ from the standard interface displayed when no database is open, providing a tailored introduction for new users.
 
-**Hints**
+Moreover, this project aims for adding various walkthrouhgs through JabRef's features: Users should be guided to the interesting features of JabRef (instead of having to read the the documentation)
+
+
+
+**Hints on the welcome tab**
 
 1. Configuration of Paper Directory: 
    - Implement a feature allowing users to easily set up and manage their [paper directory](https://docs.jabref.org/finding-sorting-and-cleaning-entries/filelinks#directories-for-files). 
@@ -134,7 +138,7 @@ This project aims to create an engaging and informative first start screen for J
    - Incorporate telemetry features with a clear and concise privacy statement.
 3. Creation of Example Library: 
    - Develop a feature to create an example library, helping new users quickly understand JabRef's functionality.
-4. Community Engagement Tools: 
+4. Community Engagement Tools -> https://github.com/JabRef/jabref/pull/12461#issuecomment-2708900164
    - Add links to the JabRef forum for support and Mastodon for community interaction.
 5. Donation Prompt:
    - Encourage support for JabRef through a tastefully integrated donation option.
@@ -145,12 +149,14 @@ This project aims to create an engaging and informative first start screen for J
 
 **Expected Outcome:**
 
-A welcome dialog with nice and welcoming UX
+1. A welcome dialog with nice and welcoming UX.
+1. Multiple walkthroughs through JabRef's features.
 
 Examples:
 
 1. The welcome dialog should ask for: Configuration of Paper Direction, Integration of Online Services (Grobid, Telemetry), Creation of Example Library, Community Engagement Tool, Link to Donation page  
 2. The welcome dialog should offer some sensitive User Group-Specific Defaults: Offer pre-configured default preferences catering to different user groups, such as "relaxed users" wanting all features, and "pro-users" who prefer managing BibTeX files without additional features (as per [Issue #9491](https://github.com/JabRef/jabref/issues/9491)).
+3. Walk through: Guide through collecting papers and refining the bibliography data - until the publication of data on an HTML page
 
 **Skills required:**
 
@@ -162,8 +168,10 @@ Examples:
 
 **Project size:**
 
-- 175h (medium)
+- 90h (small) - if only welcome tab is improved (and some more minor JabRef fixes are made)
+- 175h (medium) - if walkthroughs are made
 
+**The GSoC proposal should include one initial idea of a walk through**
 
 ### Using PostgreSQL as full backend for JabRef
 
@@ -295,6 +303,7 @@ You can propose another projects. JabRef offers various places where it can be i
 Think as a user or talk to other users.
 The following places are a good start:
 
+- Big projects: https://github.com/JabRef/jabref/issues?q=sort%3Aupdated-desc+state%3Aopen+label%3A%22size%3A+big%22
 - Feature requests prioritized: https://github.com/orgs/JabRef/projects/6
 - General list of feature requests: http://discourse.jabref.org/c/features
 - Candidates of university projects, the large ones: <https://github.com/orgs/JabRef/projects/3/views/3?filterQuery=status%3A%22free+to+take%22+size-of-project%3Alarge&sortedBy%5Bdirection%5D=desc&sortedBy%5BcolumnId%5D=8246261>
