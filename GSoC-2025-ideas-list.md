@@ -126,6 +126,7 @@ This project aims to create an engaging and informative first start screen for J
 
 Moreover, this project aims for adding various walkthrouhgs through JabRef's features: Users should be guided to the interesting features of JabRef (instead of having to read the the documentation)
 
+For walkthroughts, read on at https://www.appcues.com/blog/the-5-best-walkthrough-examples.
 
 
 **Hints on the welcome tab**
@@ -161,6 +162,7 @@ Examples:
 **Skills required:**
 
 - Java, JavaFX
+- Understanding of (potential) JabRef users
 
 **Possible Mentors:**
 
