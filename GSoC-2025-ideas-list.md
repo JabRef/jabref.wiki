@@ -175,6 +175,8 @@ Examples:
 
 **The GSoC proposal should include one initial idea of a walk through**
 
+Issue: https://github.com/JabRef/jabref/issues/12664
+
 ### Using PostgreSQL as full backend for JabRef
 
 Currently, JabRef holds all entries in memory. It even converts LaTeX to Unicode and vice versa to support better search. While this is a great UX, this leads to a huge memory consumption. The more "proper" way is to use a database (such as PostgreSQL) to store the entries. Then, not all entries need to be loaded in memory. The first step is to introduce a data-access layer: The maintable should read from SQL database, not from all in-memory. Possible future work may be: https://www.zotero.org/support/dev/client_coding/direct_sqlite_database_access
