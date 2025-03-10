@@ -308,13 +308,13 @@ Fore more context, see: https://github.com/JabRef/jabref/issues/12364
 
 A UI view which allows selecting/including journal abbreviations by category. 
 
-
 ### {Your own project}
 
 You can propose another projects. JabRef offers various places where it can be improved.
 Think as a user or talk to other users.
 The following places are a good start:
 
+- Switch to Apache Velocity: https://github.com/JabRef/jabref/issues/12418
 - Big projects: https://github.com/JabRef/jabref/issues?q=sort%3Aupdated-desc+state%3Aopen+label%3A%22size%3A+big%22
 - Feature requests prioritized: https://github.com/orgs/JabRef/projects/6
 - General list of feature requests: http://discourse.jabref.org/c/features
