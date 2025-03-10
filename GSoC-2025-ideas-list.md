@@ -105,6 +105,14 @@ Currently, users rely on JabRef’s graphical interface to run integrity checks 
 
 By the end of GSoC, the VS Code extension should be functional and capable of detecting integrity issues in `.bib` files. The project will enhance the JabRef ecosystem by expanding its usability in modern LaTeX workflows.
 
+**First steps**
+
+1. Get to know to [Check Integrity](https://docs.jabref.org/finding-sorting-and-cleaning-entries/checkintegrity)
+2. Try to convert the result of the check integrity to [errorformat](https://github.com/reviewdog/errorformat): `file:col:line: message`
+3. Serve the error format file using [efm-langserver](https://github.com/mattn/efm-langserver)
+
+Then, you have an initial skilset on the JabRef API and language servers. then, you can include an LSP into JabRef.
+
 **Skills Required**
 
 - Java (for LSP server and integration with JabRef)
