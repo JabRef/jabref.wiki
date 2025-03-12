@@ -191,7 +191,7 @@ Currently, JabRef holds all entries in memory. It even converts LaTeX to Unicode
 
 There can be an initial phase to evluate whether PostgreSQL is the right DBMS as backend for JabRef. For instance, DuckDB and SQLite were also discussed. Currently, PostgeSQL turned out best (especially for handling regular expression search on the database itself), but things may have changed in 2025.
 
-Internal note: This is issue https://github.com/JabRef/jabref/issues/10209
+This is issue https://github.com/JabRef/jabref/issues/12708
 
 **Skills required:**
 
