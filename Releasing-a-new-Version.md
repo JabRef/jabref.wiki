@@ -127,7 +127,6 @@
 
       ### Removed
 
-
       ```
 
     - At the very end of the file:  
