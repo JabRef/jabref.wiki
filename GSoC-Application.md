@@ -8,6 +8,8 @@ For a successful application to JabRef, provide below information and make sure 
 
 Please ensure that you include everything mentioned at [Elements of a Quality Proposal](https://google.github.io/gsocguides/student/writing-a-proposal#elements-of-a-quality-proposal). In the following a higher-level structure is given.
 
+Most importantly, your proposal should make the impression that you know what you are talking about and that you have the sufficient knowledge, interest and energy to finish the project.
+
 ## Personal Information
 
 - Name, email address, website(s), country of residence
