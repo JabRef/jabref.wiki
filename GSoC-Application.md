@@ -24,9 +24,12 @@ Start your proposal with a short summary, designed to convince the reviewer to r
     - content: result of an investigation (as Markdown), code, submitted pull request, markdown-based documentation, ...
     - date: Each milestone has a target date
 - Intended project size
+- Feedback of the community: When will the first thing to try out ready? When will you [call for beta testing](https://discourse.jabref.org/c/beta-testing/11), how long will the beta testing phase be?
 
 What helps, are initial sketches of the first steps or the solution.
-For instance, if you are interested in the AI-assisted summary of PDFs, you could try to use an existing service, state example questions and expected answers, etc. Think of how to test the thing, how the documentation could be like, ... - You can use a hobby project of yours as example.
+For instance, if you are interested in the [Integrity check as LSP](https://github.com/JabRef/jabref/wiki/GSOC-2025-ideas-list#integrating-jabrefs-integrity-check-with-vs-code-via-language-server-protocol-lsp), you could try to setup [efm-langserver](https://github.com/mattn/efm-langserver) and try to use it in VS.Code. Moreover, you could state examples of integrity checks on real BibTeX code and show how this would render in VSCode. You could try out other BibTeX extensions of VSCode and compare them.
+
+Think of how to test the thing, how the documentation could be like, ... - You can use a scentific work of yours as example.
 
 ## Benefits to Community
 
