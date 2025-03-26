@@ -154,7 +154,7 @@ For walkthroughts, read on at https://www.appcues.com/blog/the-5-best-walkthroug
 6. User Group-Specific Defaults: 
    - Offer pre-configured default preferences catering to different user groups, such as "relaxed users" wanting all features, and "pro-users" who prefer managing BibTeX files without additional features
 
-(These are just ideas, during the pro, this needs to be refined )
+(These are just ideas - during the project, these need to be refined.)
 
 **Expected Outcome:**
 
