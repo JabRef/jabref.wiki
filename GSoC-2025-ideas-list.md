@@ -259,6 +259,8 @@ More background information: [Paper: Systematic Literature Tools: Are we there y
 
 One key aspect would be the improvement of the fetcher infrastructure in JabRef to better adapt to new and changing Publisher/Journal websites and to offer a more direct integration. As an inspiration, see [BibDesk](https://bibdesk.sourceforge.io/).
 
+Example SLRs: https://dl.acm.org/doi/full/10.1145/3690632
+
 **Expected outcome:**
 
 An advanced SLR functionality, where a researcher is supported to execute a systematic-literature-review.
