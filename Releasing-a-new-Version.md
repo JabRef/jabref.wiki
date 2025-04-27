@@ -141,7 +141,7 @@
 5. After a stable release, set `pre-release-weight` in `GitVersion.yml` back to `0`.
 6. Commit the changes for the new dev cycle  
 
-    - git commit with message:\
+    - git commit with message:
       ```
       Start new development cycle
 
