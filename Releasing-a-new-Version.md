@@ -49,13 +49,15 @@
 
 1. `git tag v5.1`
 2. `git push upstream v5.1` - to push the newly created tag
-3. `git push upstream` - to push the `main` branch -- an updated main branch is important for the build of the release to succeed (GitVersion). This update will use the tag pushed in the step before.
-4. In case of an alpha/beta release: Manually trigger build on `main` with notarization enabled. Links: https://github.com/JabRef/jabref/actions/workflows/deployment.yml and https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml.
-4. Wait until the build completes. DO NOT UPDATE THE `main` BRANCH. The important build is the build for the `tag`. The parallel build on `main` is important for Snapcraft only.
+3. `git push upstream` - to push the `main` branch -- an updated `main` branch is important for the build of the release to succeed (GitVersion). This update will use the tag pushed in the step before.
+4. In case of an **alpha/beta** release: **Manually trigger build on `main` with notarization enabled**. Links: https://github.com/JabRef/jabref/actions/workflows/deployment.yml and https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml.
+4. **Wait until the build completes. DO NOT UPDATE THE `main` BRANCH.** The important build is the build for the `tag`. The parallel build on `main` is important for Snapcraft only (and for alpha/beta releases)
   - For GitHub-based builds, we notarize on the tag only
   - In case of an alpha/beta release, login to `build-upload.jabref.org` and copy the build from `main` (`/var/www/builds.jabref.org/www/main`) to `tags`
 
 ## Test Release
+
+(For alpha/beta releases, one needs to use the `main` branch. We ensured above that the macOS images are notarized. - Getting GitVersion to output the right numbers on the tag build is too hard.)
 
 1. Download binaries from the tag (This is important for mac because only the tag release gets correctly signed + notarized). <https://builds.jabref.org/tags/>. Additionally download <https://builds.jabref.org/main/JabRef-$version-portable_linux.tar.gz> to test the snapcraft build. One can start VMs using some of <https://github.com/JabRef/jabref/tree/main/scripts/vms/>.
 2. At least, quickly check if contents in __Help - About JabRef__ are properly replaced. Also create a new library and create a new entry.
