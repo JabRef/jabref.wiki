@@ -84,9 +84,10 @@
         - Version: `v5.1`
         - Drag file
 
-2. GitHub  
+2. GitHub
 
    - Ensure that https://builds.jabref.org/tags/ contains a single tag directory only.
+   - If an alpha/beta release was made, copy the binaries from `main` to the `tags` folder
    - Do a release creation using the GitHub workflow [Release binaries on GitHub](https://github.com/JabRef/jabref/actions/workflows/upload-release.yml) running on the **release tag**.
      This automatically executes following steps:
 
