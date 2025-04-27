@@ -98,7 +98,7 @@
 
 3. Snapcraft: Release to Ubuntu Store
    1. Ensure that the branch `main` was successfully build. `snapcraft.yml` points to <https://builds.jabref.org/main/>, which needs to contain the released version.
-   1. Go to <https://snapcraft.io/jabref/releases>. Trigger a new build to ensure that the latest one of `main` is used. Then, release the build version to `stable` and also to `beta` and `candidate`. Click on "Save"!
+   1. Go to <https://snapcraft.io/jabref/builds>. Trigger a new build to ensure that the latest one of `main` is used. This takes about 8 minutes. Then, go to <https://snapcraft.io/jabref/builds>. release the build version to `stable` and also to `beta` and `candidate`. Click on "Save"!
      - The release version number should be ending in .60000. If not, there was a push to `main` meanwhile.
      - Other information is available at <https://dashboard.snapcraft.io/dev/snaps/7999/>
      - One can use <https://github.com/JabRef/jabref/tree/main/scripts/vms/ubuntu> to fire up a VM.
@@ -114,6 +114,9 @@
    - Check if <https://github.com/flathub/org.jabref.jabref/> builds.
 
 ## Prepare for next version
+
+After snapcraft succeded, one can continue.
+One really needs to wait for snapcraft, because it relies on the build artifacts of `main`.
 
 **Ensure that snapcraft build was released. If you did not, you will get in big trouble**. Main reason: Inside `snapcraft.yaml` file, <https://builds.jabref.org/main/> is used as source for the build.
 
@@ -137,7 +140,7 @@
     - At the very end of the file:  
       `[Unreleased]: https://github.com/JabRef/jabref/compare/v5.1...HEAD`
 
-2. Edit `snapcraft.yml` under `/snap/` and change the download link to point to the new version cycle. See https://github.com/JabRef/jabref/pull/11467 for an example.
+2. ~~Edit `snapcraft.yml` under `/snap/` and change the download link to point to the new version cycle. See https://github.com/JabRef/jabref/pull/11467 for an example.~~ - we always use `main`.
 3. Edit <https://github.com/JabRef/jabref/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml> and change to the new version
 4. Update https://github.com/JabRef/jabref/blob/main/.github/workflows/gource.yml to use correct dates and filenames
   - `gource_title` (2x), `gource_start_date` (2x), `mv` (at "Store video") (2x), `gource_stop_date` (1x)
