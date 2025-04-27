@@ -34,6 +34,8 @@
 
      Reason: we need to have an always increasing build number
 
+     You can check the current build number at GitVersion CI output: `WeightedPreReleaseNumber": 15516,`
+
 6. `snap/snapcraft.yml`. Check that `grade` is `stable` (should be)
 
    - `grade: stable`
