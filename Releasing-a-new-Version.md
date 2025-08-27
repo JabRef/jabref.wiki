@@ -11,10 +11,7 @@
 
 > Hint: You can work on a branch `main-release`. This will trigger the [GitVersion](https://gitversion.net/docs/) tool, but not indicate a real release. After JabRef works fine, you can push to `main`.
 
-1. Update Journal Abbreviation List and CSL styles
-- These are managed by Dependabot. Trigger Dependabot manually under https://github.com/JabRef/jabref/network/updates  for .gitmodules
-
-
+1. Update Journal Abbreviation List and CSL styles -> These are managed by Dependabot. Trigger Dependabot manually under https://github.com/JabRef/jabref/network/updates  for .gitmodules
 3. Update `external-libraries.md`. Howto inside.
 4. `CHANGELOG.md`
     - Change version from `[Unreleased]` to `[5.2] – 2020-10-03`.
@@ -47,7 +44,7 @@
 
 ## Do Release
 
-1. `git tag v5.1`
+1. `git tag v5.1`. For alpha.x versions, use "pattern" `v6.0-alpha.3`. The last dot is important. See https://github.com/JabRef/jabref-issue-melting-pot/issues/742 for details.
 2. `git push upstream v5.1` - to push the newly created tag
 3. `git push upstream` - to push the `main` branch -- an updated `main` branch is important for the build of the release to succeed (GitVersion). This update will use the tag pushed in the step before.
 4. In case of an **alpha/beta** release: **Manually trigger build on `main` with notarization enabled**. Links: https://github.com/JabRef/jabref/actions/workflows/deployment.yml and https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml.
