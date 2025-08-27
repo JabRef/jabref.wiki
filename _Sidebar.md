@@ -8,6 +8,7 @@
     - Please go to our devdocs at https://devdocs.jabref.org
 - [[GSoC 2025 ideas list]]
 - Completed "Google Summer of Code" (GSoC) projects
+  - [GSoC 2025 - Walkthrough-and-Welcome-Tab](https://github.com/JabRef/jabref/wiki/GSoC-2025-%E2%80%90-Walkthrough-and-Welcome-Tab)
   - [GSoC 2024 ‐ Improved CSL Support (and more LibreOffice‐JabRef integration enhancements)](https://github.com/JabRef/jabref/wiki/GSoC-2024-%E2%80%90-Improved-CSL-Support-(and-more-LibreOffice%E2%80%90JabRef-integration-enhancements))
   - [GSoC 2024 - Lucene Search Backend Integration](https://github.com/JabRef/jabref/wiki/GSoC-2024-%E2%80%90-Lucene-Search-Backend-Integration)
   - [GSoC 2024 ‐ AI‐Powered Summarization and “Interaction” with Academic Papers](https://github.com/JabRef/jabref/wiki/GSoC-2024-%E2%80%90-AI%E2%80%90Powered-Summarization-and-%E2%80%9CInteraction%E2%80%9D-with-Academic-Papers)
