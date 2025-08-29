@@ -58,6 +58,8 @@ This project implements the following features:
 
 - Initial refinement of the welcome tab that includes quick settings and two-column layout
 
+#### [#13763](https://github.com/JabRef/jabref/pull/13763)—Memory leak and bug fixes
+
 ### Outside core scope
 
 #### [#13194](https://github.com/JabRef/jabref/pull/13194)—Add Markdown rendering to AI Chat
@@ -81,6 +83,10 @@ This project implements the following features:
 #### [#12978](https://github.com/JabRef/jabref/pull/12978)—Update documentation images and fix spelling
 
 - Updated getting started guide for new developers
+
+#### [#13764](https://github.com/JabRef/jabref/pull/13764)—Fix theme manager
+
+- Universal patch to the theme management subsystem
 
 Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits?author=Yubo-Cao) to JabRef (main).
 
