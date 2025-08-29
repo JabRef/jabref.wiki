@@ -9,29 +9,29 @@
 
 ## Project summary
 
-JabRef is a free, open-source reference manager that has been evolving since 2003. Over the years, our community has continuously added new features to help users manage their references more efficiently. However, some of these features can be challenging for new users to discover, and the default setting of certain features cannot be determined without prior knowledge about the user's intended use case of JabRef. To address such challenges (*e.g.,* [#12664](https://github.com/JabRef/jabref/issues/12664) and [#9491](https://github.com/JabRef/jabref/issues/9491)), walkthroughs and a welcome tab have been created to help new users get started with JabRef without needing to read through the entire documentation.
+JabRef is a free, open-source reference manager that has been evolving since 2003. Over the years, our community has continuously added new features to help users manage their references more efficiently. However, some of these features can be challenging for new users to discover, and the default settings for certain features cannot be determined without prior knowledge of a user's intended use case for JabRef. To address such challenges (*e.g.,* [#12664](https://github.com/JabRef/jabref/issues/12664) and [#9491](https://github.com/JabRef/jabref/issues/9491)), walkthroughs and a welcome tab have been created to help new users get started with JabRef without needing to read through the entire documentation.
 
 Refined project issue—[#12272](https://github.com/JabRef/jabref/issues/12272).
 
 This project implements the following features:
 
-1. **Walkthroughs**:
-   - Setting the main file directory
-   - Customizing the entry table
-   - Linking PDF/external files to entries (e.g. through the built-in full-text download, URL download, and directly by dragging-and-dropping the file)
-   - Grouping entries in a library
-   - Searching through the library using basic full-text search and advanced Lucene syntax
-2. **Welcome Tab**:
-   - Responsive layout
-   - Quick settings:
-     - Set the main file directory
-     - Change JabRef's visual theme
-     - Optimize JabRef for large libraries
-     - Toggle whether citation key should be shown in the entry table
-     - Configure push to application
-     - Configure web search services (such as JabRef checking for updates, web search, Mr. DLib, Grobid and more)
-   - Walkthroughs can be directly opened from the welcome tab, making it easier for new users to get started with JabRef.
-   - Donation Prompt
+1.  **Walkthroughs**:
+    -   Setting the main file directory
+    -   Customizing the entry table
+    -   Linking PDF/external files to entries (e.g. through the built-in full-text download, URL download, and directly by dragging-and-dropping the file)
+    -   Grouping entries in a library
+    -   Searching through the library using basic full-text search and advanced Lucene syntax
+2.  **Welcome Tab**:
+    -   Responsive layout
+    -   Quick settings:
+        -   Set the main file directory
+        -   Change JabRef's visual theme
+        -   Optimize JabRef for large libraries
+        -   Toggle whether citation key should be shown in the entry table
+        -   Configure push to application
+        -   Configure web search services (such as JabRef checking for updates, web search, Mr. DLib, Grobid and more)
+    -   Walkthroughs can be directly opened from the welcome tab, making it easier for new users to get started with JabRef.
+    -   Donation Prompt
 
 ## Pull Requests to _main_ branch:
 
@@ -41,22 +41,22 @@ This project implements the following features:
 
 - Implemented walkthrough infrastructure that contains a:
   - Declarative API to create new walkthroughs
-  - A walkthrough renderer that can robustly resolve the node that needs to be highlighted, revert to previous state if the user clicks outside the walkthrough, and handle the case where the node is not visible in the current view
+  - A walkthrough renderer that can robustly resolve the node that needs to be highlighted, revert to the previous state if the user clicks outside the walkthrough, and handle the case where the node is not visible in the current view
 
 #### [#13595](https://github.com/JabRef/jabref/pull/13595)—Walkthrough Fixes
 
-- Adapt an entirely event-driven approach to render walkthroughs, instead of using a `Timeline` to poll the node in the event tree every 50ms
-- Support more robust walkthrough creation that may involve modifying JabRef's state, such as changing the library or search settings
+- Adapted an entirely event-driven approach to render walkthroughs, instead of using a `Timeline` to poll the node in the event tree every 50ms
+- Supported more robust walkthrough creation that may involve modifying JabRef's state, such as changing the library or search settings
 
 #### [#13679](https://github.com/JabRef/jabref/pull/13679)—Add more walkthroughs, donation prompt, and responsive layout for welcome tab
 
-- File search and add group walkthroughs are implemented
-- Donation prompt that would show up annually on the welcome tab is implemented
-- Make welcome tab responsive and change from two-column layout to one-column layout on small screens
+- File search and group-adding walkthroughs were implemented
+- A donation prompt that would show up annually on the welcome tab was implemented
+- Made the welcome tab responsive and changed it from a two-column to a one-column layout for small screens
 
 #### [#13407](https://github.com/JabRef/jabref/pull/13407)—Welcome tab
 
-- Initial refinement of the welcome tab that includes quick settings and two-column layout
+- Initial refinement of the welcome tab that includes quick settings and a two-column layout
 
 #### [#13763](https://github.com/JabRef/jabref/pull/13763)—Memory leak and bug fixes
 
@@ -69,7 +69,7 @@ This project implements the following features:
 
 #### [#13386](https://github.com/JabRef/jabref/pull/13386)—Dark Titlebar
 
-- Make JabRef's title bar adapt to the system theme
+- Made JabRef's title bar adapt to the system theme
 
 #### [#13192](https://github.com/JabRef/jabref/pull/13192)—Update Gradle Properties
 
@@ -78,16 +78,15 @@ This project implements the following features:
 #### [#12880](https://github.com/JabRef/jabref/pull/12880)—Add support for LTWA (issue #12276)
 
 - Used Antlr4 to build a title parser
-- Implemented support for abbreivating Journal title using ISO 4's [List of Title Words Abbreviations (LTWA)](https://www.issn.org/services/online-services/access-to-the-ltwa/`)
+- Implemented support for abbreviating journal titles using ISO 4's [List of Title Words Abbreviations (LTWA)](https://www.issn.org/services/online-services/access-to-the-ltwa/`)
 
 #### [#12978](https://github.com/JabRef/jabref/pull/12978)—Update documentation images and fix spelling
 
-- Updated getting started guide for new developers
+- Updated the getting started guide for new developers
 
 #### [#13764](https://github.com/JabRef/jabref/pull/13764)—Fix theme manager
 
-- Universal patch to the theme management subsystem
-
+- A universal patch to the theme management subsystem was implemented
 
 #### [#13783](https://github.com/JabRef/jabref/pull/13783)—Improve error console look and feel
 
@@ -115,17 +114,17 @@ Change theme quick settings dialog:
 
 ## Challenges and learning highlights
 
-Many challenges were encountered during the project, but the most significant are as follows:
+Many challenges were encountered during the project, but the most significant were as follows:
 
-1. It was not possible to debug unit-tests in Windows because of Gradle's long-path mitigation failed to shorten the command line length sufficiently to work under the Windows's character limit ([#34003](https://github.com/gradle/gradle/issues/34003))
-2. JavaFX's `Platform.runLater` cannot deterministically schedule the task to run in the JavaFX application thread, not only leading to not easily reproducible bugs but also making it difficult to debug the state transition errors in the walkthrough renderer, especially after switching to a purely event-driven approach ([#13595](https://github.com/JabRef/jabref/pull/13595))
-3. JavaFX's `onMouseClicked` is not as robust as a HTML button's `onClick`, but rather can be overriden by a variety of other events, such as `onAction`, event filters, and `onMousePressed` (note click is only triggered after a press and release is left-unconsumed). As such, to maintain the generality of the walkthrough renderer, reading JavaFX's source code and understanding how to write `EventDispatcher` turned out to be necessary.
-4. Stylesheet applied on a JavaFX window doesn't inherit from the parent window's stylesheet, making popup windows' requiring case-by-case styling.
+1. It was not possible to debug unit tests in Windows because Gradle's long-path mitigation failed to shorten the command line sufficiently to work within Windows's character limit ([#34003](https://github.com/gradle/gradle/issues/34003)).
+2. JavaFX's `Platform.runLater` cannot deterministically schedule a task to run on the JavaFX application thread, which not only led to bugs that were not easily reproducible but also made it difficult to debug state transition errors in the walkthrough renderer, especially after switching to a purely event-driven approach ([#13595](https://github.com/JabRef/jabref/pull/13595)).
+3. JavaFX's `onMouseClicked` is not as robust as a HTML button's `onClick`. Instead, it can be overridden by a variety of other events, such as `onAction`, event filters, and `onMousePressed` (note: a click is only triggered after a press and release is left unconsumed). As such, to maintain the generality of the walkthrough renderer, it was necessary to read JavaFX's source code and understand how to write an `EventDispatcher`.
+4. Stylesheets applied to a JavaFX window do not inherit from the parent window's stylesheet, which requires pop-up windows to have case-by-case styling.
 
-As a result of overcoming the above challenges (and many other), I have learned a lot about JavaFX and how to debug JavaFX applications. But perhaps the more important learning highlights are:
+As a result of overcoming these challenges (and many others), I have learned a lot about JavaFX and how to debug JavaFX applications. But perhaps the more important learning highlights are:
 
-1. Work with teams across different timezones, and to communicate effectively with my mentors, other contributors, and the community.
-2. Ask for assistance when needed, and present my work in ways that's easy to understand and follow during the weekly meetings.
+1. Working with teams across different time zones and communicating effectively with my mentors, other contributors, and the community.
+2. Asking for assistance when needed and presenting my work in ways that are easy to understand and follow during the weekly meetings.
 
 ## Blog
 
