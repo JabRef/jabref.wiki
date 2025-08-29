@@ -126,6 +126,8 @@ As a result of overcoming these challenges (and many others), I have learned a l
 1. Working with teams across different time zones and communicating effectively with my mentors, other contributors, and the community.
 2. Asking for assistance when needed and presenting my work in ways that are easy to understand and follow during the weekly meetings.
 
+Those learning would not have been possible without the unwavering supports from my mentors. I would like to express my gratitude to my exceptional mentors, including [@Siedlerchr](https://github.com/Siedlerchr), [@calixtus](https://github.com/calixtus), [@Houssem Nasri](https://github.com/HoussemNasri), [@ThiloteE](https://github.com/ThiloteE), and [@subhramit](https://github.com/subhramit), for their guidance and support throughout this journey.
+
 ## Blog
 
 The blog page can be found at [Introducing JabRef's New Walkthrough and Welcome Tab](https://blog.jabref.org/2025/08/14/walkthrough-and-welcome-tab/)
