@@ -9,18 +9,18 @@
 
 ## Project summary
 
-JabRef is a free, open-source reference manager that has been evolving since 2003. Over the years, our community has continuously added new features to help users manage their references more efficiently. However, some of these features can be challenging for new users to discover, and the default setting of certian features cannot be determined without prior knowledge about the user's intended usecase of JabRef. To address such challenge ( [#12664](https://github.com/JabRef/jabref/issues/12664) and [#9461](https://github.com/JabRef/jabref/issues/9491)), walkthroughs and a welcome tab is created to help new users get started with JabRef without needing to read through the entire documentation.
+JabRef is a free, open-source reference manager that has been evolving since 2003. Over the years, our community has continuously added new features to help users manage their references more efficiently. However, some of these features can be challenging for new users to discover, and the default setting of certian features cannot be determined without prior knowledge about the user's intended usecase of JabRef. To address such challenges (*e.g.,* [#12664](https://github.com/JabRef/jabref/issues/12664) and [#9491](https://github.com/JabRef/jabref/issues/9491)), walkthroughs and a welcome tab have been created to help new users get started with JabRef without needing to read through the entire documentation.
 
 Refined project issue—[#12272](https://github.com/JabRef/jabref/issues/12272).
 
 This project implements the following features:
 
 1. **Walkthroughs**:
-   - Configure main file directory
-   - Customize the entry table
-   - Link PDF/external files to entries through the built-in full-text download, URL download, and directly drag-and-drop file
-   - Group entries in library
-   - Search through the library using basic full-text search and advanced Lucene syntax
+   - Setting the main file directory
+   - Customizing the entry table
+   - Linking PDF/external files to entries (e.g. through the built-in full-text download, URL download, and directly by dragging-and-dropping the file)
+   - Grouping entries in a library
+   - Searching through the library using basic full-text search and advanced Lucene syntax
 2. **Welcome Tab**:
    - Responsive layout
    - Quick settings:
@@ -29,7 +29,7 @@ This project implements the following features:
      - Optimize JabRef for large libraries
      - Toggle whether citation key should be shown in the entry table
      - Configure push to application
-     - Configure whether JabRef should check for update on start, web search, Mr. DLib, Grobid, and other online services
+     - Configure web search services (such as JabRef checking for updates, web search, Mr. DLib, Grobid and more)
    - Walkthroughs can be directly opened from the welcome tab, making it easier for new users to get started with JabRef.
    - Donation Prompt
 
@@ -121,3 +121,5 @@ As a result of overcoming the above challenges (and many other), I have learned 
 
 1. Work with teams across different timezones, and to communicate effectively with my mentors, other contributors, and the community.
 2. Ask for assistance when needed, and present my work in ways that's easy to understand and follow during the weekly meetings.
+
+
