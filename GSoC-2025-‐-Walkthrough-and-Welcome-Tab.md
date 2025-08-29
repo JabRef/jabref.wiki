@@ -9,7 +9,7 @@
 
 ## Project summary
 
-JabRef is a free, open-source reference manager that has been evolving since 2003. Over the years, our community has continuously added new features to help users manage their references more efficiently. However, some of these features can be challenging for new users to discover, and the default setting of certian features cannot be determined without prior knowledge about the user's intended usecase of JabRef. To address such challenges (*e.g.,* [#12664](https://github.com/JabRef/jabref/issues/12664) and [#9491](https://github.com/JabRef/jabref/issues/9491)), walkthroughs and a welcome tab have been created to help new users get started with JabRef without needing to read through the entire documentation.
+JabRef is a free, open-source reference manager that has been evolving since 2003. Over the years, our community has continuously added new features to help users manage their references more efficiently. However, some of these features can be challenging for new users to discover, and the default setting of certain features cannot be determined without prior knowledge about the user's intended use case of JabRef. To address such challenges (*e.g.,* [#12664](https://github.com/JabRef/jabref/issues/12664) and [#9491](https://github.com/JabRef/jabref/issues/9491)), walkthroughs and a welcome tab have been created to help new users get started with JabRef without needing to read through the entire documentation.
 
 Refined project issue—[#12272](https://github.com/JabRef/jabref/issues/12272).
 
