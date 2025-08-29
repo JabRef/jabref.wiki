@@ -88,6 +88,11 @@ This project implements the following features:
 
 - Universal patch to the theme management subsystem
 
+
+#### [#13783](https://github.com/JabRef/jabref/pull/13783)—Improve error console look and feel
+
+#### [#13786](https://github.com/JabRef/jabref/pull/13786)—Improve add buttons look and feel
+
 Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits?author=Yubo-Cao) to JabRef (main).
 
 ## Screenshots
@@ -122,4 +127,6 @@ As a result of overcoming the above challenges (and many other), I have learned 
 1. Work with teams across different timezones, and to communicate effectively with my mentors, other contributors, and the community.
 2. Ask for assistance when needed, and present my work in ways that's easy to understand and follow during the weekly meetings.
 
+## Blog
 
+The blog page can be found at [Introducing JabRef's New Walkthrough and Welcome Tab](https://blog.jabref.org/2025/08/14/walkthrough-and-welcome-tab/)
