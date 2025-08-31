@@ -24,7 +24,7 @@ The project includes the following key features:
 Instead of using Git’s default line-based diff and merge, this project implements a structure-aware merge based on BibEntry. It detects field-level conflicts. If a conflict is found, JabRef shows a GUI dialog for the user to resolve it. If not, the system merges and commits the changes automatically without user input.
 
 In the scope of the project, the possible semantic merge scenarios of BibTeX files (with their respective BibTeX entries) was developed.
-Based on this, test scenearios have been crafted and manifested as JUnit test cases.
+Based on this, test scenarios have been crafted and manifested as JUnit test cases.
 
 **2. Basic Git operations:**
 
@@ -37,7 +37,7 @@ Based on this, test scenearios have been crafted and manifested as JUnit test ca
 
 ### Scope - GSoC
 
-#### [#13518](https://github.com/JabRef/jabref/pull/13518) - logic orchestration for Git Pull/Push operations
+#### [#13518](https://github.com/JabRef/jabref/pull/13518) - Implemented GitSyncService as central orchestrator of pull/push workflows
 
 Highlights:
 
