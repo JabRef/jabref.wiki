@@ -5,14 +5,14 @@
 1. Ensure that all tests are green
    1. Execute test locally to ensure everything (especially the fetchers) is working
    2. Some fetchers may not work due to licensing. See https://devdocs.jabref.org/advanced-reading/fetchers how to get keys. More fetchers are enabled locally than on the CI, because of rate limits.
-2. Ensure that Snapcraft is running. For instance, at release 5.10, the underlying ubuntu image (20.04) was too old.
+2. Ensure that Snapcraft is running. For instance, at release 5.10, the underlying Ubuntu image (20.04) was too old.
 
 ## Prepare project files
 
 > Hint: You can work on a branch `main-release`. This will trigger the [GitVersion](https://gitversion.net/docs/) tool, but not indicate a real release. After JabRef works fine, you can push to `main`.
 
-1. Update Journal Abbreviation List and CSL styles -> These are managed by Dependabot. Trigger Dependabot manually under https://github.com/JabRef/jabref/network/updates  for .gitmodules
-3. Update `external-libraries.md`. Howto inside.
+1. Update Journal Abbreviation List and CSL styles -> These are managed by Dependabot. Trigger Dependabot manually under https://github.com/JabRef/jabref/network/updates for .gitmodules
+3. Update SBOM. Trigger workflow [Update SBOM and open PR](https://github.com/JabRef/jabref/actions/workflows/sbom-pr.yml) 
 4. `CHANGELOG.md`
     - Change version from `[Unreleased]` to `[5.2] – 2020-10-03`.
     - Remove empty sections of the release.
