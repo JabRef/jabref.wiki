@@ -37,16 +37,17 @@ Successful pull requests increase the chance of being accepted as a mentee.
 JabRef, a comprehensive literature management software, currently supports both handling metadata and text-based PDF documents. However, a significant limitation arises with scanned PDFs, particularly historical articles, which are not text-searchable due to their image-based format. This project aims to bridge this gap by integrating advanced OCR (Optical Character Recognition) technology, enabling full-text search in scanned PDFs.
 
 **Useful links:**
-
+- https://github.com/JabRef/jabref/issues/13267
 - A Document AI Package: https://github.com/deepdoctection/deepdoctection
 - Hand-written text recognition in historical documents: https://github.com/githubharald/SimpleHTR#handwritten-text-recognition-with-tensorflow
 - Java OCR with Tesseract: [Baeldung Guide](https://www.baeldung.com/java-ocr-tesseract)
+- Tesseract OCR Library: [Official Documentation](https://tesseract-ocr.github.io/)
 - OCRmyPDF Installation and Usage: [GitHub Repository](https://github.com/ocrmypdf/OCRmyPDF#installation)
 - ChatOCR and ChatGPT Integration: [Blog Article](https://www.blogmojo.de/chatgpt-plugin/chatocr/)
 - AI-Powered OCR: [Addepto Blog](https://addepto.com/blog/ai-powered-ocr-optical-character-recognition-enhancing-accuracy-and-efficiency-in-document-analysis/)
 - Tika OCR Integration: [Apache Tika Wiki](https://cwiki.apache.org/confluence/display/tika/tikaocr)
-- Tesseract OCR Library: [Official Documentation](https://tesseract-ocr.github.io/)
-- Surya AI powered SOTA OCR, better than Tesseract but coded in python https://github.com/VikParuchuri/surya
+- Surya AI powered OCR, apparently better than Tesseract, but coded in python https://github.com/VikParuchuri/surya
+- SOTA (October 2025) language model for OCR: https://huggingface.co/PaddlePaddle/PaddleOCR-VL; Supported by llama.cpp in 
 
 **Some aspects:**
 
