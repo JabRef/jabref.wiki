@@ -44,13 +44,15 @@
 
 ## Do Release
 
+(For alpha/beta releases, one needs to use the `main` branch. We ensure below that these macOS images are notarized. - Getting GitVersion to output the right numbers on the tag build is too hard.)
+
 1. `git tag v6.0`. For alpha.x versions, use "pattern" `v6.0-alpha.3`. The last dot is important. See https://github.com/JabRef/jabref-issue-melting-pot/issues/742 for details.
 2. `git push upstream v6.0` - to push the newly created tag
 3. `git push upstream` - to push the `main` branch -- an updated `main` branch is important for the build of the release to succeed (GitVersion). This update will use the tag pushed in the step before.
-4. (Done when setting a tag; one can check "conditions" of Binaries workflow) ~~In case of an **alpha/beta** release: **Manually trigger build on `main` with notarization enabled**. Links: https://github.com/JabRef/jabref/actions/workflows/deployment.yml and https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml.~~ 
+4. In case of an **alpha/beta** release: **Manually trigger build on `main` with notarization enabled**. Links: https://github.com/JabRef/jabref/actions/workflows/deployment.yml and https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml.
 4. **Wait until the build completes. DO NOT UPDATE THE `main` BRANCH.** The important build is the build for the `tag`. The parallel build on `main` is important for Snapcraft only (and for alpha/beta releases)
   - For GitHub-based builds, we notarize on the tag only
-  - ~~In case of an alpha/beta release, login to `build-upload.jabref.org` and copy the build from `main` (`/var/www/builds.jabref.org/www/main`) to `tags`~~
+  - In case of an alpha/beta release, login to `build-upload.jabref.org` and copy the build from `main` (`/var/www/builds.jabref.org/www/main`) to `tags`.
 
 ## Test Release
 
