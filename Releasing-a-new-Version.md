@@ -50,7 +50,7 @@
 4. (Done when setting a tag; one can check "conditions" of Binaries workflow) ~~In case of an **alpha/beta** release: **Manually trigger build on `main` with notarization enabled**. Links: https://github.com/JabRef/jabref/actions/workflows/deployment.yml and https://github.com/JabRef/jabref/actions/workflows/deployment-arm64.yml.~~ 
 4. **Wait until the build completes. DO NOT UPDATE THE `main` BRANCH.** The important build is the build for the `tag`. The parallel build on `main` is important for Snapcraft only (and for alpha/beta releases)
   - For GitHub-based builds, we notarize on the tag only
-  - In case of an alpha/beta release, login to `build-upload.jabref.org` and copy the build from `main` (`/var/www/builds.jabref.org/www/main`) to `tags`
+  - ~~In case of an alpha/beta release, login to `build-upload.jabref.org` and copy the build from `main` (`/var/www/builds.jabref.org/www/main`) to `tags`~~
 
 ## Test Release
 
