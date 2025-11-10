@@ -34,7 +34,7 @@ The project contributed three new components for JabRef:
 - When running along the GUI you can jump to the entry in the GUI. [demo](#lsp-lookupjump-to-definition)
 - Provide [integrity checks](https://docs.jabref.org/finding-sorting-and-cleaning-entries/checkintegrity) for `.bib`, `.bibtex` files. [demo](#lsp-integrityconsistency-check)
 - Provide [consistency checks](https://docs.jabref.org/finding-sorting-and-cleaning-entries/checkconsistency) for `.bib`, `.bibtex` files. [demo](#lsp-integrityconsistency-check)
-- Provide a CAYW endpoint that can be used as an alternative to Better-BibTeX's CAYW feature for Zotero. [demo](#cayw)
+- Provide a CAYW endpoint that can be used as an alternative to Better-BibTeX's CAYW feature for Zotero. [demo](#cite-as-you-write)
 - Automatically connect to the LSP server when JabRef's GUI is running.
 - Automatically start and update the LSP server when JabRef's GUI is not running.
 
@@ -65,7 +65,7 @@ And if JabRef is running, it can also jump to the entry in the GUI and you can s
 
 ![Jump to the entry in the GUI](assets/gsoc25_jump_to_entry.gif)
 
-## CAYW
+## Cite As You Write
 
 When writing a paper, it is often useful to cite the articles that you have read.
 But knowing all the citation keys can be a bit tedious.
@@ -104,7 +104,7 @@ Could be really frustrating to work on code others or myself wrote which is not 
 
 #### [#14162](https://github.com/JabRef/jabref/pull/14162) - Fix: update group and version for JabRef language server
 
-#### [#14096](https://github.com/JabRef/jabref/pull/14096) - Fix: condition to check if jumpToKey is not blank
+#### [#14096](https://github.com/JabRef/jabref/pull/14096) - Fix: condition to check if `jumpToKey` is not blank
 
 #### [#14032](https://github.com/JabRef/jabref/pull/14032) - Feat: Add definition links for Markdown Files
 
@@ -174,11 +174,11 @@ Could be really frustrating to work on code others or myself wrote which is not 
 
 #### [#13185](https://github.com/JabRef/jabref/pull/13185) - Feat: Implement a basic Zotero picker compatible CAYW endpoint
 
-#### [#13183](https://github.com/JabRef/jabref/pull/13183) - Fix: Refactor DatabaseSearcher
+#### [#13183](https://github.com/JabRef/jabref/pull/13183) - Fix: Refactor `DatabaseSearcher`
 
 ### Outside core scope
 
-#### [#13848](https://github.com/JabRef/jabref/pull/13848) - Feat: Add integrity check to cli
+#### [#13848](https://github.com/JabRef/jabref/pull/13848) - Feat: Add integrity check to CLI
 
 #### [#13593](https://github.com/JabRef/jabref/pull/13593) - Chore: add fallback and re-enable `defaultcomeslast` for openrewrite
 
@@ -189,6 +189,22 @@ Could be really frustrating to work on code others or myself wrote which is not 
 #### [#12739](https://github.com/JabRef/jabref/pull/12739) - Fix: changed preferences and keybind search
 
 #### [#12668](https://github.com/JabRef/jabref/pull/12668) - Fix: search and groups in sidebar get disabled when no library is opened
+
+# References
+
+- [Zoteros Cite as You Write feature](https://retorque.re/zotero-better-bibtex/citing/cayw/index.html)
+- [Eclipses LSP4J project](https://github.com/eclipse-lsp4j/lsp4j)
+- [VSCode extension guide](https://code.visualstudio.com/api)
+
+# Statistics
+
+|               | jabref | lsp-vscode-extension |
+|---------------|--------|----------------------|
+| insertions    | 6214   | 23814                |
+| deletions     | 1880   | 11587                |
+| files         | 306    | 76                   |
+| commits       | 31     | 24                   |
+| lines changed | 8094   | 35401                |
 
 # Thanks
 
