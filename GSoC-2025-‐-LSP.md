@@ -6,7 +6,7 @@
 | **Project name**         | JabRef for Visual Studio Code (JabRef4VSCode)                                                                                     |
 | **Project mentors**      | [@koppor](https://github.com/koppor/), [@InAnYan](https://github.com/InAnYan), [@subhramit](https://github.com/subhramit)         |
 | **Project page**         | [Google Summer of Code 2025 Project Page](https://summerofcode.withgoogle.com/programs/2025/projects/6Z6Fqv6g)                    |
-| **Status**               | Work in Progress                                                                                                                  |
+| **Status**               | Done                                                                                                                              |
 
 ---
 
@@ -27,7 +27,67 @@ This project aims to develop three things:
   integrity checks, hover information, jump to definition, select the key in JabRef (when running) or opening the CAYW
   endpoint.
 
+## Core features summarized
+
+- Automatically connect to the LSP server when JabRef's GUI is running.
+- Automatically start and update the LSP server when JabRef's GUI is not running.
+- Provide hover information for citation keys in `.md` and `.tex` files. [see here](#lsp-lookupjump-to-definition)
+- Provide jump to definition for citation keys in `.md` and `.tex` files. [see here](#lsp-lookupjump-to-definition)
+- When running along the GUI you can jump to the entry in the GUI. [see here](#lsp-lookupjump-to-definition)
+- Provide integrity checks for `.bib`, `.bibtex` files. [see here](#lsp-integrityconsistency-check)
+- Provide consistency checks for `.bib`, `.bibtex` files. [see here](#lsp-integrityconsistency-check)
+- Provide a CAYW endpoint that can be used as an alternative to Better-BibTeX's CAYW feature for Zotero. [see here](#cayw)
+
+# Screenshots
+
+## LSP integrity/consistency check
+
+![Integrity check raising errors](assets/gsoc25_integrity_check.png)
+![Integrity check raising warnings](assets/gsoc25_integrity_check_names.png)
+![LSP raising error when parsing went wrong](assets/gsoc25_parsing_error.png)
+
+## LSP lookup/jump to definition
+
+![Hover over citation keys in LaTeX files to see the definition in the bibliography](assets/gsoc25_tex_definiton_hover.png)
+![`ctrl+click` to jump to the entry in the bibliography](assets/gsoc25_tex_definition_click.gif)
+![opens the attached pdf in the preview](assets/gsoc25_bib_open_pdf.gif)
+
+![Hover over citation keys in markdown files to see the definition in the bibliography](assets/gsoc25_markdown_hover.png)
+
+![Open attached pdf files](assets/gsoc25_bib_open_pdf.gif)
+
+![Jump to the entry in the GUI](assets/gsoc25_jump_to_entry.gif)
+
+## CAYW
+
+![Use Cite as you write](assets/gsoc25_cayw.gif)
+
+
+# Future work
+
+While the current features are already useful, there are still many things that could be improved and added.
+
+For the Extension many other files could be supported other than `.tex` and `.md` files while those two are the most commonly used.
+More unique features form JabRef GUI could be added:
+- having a grouping view
+- a preview of the entry
+- reformatting the entry or whole bib file
+- suggest quick fixes for errors
+- ...
+
+On a technical perspective tests for many classes should be added to make sure everything works as expected.
+
+# Things I learned during the project
+
+Always keep in mind that the codebase is not just a few files and classes. It's a complex system that has to be maintained and extended.
+For that it is important to take the time to deeply think about how everything should/could be implemented and write maintainable clean code, not just for myself but also for others.
+Could be really frustrating to work on code others or myself wrote which is not thought through completely and makes extending challenging.
+
+# Pull requests
+
 ## Pull requests for the LSP Server
+
+#### [#14275](https://github.com/JabRef/jabref/pull/14275) - Feat: Add the ability to open linked pdf files in bib files
 
 #### [#14260](https://github.com/JabRef/jabref/pull/14260) - Feat: Add definition links for TeX Files
 
@@ -53,7 +113,7 @@ This project aims to develop three things:
 
 #### [#70](https://github.com/JabRef/lsp-vscode-extension/pull/70) - Feat: Add the ability to call the LSP for tex language files
 
-#### [#69](https://github.com/JabRef/lsp-vscode-extension/pull/69) - Feat: Add keybind for calling the CAYW endpoint
+#### [#69](https://github.com/JabRef/lsp-vscode-extension/pull/69) - Feat: Add keybinding for calling the CAYW endpoint
 
 #### [#68](https://github.com/JabRef/lsp-vscode-extension/pull/68) - Feat: Add messages for the user and states to the ui
 
@@ -72,6 +132,8 @@ This project aims to develop three things:
 #### [#10](https://github.com/JabRef/lsp-vscode-extension/pull/10) - Feat: Added settings support for enabling/disabling features
 
 ### Outside core scope (because it was a new repository)
+
+#### [#71](https://github.com/JabRef/lsp-vscode-extension/pull/71) - Chore: Add Dependabot auto merge
 
 #### [#30](https://github.com/JabRef/lsp-vscode-extension/pull/30) - Fix: Adapt workflow to test a successful build
 
@@ -115,4 +177,9 @@ This project aims to develop three things:
 
 #### [#12739](https://github.com/JabRef/jabref/pull/12739) - Fix: changed preferences and keybind search
 
-#### [#12668](https://github.com/JabRef/jabref/pull/12668) - Fix: search and groups in sidebar get disabled when no library is opened  
+#### [#12668](https://github.com/JabRef/jabref/pull/12668) - Fix: search and groups in sidebar get disabled when no library is opened
+
+# Thanks
+
+I sincerely thank [@koppor](https://github.com/koppor/), [@InAnYan](https://github.com/InAnYan), [@subhramit](https://github.com/subhramit), [@calixtus](https://github.com/calixtus) and [@Siedlerchr](https://github.com/Siedlerchr)and the whole team behind JabRef for their great support and guidance throughout the project.
+It was a pleasure working with them, and I'm thrilled to have been a part of JabRef's GSoC 2025 and looking forward to be part of JabRef after GSoC.
