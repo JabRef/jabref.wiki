@@ -200,11 +200,11 @@ Could be really frustrating to work on code others or myself wrote which is not 
 
 |               | jabref | lsp-vscode-extension |
 |---------------|--------|----------------------|
-| insertions    | 6214   | 23814                |
-| deletions     | 1880   | 11587                |
-| files         | 306    | 76                   |
-| commits       | 31     | 24                   |
-| lines changed | 8094   | 35401                |
+| insertions    | 6214   | 1886                 |
+| deletions     | 1880   | 483                  |
+| files         | 306    | 78                   |
+| commits       | 31     | 28                   |
+| lines changed | 8094   | 2369                 |
 
 # Thanks
 
