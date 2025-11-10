@@ -4,7 +4,7 @@
 | **Organization**         | [JabRef e.V.](https://verein.jabref.org/)                                                                                         |
 | **Primary repositories** | [JabRef/jabref](https://github.com/JabRef/jabref) & [JabRef/lsp-vscode-extension](https://github.com/JabRef/lsp-vscode-extension) |
 | **Project name**         | JabRef for Visual Studio Code (JabRef4VSCode)                                                                                     |
-| **Project mentors**      | [@koppor](https://github.com/koppor/), [@InAnYan](https://github.com/InAnYan), [@subhramit](https://github.com/subhramit)         |
+| **Project mentors**      | [@koppor](https://github.com/koppor), [@InAnYan](https://github.com/InAnYan), [@subhramit](https://github.com/subhramit)          |
 | **Project page**         | [Google Summer of Code 2025 Project Page](https://summerofcode.withgoogle.com/programs/2025/projects/6Z6Fqv6g)                    |
 | **Status**               | Done                                                                                                                              |
 
@@ -46,8 +46,13 @@ A `.bib` file is used to storea bibliography file consisting of different e.g. a
 When some of this information is missing, wrong or when the article entries are not consistent, the ingerity and consistency check will raise errors or warnings depending on the severity of the error.
 
 ![Integrity check raising errors](assets/gsoc25_integrity_check.png)
+*Integrity check raising severe errors*
+
 ![Integrity check raising warnings](assets/gsoc25_integrity_check_names.png)
+*Integrity check raising warnings*
+
 ![LSP raising error when parsing went wrong](assets/gsoc25_parsing_error.png)
+*LSP raising error when parsing went wrong*
 
 ## LSP lookup/jump to definition
 
@@ -56,14 +61,19 @@ For that the LSP can provide hover information and jump to the corresponding ent
 And if JabRef is running, it can also jump to the entry in the GUI and you can see also more data for that entry.
 
 ![Hover over citation keys in LaTeX files to see the definition in the bibliography](assets/gsoc25_tex_definiton_hover.png)
+*Hover over citation keys in LaTeX files to see the definition in the bibliography*
+
 ![`ctrl+click` to jump to the entry in the bibliography](assets/gsoc25_tex_definition_click.gif)
-![opens the attached pdf in the preview](assets/gsoc25_bib_open_pdf.gif)
+*`ctrl+click` to jump to the entry in the bibliography*
+
+![open the attached pdf in the preview](assets/gsoc25_bib_open_pdf.gif)
+*open the attached pdf in the preview*
 
 ![Hover over citation keys in markdown files to see the definition in the bibliography](assets/gsoc25_markdown_hover.png)
-
-![Open attached pdf files](assets/gsoc25_bib_open_pdf.gif)
+*Hover over citation keys in markdown files to see the definition in the bibliography*
 
 ![Jump to the entry in the GUI](assets/gsoc25_jump_to_entry.gif)
+*Jump to the entry in the GUI*
 
 ## Cite As You Write
 
@@ -71,7 +81,8 @@ When writing a paper, it is often useful to cite the articles that you have read
 But knowing all the citation keys can be a bit tedious.
 The CAYW endpoint can be triggered to open up a popup in which you can search and select the citation keys from the bibliography file and insert the citation command directly into the document.
 
-![Use Cite as you write](assets/gsoc25_cayw.gif)
+![Use the CAYW popup to insert the citation command](assets/gsoc25_cayw.gif)
+*Use the CAYW popup to insert the citation command*
 
 
 # Future work
@@ -208,5 +219,5 @@ Could be really frustrating to work on code others or myself wrote which is not 
 
 # Thanks
 
-I sincerely thank [@koppor](https://github.com/koppor/), [@InAnYan](https://github.com/InAnYan), [@subhramit](https://github.com/subhramit), [@calixtus](https://github.com/calixtus) and [@Siedlerchr](https://github.com/Siedlerchr) and the whole team behind JabRef for their great support and guidance throughout the project.
+I sincerely thank [@koppor](https://github.com/koppor), [@InAnYan](https://github.com/InAnYan), [@subhramit](https://github.com/subhramit), [@calixtus](https://github.com/calixtus) and [@Siedlerchr](https://github.com/Siedlerchr) and the whole team behind JabRef for their great support and guidance throughout the project.
 It was a pleasure working with them, and I'm thrilled to have been a part of JabRef's GSoC 2025 and looking forward to be part of JabRef after GSoC.
