@@ -69,7 +69,7 @@ And if JabRef is running, it can also jump to the entry in the GUI and you can s
 
 When writing a paper, it is often useful to cite the articles that you have read.
 But knowing all the citation keys can be a bit tedious.
-The CAYW endpoint can be used to select the citation keys from the bibliography file and insert the citation directly into the document.
+The CAYW endpoint can be triggered to open up a popup in which you can search and select the citation keys from the bibliography file and insert the citation command directly into the document.
 
 ![Use Cite as you write](assets/gsoc25_cayw.gif)
 
@@ -84,6 +84,7 @@ More unique features from JabRef GUI could be added:
 - a preview of the entry
 - reformatting the entry or whole bib file
 - suggest quick fixes for errors
+- completion of citation keys
 
 On a technical perspective tests for many classes should be added to make sure everything works as expected.
 
