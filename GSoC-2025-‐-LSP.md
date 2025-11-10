@@ -14,11 +14,8 @@
 
 JabRef is a popular open-source bibliography reference manager that helps researchers and academics organize and manage
 their references efficiently.
-This project aims to develop three things:
+The project contributed three new components for JabRef:
 
-- A Cite As You Write (CAYW) endpoint that can be used as an alternative to Better-BibTeX's CAYW feature for Zotero
-  which can run alongside JabRef or as a part of JabSrv (JabRefs' HTTP-server, which offers an API for working with the
-  bibliographies opened in JabRef).
 - A Language Server Protocol (LSP) server that provides different features for editing `.bib`, `.bibtex`, `.md` and `.tex` files
   in editors, including VSCode. Which can run inside JabRef or as a standalone server.
 - A VSCode extension that integrates with the LSP server to provide a seamless experience for users working with
@@ -26,27 +23,37 @@ This project aims to develop three things:
   version if JabRef isn't running) and provides features such as
   integrity checks, hover information, jump to definition, select the key in JabRef (when running) or opening the CAYW
   endpoint.
+- A Cite As You Write (CAYW) endpoint that can be used as an alternative to Better-BibTeX's CAYW feature for Zotero
+  which can run alongside JabRef or as a part of JabSrv (JabRefs' HTTP-server, which offers an API for working with the
+  bibliographies opened in JabRef).
 
 ## Core features summarized
 
+- Provide hover information for citation keys in `.md` and `.tex` files. [demo](#lsp-lookupjump-to-definition)
+- Provide jump to definition for citation keys in `.md` and `.tex` files. [demo](#lsp-lookupjump-to-definition)
+- When running along the GUI you can jump to the entry in the GUI. [demo](#lsp-lookupjump-to-definition)
+- Provide [integrity checks](https://docs.jabref.org/finding-sorting-and-cleaning-entries/checkintegrity) for `.bib`, `.bibtex` files. [demo](#lsp-integrityconsistency-check)
+- Provide [consistency checks](https://docs.jabref.org/finding-sorting-and-cleaning-entries/checkconsistency) for `.bib`, `.bibtex` files. [demo](#lsp-integrityconsistency-check)
+- Provide a CAYW endpoint that can be used as an alternative to Better-BibTeX's CAYW feature for Zotero. [demo](#cayw)
 - Automatically connect to the LSP server when JabRef's GUI is running.
 - Automatically start and update the LSP server when JabRef's GUI is not running.
-- Provide hover information for citation keys in `.md` and `.tex` files. [see here](#lsp-lookupjump-to-definition)
-- Provide jump to definition for citation keys in `.md` and `.tex` files. [see here](#lsp-lookupjump-to-definition)
-- When running along the GUI you can jump to the entry in the GUI. [see here](#lsp-lookupjump-to-definition)
-- Provide integrity checks for `.bib`, `.bibtex` files. [see here](#lsp-integrityconsistency-check)
-- Provide consistency checks for `.bib`, `.bibtex` files. [see here](#lsp-integrityconsistency-check)
-- Provide a CAYW endpoint that can be used as an alternative to Better-BibTeX's CAYW feature for Zotero. [see here](#cayw)
 
 # Screenshots
 
 ## LSP integrity/consistency check
+
+A `.bib` file is used to storea bibliography file consisting of different e.g. articles, those articles consist of different information such as title, author, year, journal, etc.
+When some of this information is missing, wrong or when the article entries are not consistent, the ingerity and consistency check will raise errors or warnings depending on the severity of the error.
 
 ![Integrity check raising errors](assets/gsoc25_integrity_check.png)
 ![Integrity check raising warnings](assets/gsoc25_integrity_check_names.png)
 ![LSP raising error when parsing went wrong](assets/gsoc25_parsing_error.png)
 
 ## LSP lookup/jump to definition
+
+Sometimes it is useful to see more information about a citation key.
+For that the LSP can provide hover information and jump to the corresponding entry in the bibliography file.
+And if JabRef is running, it can also jump to the entry in the GUI and you can see also more data for that entry.
 
 ![Hover over citation keys in LaTeX files to see the definition in the bibliography](assets/gsoc25_tex_definiton_hover.png)
 ![`ctrl+click` to jump to the entry in the bibliography](assets/gsoc25_tex_definition_click.gif)
@@ -60,6 +67,10 @@ This project aims to develop three things:
 
 ## CAYW
 
+When writing a paper, it is often useful to cite the articles that you have read.
+But knowing all the citation keys can be a bit tedious.
+The CAYW endpoint can be used to select the citation keys from the bibliography file and insert the citation directly into the document.
+
 ![Use Cite as you write](assets/gsoc25_cayw.gif)
 
 
@@ -67,13 +78,12 @@ This project aims to develop three things:
 
 While the current features are already useful, there are still many things that could be improved and added.
 
-For the Extension many other files could be supported other than `.tex` and `.md` files while those two are the most commonly used.
-More unique features form JabRef GUI could be added:
+For the extension many other files could be supported other than `.tex` and `.md` files while those two are the most commonly used.
+More unique features from JabRef GUI could be added:
 - having a grouping view
 - a preview of the entry
 - reformatting the entry or whole bib file
 - suggest quick fixes for errors
-- ...
 
 On a technical perspective tests for many classes should be added to make sure everything works as expected.
 
@@ -109,7 +119,7 @@ Could be really frustrating to work on code others or myself wrote which is not 
 
 #### [#13612](https://github.com/JabRef/jabref/pull/13612) - Feat: Initial implementation of an LSP for integrity checks
 
-## Pull requests for the VSCode Extension
+## Pull requests for the VSCode extension
 
 #### [#70](https://github.com/JabRef/lsp-vscode-extension/pull/70) - Feat: Add the ability to call the LSP for tex language files
 
