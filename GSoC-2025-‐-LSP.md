@@ -181,5 +181,5 @@ Could be really frustrating to work on code others or myself wrote which is not 
 
 # Thanks
 
-I sincerely thank [@koppor](https://github.com/koppor/), [@InAnYan](https://github.com/InAnYan), [@subhramit](https://github.com/subhramit), [@calixtus](https://github.com/calixtus) and [@Siedlerchr](https://github.com/Siedlerchr)and the whole team behind JabRef for their great support and guidance throughout the project.
+I sincerely thank [@koppor](https://github.com/koppor/), [@InAnYan](https://github.com/InAnYan), [@subhramit](https://github.com/subhramit), [@calixtus](https://github.com/calixtus) and [@Siedlerchr](https://github.com/Siedlerchr) and the whole team behind JabRef for their great support and guidance throughout the project.
 It was a pleasure working with them, and I'm thrilled to have been a part of JabRef's GSoC 2025 and looking forward to be part of JabRef after GSoC.
