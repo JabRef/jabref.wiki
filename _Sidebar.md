@@ -6,7 +6,6 @@
     - [[JabRef in the Media]]
 - Development
     - Please go to our devdocs at https://devdocs.jabref.org
-- [[GSoC 2025 ideas list]]
 - Completed "Google Summer of Code" (GSoC) projects
   - [GSoC 2025 ‐ Git Support for JabRef](https://github.com/JabRef/jabref/wiki/GSoC-2025-%E2%80%90-Git-Support-for-JabRef)
   - [GSoC 2025 - LSP](https://github.com/JabRef/jabref/wiki/GSoC-2025-%E2%80%90-LSP)
@@ -19,6 +18,7 @@
   - [GSoC 2021 - Microsoft Word Integration](https://github.com/JabRef/JabRef-Word-Addin/wiki/GSOC-2021-Microsoft-Word-Integration)
   - [GSoc 2019 - Bidirectional Integration — Paper Writing — LaTeX and JabRef 5.0](https://gist.github.com/davidemdot/ca69c21081964d5d56cc18bae68251e3)
 - GSoC Archive
+  - [[GSoC 2025 ideas list]]
   - [[GSOC 2024 ideas list]]
   - [[GSoC 2022 - Apache Lucene Search]]
 - Release
