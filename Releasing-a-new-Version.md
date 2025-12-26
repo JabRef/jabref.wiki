@@ -164,6 +164,24 @@ One really needs to wait for snapcraft, because it relies on the build artifacts
 
 ## Spread the word
 
-1. Write a blog entry (at https://github.com/JabRef/blog.jabref.org/).
-2. Write a news entry at <https://discourse.jabref.org/c/news/5>
-3. Follow <https://github.com/JabRef/jabref/wiki/Information-update-after-a-release/>
+### Write blog entry
+
+Write a blog entry (at https://github.com/JabRef/blog.jabref.org/).
+
+To get the list of contributors, use [github-contributors-list](https://github.com/koppor/github-contributors-list)
+
+1. `jbang gcl@koppor/github-contributors-list --repository JabRef/jabref c:\git-repositories\jabref --startrevision=v6.0-alpha.3 --endrevision=v6.0-alpha.4 --cols 4 --filter="apps/dependabot,apps/githubactions,Github-Action-Bot,dependabot[bot],dependabot,ThiloteE,koppor,calixtus,Siedlerchr,tobiasdiez,but,k3KAW8Pnf7mkmdSMPHz27,HoussemNasri,github-actions[bot],github-advanced-security[bot],junie-eap[bot],jetbrains-junie[bot],Subhramit Basu,Ruslan,gradle-update-robot"`
+2. Copy and paste the Markdown
+3. Preview
+4. Double check with <https://github.com/JabRef/jabref/graphs/contributors?from=2023-09-02&to=2023-10-22&type=c>
+5. Double check with merged PRs: <https://github.com/JabRef/jabref/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Amerged>. On 2023-10-22 (when the JavaScript-variant was used), contributors with PRs being merged on the release date did not show up. Example: <https://github.com/JabRef/jabref/pull/10497>
+
+See <https://blog.jabref.org/#december-18-2022-%E2%80%93-%F0%9F%8E%84-jabref-5-8-release-%F0%9F%8E%84> for an example for the list of contributors.
+
+### Write news entry
+
+Write a news entry at <https://discourse.jabref.org/c/news/5>
+
+### Follow-up
+
+Follow <https://github.com/JabRef/jabref/wiki/Information-update-after-a-release/>
