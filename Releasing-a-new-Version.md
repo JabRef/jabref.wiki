@@ -173,7 +173,7 @@ To get the list of contributors, use [github-contributors-list](https://github.c
 #### Generate Markdown
 
 ```terminal
-jbang gcl@koppor/github-contributors-list --repository JabRef/jabref c:\git-repositories\jabref --startrevision=v6.0-alpha.3 --endrevision=v6.0-alpha.4 --cols 4 --filter="apps/dependabot,apps/githubactions,Github-Action-Bot,dependabot[bot],dependabot,ThiloteE,koppor,calixtus,Siedlerchr,tobiasdiez,btut,InAnYan,k3KAW8Pnf7mkmdSMPHz27,HoussemNasri,subhramit,palukku,github-actions[bot],github-advanced-security[bot],junie-eap[bot],jetbrains-junie[bot],qodo-code-review,qodo-free-for-open-source-projects,gradle-update-robot,kopp,aikido-autofix,renovate-bot"
+jbang gcl@koppor/github-contributors-list --repository JabRef/jabref c:\git-repositories\jabref --startrevision=v6.0-alpha.3 --endrevision=v6.0-alpha.4 --cols 4 --filter="apps/dependabot,apps/githubactions,Github-Action-Bot,dependabot[bot],dependabot,ThiloteE,koppor,calixtus,Siedlerchr,tobiasdiez,btut,InAnYan,k3KAW8Pnf7mkmdSMPHz27,HoussemNasri,subhramit,palukku,github-actions[bot],github-advanced-security[bot],junie-eap[bot],junie-agent,jetbrains-junie[bot],qodo-code-review,qodo-free-for-open-source-projects,gradle-update-robot,kopp,aikido-autofix,renovate-bot"
 ```
 
 #### Put Markdown into blog entry
