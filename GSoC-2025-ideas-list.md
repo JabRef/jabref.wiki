@@ -1,3 +1,5 @@
+> **Find recent GSoC @ JabRef at https://jabref.github.io/GSoC/**
+
 # JabRef in Google Summer of Code 2025
 
 JabRef is a powerful, open-source, cross-platform citation and reference management tool designed to help researchers stay organized and efficient. With JabRef, you can effortlessly collect, organize, and manage your literature sources, giving you more time to focus on what truly matters: your research.
