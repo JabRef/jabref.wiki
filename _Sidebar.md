@@ -7,6 +7,7 @@
 - Development
     - Please go to our devdocs at https://devdocs.jabref.org
 - Completed "Google Summer of Code" (GSoC) projects
+  - [Summer 2026 - Improving Systematic Literature Review (SLR) Support](https://github.com/JabRef/jabref/wiki/Summer-2026-SLR-Raw-Query-Routing-and-Reproducibility)
   - [GSoC 2025 ‐ Git Support for JabRef](https://github.com/JabRef/jabref/wiki/GSoC-2025-%E2%80%90-Git-Support-for-JabRef)
   - [GSoC 2025 - LSP](https://github.com/JabRef/jabref/wiki/GSoC-2025-%E2%80%90-LSP)
   - [GSoC 2025 - Walkthrough and Welcome Tab](https://github.com/JabRef/jabref/wiki/GSoC-2025-%E2%80%90-Walkthrough-and-Welcome-Tab)
