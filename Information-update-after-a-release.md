@@ -5,6 +5,7 @@ The place that should be checked after a release are the following:
 ## Maintained by JabRef developers
 
 - https://www.jabref.org (automatic update in place)
+  - Run the [Update download manifest](https://github.com/JabRef/jabref-website/actions/workflows/update-download-manifest.yml) workflow after publishing the release so the static website serves its direct download links immediately.
 - https://blog.jabref.org (for announcement)
 - https://discourse.jabref.org (for announcement)
 - https://github.com/JabRef/user-documentation/blob/main/en/installation.md
