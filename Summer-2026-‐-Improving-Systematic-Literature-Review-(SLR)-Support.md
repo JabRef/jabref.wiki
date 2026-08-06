@@ -82,7 +82,7 @@ The work spanned a v2 `study.yml` schema redesign, a routing layer that dispatch
 
 ## Things we learned
 
-This project taught us a lot of valuable things which cannot be listed all at once, yet the most important lessons to be highlighted would include getting familiar with SLR reviews, getting proficient in the SLR component of the codebase, collaborating on a project and working as a team, reviewing Pull Requests, understanding fall backs of specific architectural decisions and choosing the best scenario possible, proficiency in writing JUnit tests and a lot more.
+This project taught us a lot of valuable things which cannot be listed all at once, yet the most important lessons to be highlighted would include getting familiar with the process of Systematic Literature Review, getting proficient in the SLR component of the codebase, collaborating on a project and working as a team, reviewing Pull Requests, understanding fall backs of specific architectural decisions and choosing the best scenario possible, proficiency in writing JUnit tests and a lot more.
 
 ## Thanks
 
