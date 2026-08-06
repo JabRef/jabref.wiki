@@ -8,7 +8,7 @@
 | Primary repository | [JabRef/jabref](https://github.com/JabRef/jabref) |
 | Project name | Systematic Literature Review: Raw Query Routing & Reproducible Search |
 | Mentors | [@koppor](https://github.com/koppor), [@subhramit](https://github.com/subhramit), [@Siedlerchr](https://github.com/Siedlerchr), [@calixtus](https://github.com/calixtus) |
-| Project page | https://jabref.github.io/GSoC/posts/slr/ |
+| Project page | [JabRef Project Page](https://jabref.github.io/GSoC/posts/slr) |
 | Status | Done |
 
 ## Project summary
