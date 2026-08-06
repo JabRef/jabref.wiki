@@ -117,8 +117,8 @@ This experience helped me become familiar with best practices for contributing t
 - Building features from scratch: Integrating OCR into JabRef is a new feature in JabRef, most of the PRs were adding new lines and removing only a very small number of lines.
 - Subprocesses: Gained a good understanding of subprocesses, as all the engines added are using CLI commands. Working with subprocesses gave me a lot of experience handling process exceptions and knowing when and how to destroy a process.
 - Multithreading and performance optimization: Learned how to separate the OCR process from the UI thread through "Background tasks" to enhance performance, avoiding UI freezes during these operations.
-- Working with JSON: To embed text from Docling's output, I had to learn how to parse a JSON file, this was the first time for me to work with JSON, and I gained fundamental knowledge about how to parse a JSON file through a Java code.
-- Embedding text into PDF: After parsing text from the JSON file, I had to embed the extracted text into the PDF file, this was the first time I manipulated a PDF file through Java code, I learned how to embed text using Apache PDFBox, and learned how it handles a PDF file.
+- Working with JSON: To embed text from Docling's output, I had to learn how to parse a JSON file. This was the first time I worked with JSON, and I gained fundamental knowledge about how to parse a JSON file through Java code.
+- Embedding text into PDF: After parsing text from the JSON file, I had to embed the extracted text into the PDF file. This was the first time I manipulated a PDF file through Java code. I learned how to embed text using Apache PDFBox and learned how it handles a PDF file.
 - Debugging: Gained significant experience in identifying and fixing bugs, both within JabRef's codebase and external libraries.
 
 Special thanks to my mentors [@InAnYan](https://github.com/InAnYan/) and [@subhramit](https://github.com/subhramit) for their guidance and support throughout the project. Without their mentorship, I wouldn't have been able to complete the project.
