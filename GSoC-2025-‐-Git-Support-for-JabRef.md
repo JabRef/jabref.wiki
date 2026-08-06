@@ -3,7 +3,7 @@
 | Field                  | Information                                                                                                                                                                           |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Student**            | [Wanling Fu](https://github.com/wanling0000)                                                                                                                                          |
-| **Organization**       | [JabRef e.V.](https://verein.jabref.org/)                                                                                                                                                |
+| **Organization**       | [JabRef e.V.](https://www.jabref.org/)                                                                                                                                                |
 | **Primary repository** | [JabRef/Jabref](https://github.com/JabRef/jabref)                                                                                                                                     |
 | **Project name**       | Git Support for JabRef                                                                                                                                                                |
 | **Project mentors**    | [@koppor](https://github.com/koppor/), [@subhramit](https://github.com/subhramit), [@InAnYan](https://github.com/InAnYan), [@calixtus](https://github.com/calixtus), [@Siedlerchr](https://github.com/Siedlerchr) |
