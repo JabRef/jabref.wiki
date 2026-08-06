@@ -73,35 +73,35 @@ Also, this PR removes the path auto-detect button and runs the auto-detection au
 
 ### Performing OCR
 
-<img width="1335" height="636" alt="perform-ocr" src="https://github.com/user-attachments/assets/5c44db76-8478-4aad-80a6-89ad7ac65e3e" />
+![Perform OCR](https://github.com/user-attachments/assets/5c44db76-8478-4aad-80a6-89ad7ac65e3e)
 
 ### Original and OCRed files 
 
-<img width="960" height="201" alt="original-and-ocred-files" src="https://github.com/user-attachments/assets/a644cf68-e318-4a8e-9c7f-06d6d65cdc57" />
+![Original and OCRed files](https://github.com/user-attachments/assets/a644cf68-e318-4a8e-9c7f-06d6d65cdc57)
 
 ### Original and OCRed file comparison
 
-<img width="2560" height="1552" alt="comparison-between-original-and-ocred-file" src="https://github.com/user-attachments/assets/c5dc7aae-2479-4c98-96b9-3732b4da2371" />
+![Original and OCRed file comparison](https://github.com/user-attachments/assets/c5dc7aae-2479-4c98-96b9-3732b4da2371)
 
 ### OCR preferences
 
-<img width="1722" height="1142" alt="ocr-preferences" src="https://github.com/user-attachments/assets/07372409-bb2b-4323-9e18-38ba71df6747" />
+![OCR preferences](https://github.com/user-attachments/assets/07372409-bb2b-4323-9e18-38ba71df6747)
 
 ### OCR engine selection preference
 
-<img width="1338" height="126" alt="ocr-engine-selection-dropdown" src="https://github.com/user-attachments/assets/9a9f9e3e-10e4-440e-a780-bb3e7bb876be" />
+![OCR engine selection preference](https://github.com/user-attachments/assets/9a9f9e3e-10e4-440e-a780-bb3e7bb876be)
 
 ### Engine path text field
 
-<img width="1297" height="76" alt="text-field-for-engine-path" src="https://github.com/user-attachments/assets/7838c81e-8b20-4b31-9fdd-13aa857e8609" />
+![Engine path text field](https://github.com/user-attachments/assets/7838c81e-8b20-4b31-9fdd-13aa857e8609)
 
 ### Browse engine button
 
-<img width="1542" height="101" alt="browse-engine-path-button" src="https://github.com/user-attachments/assets/235fd71b-7050-44b9-8284-1390d10215ec" />
+![Browse engine path button](https://github.com/user-attachments/assets/235fd71b-7050-44b9-8284-1390d10215ec)
 
 ### Options for handling existing text
 
-<img width="1381" height="310" alt="ocr-options-for-handling-of-pre-existing-text" src="https://github.com/user-attachments/assets/6bf06490-61e0-455e-9c64-83794cdbf786" />
+![OCR options for handling of pre existing text](https://github.com/user-attachments/assets/6bf06490-61e0-455e-9c64-83794cdbf786)
 
 ---
 
