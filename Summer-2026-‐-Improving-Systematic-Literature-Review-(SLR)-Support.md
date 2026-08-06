@@ -4,10 +4,10 @@
 | | |
 |---|---|
 | Contributors | [@faneeshh](https://github.com/faneeshh), [@LoayTarek5](https://github.com/LoayTarek5) |
-| Organization | JabRef e.V. |
+| Organization | [JabRef e.V.](https://www.jabref.org) |
 | Primary repository | [JabRef/jabref](https://github.com/JabRef/jabref) |
 | Project name | Systematic Literature Review: Raw Query Routing & Reproducible Search |
-| Mentors | [@koppor](https://github.com/koppor), [@subhramit](https://github.com/subhramit), [@Siedlerchr](https://github.com/Siedlerchr), [@calixtus](https://github.com/calixtus) |
+| Project mentors | [@koppor](https://github.com/koppor), [@subhramit](https://github.com/subhramit), [@Siedlerchr](https://github.com/Siedlerchr), [@calixtus](https://github.com/calixtus) |
 | Project page | [JabRef Project Page](https://jabref.github.io/GSoC/posts/slr) |
 | Status | Done |
 
