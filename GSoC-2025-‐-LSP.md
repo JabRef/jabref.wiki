@@ -1,7 +1,7 @@
 |                          |                                                                                                                                   |
 |--------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 | **Student**              | [Philip](https://github.com/palukku)                                                                                              |
-| **Organization**         | [JabRef e.V.](https://verein.jabref.org/)                                                                                         |
+| **Organization**         | [JabRef e.V.](https://www.jabref.org/)                                                                                         |
 | **Primary repositories** | [JabRef/jabref](https://github.com/JabRef/jabref) & [JabRef/lsp-vscode-extension](https://github.com/JabRef/lsp-vscode-extension) |
 | **Project name**         | JabRef for Visual Studio Code (JabRef4VSCode)                                                                                     |
 | **Project mentors**      | [@koppor](https://github.com/koppor), [@InAnYan](https://github.com/InAnYan), [@subhramit](https://github.com/subhramit)          |
