@@ -28,6 +28,8 @@ The work spanned a v2 `study.yml` schema redesign, a routing layer that dispatch
 - Rate-limiting hardening on CrossRef and DOAJ fetchers to eliminate CI flakiness from 429 responses.
 - A [developer how-to](https://github.com/JabRef/jabref/blob/main/docs/code-howtos/slr.md) covering the architecture, and a [blog post](https://github.com/JabRef/blog.jabref.org/pull/148) walking researchers through the feature end-to-end with GIFs.
 
+<img width="651" height="762" alt="image" src="https://github.com/user-attachments/assets/58f10c6f-8fb3-4200-8397-bce559aeeaf4" />
+
 ## Pull requests
 
 ### Foundation
