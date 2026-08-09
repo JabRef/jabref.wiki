@@ -83,6 +83,10 @@ Also, this PR removes the path auto-detect button and runs the auto-detection au
 
 #### [#15110](https://github.com/JabRef/jabref/pull/15110) - Refined the "Select files to import" page in "Search for unlinked local files" dialog
 
+#### [#15159](https://github.com/JabRef/jabref/pull/15159) - Added reading and writing with JSON for save actions metadata
+
+#### [#15267](https://github.com/JabRef/jabref/pull/15267) - Made the empty cells in the Original entry selectable in multiwaymerge
+
 ---
 
 ## Code statistics
@@ -163,6 +167,6 @@ This experience helped me become familiar with best practices for contributing t
 - Embedding text into PDF: After parsing text from the JSON file, I had to embed the extracted text into the PDF file. This was the first time I manipulated a PDF file through Java code. I learned how to embed text using Apache PDFBox and learned how it handles a PDF file.
 - Debugging: Gained significant experience in identifying and fixing bugs, both within JabRef's codebase and external libraries.
 
-Special thanks to my mentors [@InAnYan](https://github.com/InAnYan/) and [@subhramit](https://github.com/subhramit) for their guidance and support throughout the project. Without their mentorship, I wouldn't have been able to complete the project. Also huge thanks to the maintainers of [@OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) and [@Docling](https://github.com/docling-project/docling)
+Special thanks to my mentors [@InAnYan](https://github.com/InAnYan/) and [@subhramit](https://github.com/subhramit) for their guidance and support throughout the project. Without their mentorship, I wouldn't have been able to complete the project. Also huge thanks to the maintainers of [@OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) and [@Docling](https://github.com/docling-project/docling).
 
 ---
