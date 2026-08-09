@@ -170,3 +170,6 @@ This experience helped me become familiar with best practices for contributing t
 Special thanks to my mentors [@InAnYan](https://github.com/InAnYan/) and [@subhramit](https://github.com/subhramit) for their guidance and support throughout the project. Without their mentorship, I wouldn't have been able to complete the project. Also huge thanks to the maintainers of [@OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) and [@Docling](https://github.com/docling-project/docling).
 
 ---
+
+## Blog post
+You can check out the blog post [here](https://blog.jabref.org/2026/08/09/OCR-integration-in-JabRef/).
