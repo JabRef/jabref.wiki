@@ -14,70 +14,70 @@
 ### Pull Requests to *main* branch:
 
 ###### Scope - GSoC
-[#15946](https://github.com/JabRef/jabref/pull/15706)
+#### [#15946](https://github.com/JabRef/jabref/pull/15706)
 
-[#15735](https://github.com/JabRef/jabref/pull/15735)
+#### [#15735](https://github.com/JabRef/jabref/pull/15735)
 
-[#15735](https://github.com/JabRef/jabref/pull/15747)
+#### [#15735](https://github.com/JabRef/jabref/pull/15747)
 
-[#15867](https://github.com/JabRef/jabref/pull/15867)
+#### [#15867](https://github.com/JabRef/jabref/pull/15867)
 
-[#16210](https://github.com/JabRef/jabref/pull/15907)
+#### [#16210](https://github.com/JabRef/jabref/pull/15907)
 
-[#15946](https://github.com/JabRef/jabref/pull/15946)
+#### [#15946](https://github.com/JabRef/jabref/pull/15946)
 
-[#15994](https://github.com/JabRef/jabref/pull/15994)
+#### [#15994](https://github.com/JabRef/jabref/pull/15994)
 
-[#16025](https://github.com/JabRef/jabref/pull/16025)
+#### [#16025](https://github.com/JabRef/jabref/pull/16025)
 
-[#16199](https://github.com/JabRef/jabref/pull/16199)
+#### [#16199](https://github.com/JabRef/jabref/pull/16199)
 
-[#16210](https://github.com/JabRef/jabref/pull/16210)
+#### [#16210](https://github.com/JabRef/jabref/pull/16210)
 
-[#16230](https://github.com/JabRef/jabref/pull/16230)
+#### [#16230](https://github.com/JabRef/jabref/pull/16230)
 
-[#16282](https://github.com/JabRef/jabref/pull/16282)
+#### [#16282](https://github.com/JabRef/jabref/pull/16282)
 
-[#16355](https://github.com/JabRef/jabref/pull/16355)
+#### [#16355](https://github.com/JabRef/jabref/pull/16355)
 
-[#16358](https://github.com/JabRef/jabref/pull/16358)
+#### [#16358](https://github.com/JabRef/jabref/pull/16358)
 
-[#16372](https://github.com/JabRef/jabref/pull/16368)
+#### [#16372](https://github.com/JabRef/jabref/pull/16368)
 
-[#16372](https://github.com/JabRef/jabref/pull/16372)
+#### [#16372](https://github.com/JabRef/jabref/pull/16372)
 
-[#16398](https://github.com/JabRef/jabref/pull/16398)
+#### [#16398](https://github.com/JabRef/jabref/pull/16398)
 
-[#16420](https://github.com/JabRef/jabref/pull/16420)
+#### [#16420](https://github.com/JabRef/jabref/pull/16420)
 
-[#16461](https://github.com/JabRef/jabref/pull/16457)
+#### [#16461](https://github.com/JabRef/jabref/pull/16457)
 
-[#16461](https://github.com/JabRef/jabref/pull/16461)
+#### [#16461](https://github.com/JabRef/jabref/pull/16461)
 
-[#16517](https://github.com/JabRef/jabref/pull/16517)
+#### [#16517](https://github.com/JabRef/jabref/pull/16517)
 
 ###### Before GSoC
-[#15167](https://github.com/JabRef/jabref/pull/15107)
+#### [#15167](https://github.com/JabRef/jabref/pull/15107)
 
-[#15167](https://github.com/JabRef/jabref/pull/15167)
+#### [#15167](https://github.com/JabRef/jabref/pull/15167)
 
-[#15242](https://github.com/JabRef/jabref/pull/15168)
+#### [#15242](https://github.com/JabRef/jabref/pull/15168)
 
-[#15242](https://github.com/JabRef/jabref/pull/15242)
+#### [#15242](https://github.com/JabRef/jabref/pull/15242)
 
-[#15248](https://github.com/JabRef/jabref/pull/15248)
+#### [#15248](https://github.com/JabRef/jabref/pull/15248)
 
-[#15316](https://github.com/JabRef/jabref/pull/15290)
+#### [#15316](https://github.com/JabRef/jabref/pull/15290)
 
-[#15316](https://github.com/JabRef/jabref/pull/15316)
+#### [#15316](https://github.com/JabRef/jabref/pull/15316)
 
-[#15381](https://github.com/JabRef/jabref/pull/15381)
+#### [#15381](https://github.com/JabRef/jabref/pull/15381)
 
-[#15437](https://github.com/JabRef/jabref/pull/15437)
+#### [#15437](https://github.com/JabRef/jabref/pull/15437)
 
-[#15463](https://github.com/JabRef/jabref/pull/15463)
+#### [#15463](https://github.com/JabRef/jabref/pull/15463)
 
-[#15538](https://github.com/JabRef/jabref/pull/15538)
+#### [#15538](https://github.com/JabRef/jabref/pull/15538)
 
 ### Screenshots
 
