@@ -25,8 +25,19 @@
 ### Screenshots
 
 
+
+
 ## Challenges and learning highlights
 
+
+## Code statistics
+
+|        Changes        | **During GSoC** |      **All**        |
+|-----------------------|-----------------|---------------------|
+| **(+) Lines added**   |      5725       |        7921         |
+| **(-) Lines removed** |      1301       |        1530         |  
+  
+Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits?author=pluto-han) to JabRef (main).
 
 ## Blog post
 
