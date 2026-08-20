@@ -40,4 +40,4 @@
 Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits?author=pluto-han) to JabRef (main).
 
 ## Blog post
-
+You can check out the blog post [to be added](xx).
