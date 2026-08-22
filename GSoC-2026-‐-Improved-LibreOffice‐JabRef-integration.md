@@ -25,13 +25,34 @@ This project improves the existing LibreOffice/OpenOffice integration with a foc
 ###### Scope - GSoC
 #### [#15867](https://github.com/JabRef/jabref/pull/15867) - JabRef-Zotero Compatibility - A (Support for "Article")
 
+Highlights:
+- Implemented support for CSL itme-type `journal-article`
+- Designed basic structure of CSL JSON parser and DTO
+
 #### [#15946](https://github.com/JabRef/jabref/pull/15946) - JabRef-Zotero Compatibility - B (Support other item types)
+
+Highlights:
+- Implemented support for other CSL itme-types
+- Added a class to store mappings between item types and their fields
 
 #### [#16210](https://github.com/JabRef/jabref/pull/16210) - JabRef-Zotero Compatibility - C (Insert jabref-entrytype into meta.xml)
 
+Highlights:
+- Added `jabref-entrytype` data to meta.xml to preserve JabRef entry types
+- Although reverted in [#16282](https://github.com/JabRef/jabref/pull/16282), it served as a reference for the implementation in [#16358](https://github.com/JabRef/jabref/pull/16358).
+
 #### [#16282](https://github.com/JabRef/jabref/pull/16282) - JabRef-Zotero Compatibility - D (Implement Zotero-parseable reference mark)
 
+Highlights:
+- Added Zotero-compatible reference marks and bibliography marks.
+- Introduced a preference for switching between JabRef-only and Zotero-compatible mode.
+- Added logic to link Zotero citations with matching entries in the JabRef library.
+
 #### [#16358](https://github.com/JabRef/jabref/pull/16358) - JabRef-Zotero Compatibility - E (Introduce operations on meta.xml)
+
+Highlights:
+- Added support for reading and inserting user preferences stored in meta.xml.
+- Enabled JabRef to detect and synchronize the citation style used by Zotero, and vice versa.
 
 #### [#15706](https://github.com/JabRef/jabref/pull/15706) - Cite multiple entries as a single citation for CSL in-text
 
@@ -88,10 +109,9 @@ This project improves the existing LibreOffice/OpenOffice integration with a foc
 
 #### [#15538](https://github.com/JabRef/jabref/pull/15538) - Fix failed test on Windows
 
-### Screenshots
-
-
-
+### Demos
+#### cxcxxxxx
+![das](https://github.com/user-attachments/assets/7a01a4c8-3c03-4a05-bef3-278a8c6bb115)
 
 ## Challenges and learning highlights
 
