@@ -119,6 +119,10 @@ Highlights:
 #### Footnote citations
 <img width="1000" height="500" alt="footnote" src="https://github.com/user-attachments/assets/c9ad329e-b219-476e-b4e9-8081c94246f7" />
 
+## Future work
+- Currently, only the fields of commonly used entry types are fully supported. I plan to extend support to fields of additional entry types
+- I plan to refactor code in OpenOffice component, in order to improve readability and extensibility
+- Rework the settings in OpenOffice component
 
 ## Challenges and learning highlights
 
@@ -134,3 +138,5 @@ Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits
 
 ## Blog post
 You can check out the blog post [to be added](xx).
+
+## Thanks
