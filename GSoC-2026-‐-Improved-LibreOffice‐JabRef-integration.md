@@ -110,8 +110,15 @@ Highlights:
 #### [#15538](https://github.com/JabRef/jabref/pull/15538) - Fix failed test on Windows
 
 ### Demos
-#### cxcxxxxx
-![das](https://github.com/user-attachments/assets/7a01a4c8-3c03-4a05-bef3-278a8c6bb115)
+#### Read and insert Zotero-style reference mark
+<img width="1000" height="500" alt="cite" src="https://github.com/user-attachments/assets/ee7d17e9-a69e-4494-894e-6ceed5ab2ebd" />
+
+#### Synchronize styles
+<img width="1000" height="500" alt="style" src="https://github.com/user-attachments/assets/0e4b53b9-8bdd-4839-b202-d76a9fcdd449" />
+
+#### Footnote citations
+<img width="1000" height="500" alt="footnote" src="https://github.com/user-attachments/assets/c9ad329e-b219-476e-b4e9-8081c94246f7" />
+
 
 ## Challenges and learning highlights
 
