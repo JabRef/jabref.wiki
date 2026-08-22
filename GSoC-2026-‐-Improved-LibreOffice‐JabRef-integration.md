@@ -13,11 +13,11 @@ A previous [GSoC project](https://github.com/JabRef/jabref/wiki/GSoC-2024-%E2%80
 Project meta issue - [(#15869)](https://github.com/JabRef/jabref/issues/15869).
 
 This project improves the existing LibreOffice/OpenOffice integration with a focus on Zotero compatibility and citation handling in five main areas:
-- Supporting documents containing citations inserted by Zotero
-- Generating Zotero-compatible citations that can be recognized by Zotero
-- Synchronizing citation styles between JabRef and Zotero-compatible documents
-- Ensuring consistent ordering of numeric citations in both the main text and footnotes
-- Extending integration settings to provide users with more configuration options
+- Supporting documents containing citations inserted by Zotero.
+- Generating Zotero-compatible citations that can be recognized by Zotero.
+- Synchronizing citation styles between JabRef and Zotero-compatible documents.
+- Ensuring consistent ordering of numeric citations in both the main text and footnotes.
+- Extending integration settings to provide users with more configuration options.
 
 
 ### Pull Requests to *main* branch:
@@ -26,19 +26,19 @@ This project improves the existing LibreOffice/OpenOffice integration with a foc
 #### [#15867](https://github.com/JabRef/jabref/pull/15867) - JabRef-Zotero Compatibility - A (Support for "Article")
 
 Highlights:
-- Implemented support for CSL itme-type `journal-article`
-- Designed basic structure of CSL JSON parser and DTO
+- Implemented support for CSL itme-type `journal-article`.
+- Designed basic structure of CSL JSON parser and DTO.
 
 #### [#15946](https://github.com/JabRef/jabref/pull/15946) - JabRef-Zotero Compatibility - B (Support other item types)
 
 Highlights:
-- Implemented support for other CSL itme-types
-- Added a class to store mappings between item types and their fields
+- Implemented support for other CSL itme-types.
+- Added a class to store mappings between item types and their fields.
 
 #### [#16210](https://github.com/JabRef/jabref/pull/16210) - JabRef-Zotero Compatibility - C (Insert jabref-entrytype into meta.xml)
 
 Highlights:
-- Added `jabref-entrytype` data to meta.xml to preserve JabRef entry types
+- Added `jabref-entrytype` data to meta.xml to preserve JabRef entry types.
 - Although reverted in [#16282](https://github.com/JabRef/jabref/pull/16282), it served as a reference for the implementation in [#16358](https://github.com/JabRef/jabref/pull/16358).
 
 #### [#16282](https://github.com/JabRef/jabref/pull/16282) - JabRef-Zotero Compatibility - D (Implement Zotero-parseable reference mark)
@@ -120,20 +120,20 @@ Highlights:
 <img width="1100" height="500" alt="footnote" src="https://github.com/user-attachments/assets/c9ad329e-b219-476e-b4e9-8081c94246f7" />
 
 ## Future work
-- Currently, only the fields of commonly used entry types are fully supported. I plan to extend support to fields of additional entry types
-- I plan to refactor code in OpenOffice component, in order to improve readability and extensibility
-- Rework the settings in OpenOffice component
+- Currently, only the fields of commonly used entry types are fully supported. I plan to extend support to fields of additional entry types.
+- I plan to refactor code in OpenOffice component, in order to improve readability and extensibility.
+- Rework the settings in OpenOffice component.
 
 ## Challenges and learning highlights
 Following are the main challenges that I encountered duriung the project:
-- It was difficult to choose a proper mapping method between JabRef's entry type and CSL JSON's item-type. I tested and examined every methods and finally chose [citation-js](https://github.com/citation-js/citation-js)'s mapping (see [ADR-64](https://github.com/JabRef/jabref/blob/main/docs/decisions/0064-use-citation-js-mapping.md) )
+- It was difficult to choose a proper mapping method between JabRef's entry type and CSL JSON's item-type. I tested and examined every methods and finally chose [citation-js](https://github.com/citation-js/citation-js)'s mapping. (see [ADR-64](https://github.com/JabRef/jabref/blob/main/docs/decisions/0064-use-citation-js-mapping.md) )
 - Deciding whether to add a preference for Zotero-compatiblity mode or not.
-- Understanding Zotero's citation logic and how it is implemented in the codebase, and then adapting our code to work with Zotero's logic
-- Understanding the use of LibreOffice's UNO API 
+- Understanding Zotero's citation logic and how it is implemented in the codebase, and then adapting our code to work with Zotero's logic.
+- Understanding the use of LibreOffice's UNO API.
 
 Through overcoming these challenges, I learned much valuable experience in software development, especially:
 1. How to investigate a bug or an unfamiliar codebase by adding and tracing logs.
-2. LibreOffice programming in Java
+2. LibreOffice programming in Java.
 3. Communicating and collaborate with a team.
 4. How to use clear and academic language in documentations and code reviews.
 
