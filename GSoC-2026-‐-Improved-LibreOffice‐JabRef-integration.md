@@ -8,76 +8,85 @@
 | __Status__             | WIP                                                                                                    |
 
 ## Project summary
+A previous [GSoC project](https://github.com/JabRef/jabref/wiki/GSoC-2024-%E2%80%90-Improved-CSL-Support-(and-more-LibreOffice%E2%80%90JabRef-integration-enhancements)) introduced CSL support for JabRef's LibreOffice/OpenOffice integration, making the component more comprehensive and versatile. However, interoperability with other reference management software, such as [Zotero](https://www.zotero.org/), was still limited. Several issues also remained unresolved, including incorrect ordering of numeric citations in footnotes.
 
+Project meta issue - [(#15869)](https://github.com/JabRef/jabref/issues/15869).
+
+This project improves the existing LibreOffice/OpenOffice integration with a focus on Zotero compatibility and citation handling in five main areas:
+- Supporting documents containing citations inserted by Zotero
+- Generating Zotero-compatible citations that can be recognized by Zotero
+- Synchronizing citation styles between JabRef and Zotero-compatible documents
+- Ensuring consistent ordering of numeric citations in both the main text and footnotes
+- Extending integration settings to provide users with more configuration options
 
 
 ### Pull Requests to *main* branch:
 
 ###### Scope - GSoC
-#### [#15946](https://github.com/JabRef/jabref/pull/15706)
+#### [#15867](https://github.com/JabRef/jabref/pull/15867) - JabRef-Zotero Compatibility - A (Support for "Article")
 
-#### [#15735](https://github.com/JabRef/jabref/pull/15735)
+#### [#15946](https://github.com/JabRef/jabref/pull/15946) - JabRef-Zotero Compatibility - B (Support other item types)
 
-#### [#15735](https://github.com/JabRef/jabref/pull/15747)
+#### [#16210](https://github.com/JabRef/jabref/pull/16210) - JabRef-Zotero Compatibility - C (Insert jabref-entrytype into meta.xml)
 
-#### [#15867](https://github.com/JabRef/jabref/pull/15867)
+#### [#16282](https://github.com/JabRef/jabref/pull/16282) - JabRef-Zotero Compatibility - D (Implement Zotero-parseable reference mark)
 
-#### [#16210](https://github.com/JabRef/jabref/pull/15907)
+#### [#16358](https://github.com/JabRef/jabref/pull/16358) - JabRef-Zotero Compatibility - E (Introduce operations on meta.xml)
 
-#### [#15946](https://github.com/JabRef/jabref/pull/15946)
+#### [#15706](https://github.com/JabRef/jabref/pull/15706) - Cite multiple entries as a single citation for CSL in-text
 
-#### [#15994](https://github.com/JabRef/jabref/pull/15994)
+#### [#15728](https://github.com/JabRef/jabref/pull/15728) - Add cursor area awareness to CSL citations
 
-#### [#16025](https://github.com/JabRef/jabref/pull/16025)
+#### [#15735](https://github.com/JabRef/jabref/pull/15735) - Extract magic string to constant
 
-#### [#16199](https://github.com/JabRef/jabref/pull/16199)
+#### [#15907](https://github.com/JabRef/jabref/pull/15907) - ADR for entry type and item type mapping selection
 
-#### [#16210](https://github.com/JabRef/jabref/pull/16210)
+#### [#15994](https://github.com/JabRef/jabref/pull/15994) - Update entry type/field mapping
 
-#### [#16230](https://github.com/JabRef/jabref/pull/16230)
+#### [#16025](https://github.com/JabRef/jabref/pull/16025) - Add ADR for preference for the compatiblity mode
 
-#### [#16282](https://github.com/JabRef/jabref/pull/16282)
+#### [#16199](https://github.com/JabRef/jabref/pull/16199) - Add hyperlink in ADR
 
-#### [#16355](https://github.com/JabRef/jabref/pull/16355)
+#### [#16230](https://github.com/JabRef/jabref/pull/16230) - Add no-arg constructor
 
-#### [#16358](https://github.com/JabRef/jabref/pull/16358)
+#### [#16355](https://github.com/JabRef/jabref/pull/16355) - Update ADR title
 
-#### [#16372](https://github.com/JabRef/jabref/pull/16368)
+#### [#16368](https://github.com/JabRef/jabref/pull/16368) - Fix footnote ordering for non-jstyle style types
 
-#### [#16372](https://github.com/JabRef/jabref/pull/16372)
+#### [#16372](https://github.com/JabRef/jabref/pull/16372) - Add "add space before citation" option
 
-#### [#16398](https://github.com/JabRef/jabref/pull/16398)
+#### [#16398](https://github.com/JabRef/jabref/pull/16398) - Fix formatting issues with CSL styles
 
-#### [#16420](https://github.com/JabRef/jabref/pull/16420)
+#### [#16420](https://github.com/JabRef/jabref/pull/16420) - Add existing space-awareness to "add space after citation"
 
-#### [#16461](https://github.com/JabRef/jabref/pull/16457)
+#### [#16457](https://github.com/JabRef/jabref/pull/16457) - Add a space after insersion when there are no texts after a cursor
 
-#### [#16461](https://github.com/JabRef/jabref/pull/16461)
+#### [#16461](https://github.com/JabRef/jabref/pull/16461) - BetterOpenOffice - A [Optimize settings]
 
-#### [#16517](https://github.com/JabRef/jabref/pull/16517)
+#### [#16517](https://github.com/JabRef/jabref/pull/16517) - BetterOpenOffice - B [Reintroduce space after citations + Miscellaneous bug fixes]
 
 ###### Before GSoC
-#### [#15167](https://github.com/JabRef/jabref/pull/15107)
+#### [#15107](https://github.com/JabRef/jabref/pull/15107) - Fix: Prevent creating duplicate and empty entry type
 
-#### [#15167](https://github.com/JabRef/jabref/pull/15167)
+#### [#15167](https://github.com/JabRef/jabref/pull/15167) - Fix: Reset External File Type to default
 
-#### [#15242](https://github.com/JabRef/jabref/pull/15168)
+#### [#15168](https://github.com/JabRef/jabref/pull/15168) - Fix: Prevent creating empty or duplicate fields
 
-#### [#15242](https://github.com/JabRef/jabref/pull/15242)
+#### [#15242](https://github.com/JabRef/jabref/pull/15242) - Fix: Unable to remove multiline property from field
 
-#### [#15248](https://github.com/JabRef/jabref/pull/15248)
+#### [#15248](https://github.com/JabRef/jabref/pull/15248) - Fix: exception dialog shows up when moving sidepanel down/up
 
-#### [#15316](https://github.com/JabRef/jabref/pull/15290)
+#### [#15290](https://github.com/JabRef/jabref/pull/15290) - Enhance customization of entry types
 
-#### [#15316](https://github.com/JabRef/jabref/pull/15316)
+#### [#15316](https://github.com/JabRef/jabref/pull/15316) - Extract references from related work section (Part 1)
 
-#### [#15381](https://github.com/JabRef/jabref/pull/15381)
+#### [#15381](https://github.com/JabRef/jabref/pull/15381) - Embed in-text nature in reference marks for CSL citations
 
-#### [#15437](https://github.com/JabRef/jabref/pull/15437)
+#### [#15437](https://github.com/JabRef/jabref/pull/15437) - Persist citation nature in the CSL reference mark
 
-#### [#15463](https://github.com/JabRef/jabref/pull/15463)
+#### [#15463](https://github.com/JabRef/jabref/pull/15463) - Fix CSL files are not removed properly if already exist
 
-#### [#15538](https://github.com/JabRef/jabref/pull/15538)
+#### [#15538](https://github.com/JabRef/jabref/pull/15538) - Fix failed test on Windows
 
 ### Screenshots
 
