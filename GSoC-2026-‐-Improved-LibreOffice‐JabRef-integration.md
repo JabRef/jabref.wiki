@@ -150,4 +150,6 @@ Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits
 You can check out the blog post [to be added](xx).
 
 ## Thanks
+I sincerely thank my mentors [@Siedlerchr](https://github.com/Siedlerchr), [@subhramit](https://github.com/subhramit), [@ThiloteE](https://github.com/ThiloteE), [@k3KAW8Pnf7mkmdSMPHz27](https://github.com/k3KAW8Pnf7mkmdSMPHz27) for helping me understand the project and giving me guidance in each meetings. This project would not be completed without their technical support, detailed feedback and encouragement. 
 
+Specail thanks to maintainers of [citation-js](https://github.com/citation-js/citation-js) for their entry mapping.
