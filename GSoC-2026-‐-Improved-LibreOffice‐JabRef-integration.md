@@ -5,7 +5,7 @@
 | __Project name__       | Improved LibreOffice-JabRef integration                               |
 | __Project mentors__    | [@Siedlerchr](https://github.com/Siedlerchr), [@subhramit](https://github.com/subhramit), [@ThiloteE](https://github.com/ThiloteE), [@k3KAW8Pnf7mkmdSMPHz27](https://github.com/k3KAW8Pnf7mkmdSMPHz27)                                                                                          |
 | __Project page__       | [Google Summer of Code 2026 Project Page](https://summerofcode.withgoogle.com/programs/2026/projects/Aj2w4sr7) |
-| __Status__             | WIP                                                                                                    |
+| __Status__             | Complete                                                                                                 |
 
 ## Project summary
 A previous [GSoC project](https://github.com/JabRef/jabref/wiki/GSoC-2024-%E2%80%90-Improved-CSL-Support-(and-more-LibreOffice%E2%80%90JabRef-integration-enhancements)) introduced CSL support for JabRef's LibreOffice/OpenOffice integration, making the component more comprehensive and versatile. However, interoperability with other reference management software, such as [Zotero](https://www.zotero.org/), was still limited. Several issues also remained unresolved, including incorrect ordering of numeric citations in footnotes.
