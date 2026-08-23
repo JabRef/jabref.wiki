@@ -21,7 +21,7 @@ This project improves the existing LibreOffice/OpenOffice integration with a foc
 
 
 ### Pull Requests to *main* branch:
-###### PRs to another repositories - GSoC
+###### PRs to other repositories - GSoC
 #### [#344](https://github.com/michel-kraemer/citeproc-java/pull/344) (citeproc-java) - Add formatting attribute to support more bibliography styles
 
 #### [#269](https://github.com/citation-js/citation-js/pull/269) (citation-js) - Reformat json file
