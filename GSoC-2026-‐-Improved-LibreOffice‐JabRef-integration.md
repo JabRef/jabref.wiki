@@ -111,13 +111,13 @@ Highlights:
 
 ### Demos
 #### Read and insert Zotero-style reference mark
-<img width="1100" height="500" alt="cite" src="https://github.com/user-attachments/assets/ee7d17e9-a69e-4494-894e-6ceed5ab2ebd" />
+<img width="1200" height="500" alt="cite" src="https://github.com/user-attachments/assets/ee7d17e9-a69e-4494-894e-6ceed5ab2ebd" />
 
 #### Synchronize styles
-<img width="1100" height="500" alt="style" src="https://github.com/user-attachments/assets/0e4b53b9-8bdd-4839-b202-d76a9fcdd449" />
+<img width="1200" height="500" alt="style" src="https://github.com/user-attachments/assets/0e4b53b9-8bdd-4839-b202-d76a9fcdd449" />
 
 #### Footnote citations
-<img width="1100" height="500" alt="footnote" src="https://github.com/user-attachments/assets/c9ad329e-b219-476e-b4e9-8081c94246f7" />
+<img width="1200" height="500" alt="footnote" src="https://github.com/user-attachments/assets/c9ad329e-b219-476e-b4e9-8081c94246f7" />
 
 ## Future work
 - Currently, only the fields of commonly used entry types are fully supported. I plan to extend support to fields of additional entry types.
