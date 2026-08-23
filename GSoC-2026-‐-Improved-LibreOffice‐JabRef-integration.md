@@ -28,7 +28,7 @@ This project improves the existing LibreOffice/OpenOffice integration with a foc
 
 #### [#8172](https://github.com/citation-style-language/styles/pull/8172) (citation-style-language) - Fix typos in a variety of styles- #8172
 
-###### Scope - GSoC
+###### PRs to JabRef - GSoC
 #### [#15867](https://github.com/JabRef/jabref/pull/15867) - JabRef-Zotero Compatibility - A (Support for "Article")
 
 Highlights:
