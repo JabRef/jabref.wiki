@@ -120,22 +120,22 @@ Highlights:
 <img width="1400" height="500" alt="footnote" src="https://github.com/user-attachments/assets/c9ad329e-b219-476e-b4e9-8081c94246f7" />
 
 ## Future work
-- Currently, only the fields of commonly used entry types are fully supported. I plan to extend support to fields of additional entry types.
-- I plan to refactor code in OpenOffice component, in order to improve readability and extensibility.
+- Extend support to fields of more CSL item types. Currently, only the fields of commonly used types are fully supported. 
+- Refactor code in OpenOffice component, in order to improve readability and extensibility.
 - Rework the settings in OpenOffice component.
 
 ## Challenges and learning highlights
 Following are the main challenges that I encountered duriung the project:
-- It was difficult to choose a proper mapping method between JabRef's entry type and CSL JSON's item-type. I tested and examined every methods and finally chose [citation-js](https://github.com/citation-js/citation-js)'s mapping. (see [ADR-64](https://github.com/JabRef/jabref/blob/main/docs/decisions/0064-use-citation-js-mapping.md))
+- Choosing a proper mapping method between JabRef's entry type and CSL JSON's item-type. I tested and examined every methods and finally chose [citation-js](https://github.com/citation-js/citation-js)'s mapping. (see [ADR-64](https://github.com/JabRef/jabref/blob/main/docs/decisions/0064-use-citation-js-mapping.md))
 - Deciding whether to add a preference for Zotero-compatiblity mode or not.
 - Understanding Zotero's citation logic and how it is implemented in the codebase, and then adapting our code to work with Zotero's logic.
 - Understanding the use of LibreOffice's UNO API.
 
 Through overcoming these challenges, I learned much valuable experience in software development, especially:
-1. How to investigate a bug or an unfamiliar codebase by adding and tracing logs.
+1. Investigating a bug or an unfamiliar codebase by adding and tracing logs.
 2. LibreOffice programming in Java.
 3. Communicating and collaborating with a team.
-4. How to use clear and academic language in documentations and code reviews.
+4. Using clear and academic language in documentations and code reviews.
 
 ## Code statistics
 
