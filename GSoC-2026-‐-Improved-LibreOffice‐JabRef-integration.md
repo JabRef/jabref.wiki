@@ -153,7 +153,7 @@ Through overcoming these challenges, I learned much valuable experience in softw
 Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits?author=pluto-han) to JabRef (main).
 
 ## Blog post
-You can check out the blog post [to be added](xx).
+You can check out the blog post [here](https://blog.jabref.org/2026/08/15/Improved-LibreOffice-Intergration/).
 
 ## Thanks
 I would like to end this report by borrowing Boromir's famous line, with a small twist: "_One does not simply define interoperability._" This project was far from a straightforward journey, there were many decisions, twists and turns. So I sincerely thank my mentors [@Siedlerchr](https://github.com/Siedlerchr), [@subhramit](https://github.com/subhramit), [@ThiloteE](https://github.com/ThiloteE), [@k3KAW8Pnf7mkmdSMPHz27](https://github.com/k3KAW8Pnf7mkmdSMPHz27) for helping me understand the project and giving me guidance in each meetings. This project would not be completed without their technical support, detailed feedback and encouragement. 
