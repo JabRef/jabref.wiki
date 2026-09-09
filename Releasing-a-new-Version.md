@@ -2,10 +2,13 @@
 
 ## Pre-Conditions
 
+1. **Ensure that all maintainers have 6 hours time to check the commit taken for a release** - meaning: **nothing new on main if not approved by the majority of the maintainers**.
+  - Enforced by a pre-condtured workflow
+  - TBD: vetos w.r.t to alpha, beta, release
 1. Ensure that all tests are green
    1. Execute test locally to ensure everything (especially the fetchers) is working
    2. Some fetchers may not work due to licensing. See https://devdocs.jabref.org/advanced-reading/fetchers how to get keys. More fetchers are enabled locally than on the CI, because of rate limits.
-2. Ensure that Snapcraft is running. For instance, at release 5.10, the underlying Ubuntu image (20.04) was too old.
+1. Ensure that Snapcraft is running. For instance, at release 5.10, the underlying Ubuntu image (20.04) was too old.
 
 ## Prepare project files
 
