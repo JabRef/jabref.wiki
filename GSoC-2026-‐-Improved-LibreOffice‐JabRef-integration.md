@@ -20,9 +20,11 @@ This project improves the existing LibreOffice/OpenOffice integration with a foc
 - Extending integration settings to provide users with more configuration options.
 
 ### External tools
-#### [Zotero-JSON-Extractor](https://github.com/pluto-han/Zotero-JSON-Extractor) - I made this tool to extract the CSL JSON in the .odt file, so that I do not need to look for it manually. This saves a lot of time when doing tests.
+#### [Zotero-JSON-Extractor](https://github.com/pluto-han/Zotero-JSON-Extractor)
+I made this tool to extract the CSL JSON in the .odt file, so that I do not need to look for it manually. This saves a lot of time when doing tests.
 
-#### [Sim-PR-Lifier](https://github.com/pluto-han/Sim-PR-Lifier) - I made this tool to help me review my and other contributors' changes. It helps me to filter core changes, tests and documents, allowing me to focus on reviewing one specific type of change.
+#### [Sim-PR-Lifier](https://github.com/pluto-han/Sim-PR-Lifier)
+I made this tool to help me review my and other contributors' changes. It helps me to filter core changes, tests and documents, allowing me to focus on reviewing one specific type of change.
 
 ### Pull Requests to *main* branch:
 ###### PRs to other repositories - GSoC
