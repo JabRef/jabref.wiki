@@ -89,13 +89,13 @@ Highlights:
 #### [#16860](https://github.com/JabRef/jabref/pull/16860) - Move more openoffice setting to preference tab
 
 ###### Outside core scope
-#### [#16871](https://github.com/JabRef/jabref/pull/16871)- add subset search
+#### [#16871](https://github.com/JabRef/jabref/pull/16871) - add subset search
 
-#### [#16845](https://github.com/JabRef/jabref/pull/16845)- Select newly added entry
+#### [#16845](https://github.com/JabRef/jabref/pull/16845) - Select newly added entry
 
-#### [#16928](https://github.com/JabRef/jabref/pull/16928)- Align button in entry editor
+#### [#16928](https://github.com/JabRef/jabref/pull/16928) - Align button in entry editor
 
-#### [#16973](https://github.com/JabRef/jabref/pull/16973)- Improve Entry editor button ergonomics
+#### [#16973](https://github.com/JabRef/jabref/pull/16973) - Improve Entry editor button ergonomics
 
 ###### Upstream PRs in scope
 #### [#344](https://github.com/michel-kraemer/citeproc-java/pull/344) (citeproc-java) - Add formatting attribute to support more bibliography styles
