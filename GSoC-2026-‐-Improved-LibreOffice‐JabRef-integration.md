@@ -127,7 +127,7 @@ Highlights:
 
 #### [#15538](https://github.com/JabRef/jabref/pull/15538) - Fix failed test on Windows
 
-### Other tools developed during GSoC
+### Other tools developed during GSoC:
 #### [Zotero-JSON-Extractor](https://github.com/pluto-han/Zotero-JSON-Extractor)
 I made this tool to extract the CSL JSON in the .odt file, so that I do not need to look for it manually. This saves a lot of time when doing tests.
 
