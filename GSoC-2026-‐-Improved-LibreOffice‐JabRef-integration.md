@@ -167,8 +167,8 @@ Through overcoming these challenges, I learned much valuable experience in softw
 
 |        Changes        | **During GSoC** |      **All**        |
 |-----------------------|-----------------|---------------------|
-| **(+) Lines added**   |      5725       |        7921         |
-| **(-) Lines removed** |      1301       |        1530         |  
+| **(+) Lines added**   |      6301       |        8397         |
+| **(-) Lines removed** |      1457       |        1683         |  
   
 Here is a complete [list of my commits](https://github.com/JabRef/jabref/commits?author=pluto-han) to JabRef (main).
 
