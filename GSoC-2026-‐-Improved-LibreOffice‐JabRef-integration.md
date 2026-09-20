@@ -19,32 +19,18 @@ This project improves the existing LibreOffice/OpenOffice integration with a foc
 - Ensuring consistent ordering of numeric citations in both the main text and footnotes.
 - Extending integration settings to provide users with more configuration options.
 
-### External tools
-#### [Zotero-JSON-Extractor](https://github.com/pluto-han/Zotero-JSON-Extractor)
-I made this tool to extract the CSL JSON in the .odt file, so that I do not need to look for it manually. This saves a lot of time when doing tests.
-
-#### [Sim-PR-Lifier](https://github.com/pluto-han/Sim-PR-Lifier)
-I made this tool to help me review my and other contributors' changes. It helps me to filter core changes, tests and documents, allowing me to focus on reviewing one specific type of change.
-
 ### Pull Requests to *main* branch:
-###### PRs to other repositories - GSoC
-#### [#344](https://github.com/michel-kraemer/citeproc-java/pull/344) (citeproc-java) - Add formatting attribute to support more bibliography styles
-
-#### [#269](https://github.com/citation-js/citation-js/pull/269) (citation-js) - Reformat json file
-
-#### [#8172](https://github.com/citation-style-language/styles/pull/8172) (citation-style-language) - Fix typos in a variety of styles
-
-###### PRs to JabRef - GSoC
+###### Scope - GSoC
 #### [#15867](https://github.com/JabRef/jabref/pull/15867) - JabRef-Zotero Compatibility - A (Support for "Article")
 
 Highlights:
-- Implemented support for CSL itme-type `journal-article`.
+- Implemented support for CSL item-type `journal-article`.
 - Designed basic structure of CSL JSON parser and DTO.
 
 #### [#15946](https://github.com/JabRef/jabref/pull/15946) - JabRef-Zotero Compatibility - B (Support other item types)
 
 Highlights:
-- Implemented support for other CSL itme-types.
+- Implemented support for other CSL item-types.
 - Added a class to store mappings between item types and their fields.
 
 #### [#16210](https://github.com/JabRef/jabref/pull/16210) - JabRef-Zotero Compatibility - C (Insert jabref-entrytype into meta.xml)
@@ -98,6 +84,26 @@ Highlights:
 
 #### [#16517](https://github.com/JabRef/jabref/pull/16517) - BetterOpenOffice - B [Reintroduce space after citations + Miscellaneous bug fixes]
 
+#### [#16870]((https://github.com/JabRef/jabref/pull/16870))- Add infer style button
+
+#### [#16860](https://github.com/JabRef/jabref/pull/16860)- Move more openoffice setting to preference tab
+
+###### Outside core scope
+#### [#16871](https://github.com/JabRef/jabref/pull/16871)- add subset search
+
+#### [#16845](https://github.com/JabRef/jabref/pull/16845)- Select newly added entry
+
+#### [#16928](https://github.com/JabRef/jabref/pull/16928)- Align button in entry editor
+
+#### [#16973](https://github.com/JabRef/jabref/pull/16973)- Improve Entry editor button ergonomics
+
+###### Upstream PRs in scope
+#### [#344](https://github.com/michel-kraemer/citeproc-java/pull/344) (citeproc-java) - Add formatting attribute to support more bibliography styles
+
+#### [#269](https://github.com/citation-js/citation-js/pull/269) (citation-js) - Reformat json file
+
+#### [#8172](https://github.com/citation-style-language/styles/pull/8172) (citation-style-language) - Fix typos in a variety of styles
+
 ###### Before GSoC
 #### [#15107](https://github.com/JabRef/jabref/pull/15107) - Fix: Prevent creating duplicate and empty entry type
 
@@ -120,6 +126,14 @@ Highlights:
 #### [#15463](https://github.com/JabRef/jabref/pull/15463) - Fix CSL files are not removed properly if already exist
 
 #### [#15538](https://github.com/JabRef/jabref/pull/15538) - Fix failed test on Windows
+
+### Other tools developed during GSoC
+#### [Zotero-JSON-Extractor](https://github.com/pluto-han/Zotero-JSON-Extractor)
+I made this tool to extract the CSL JSON in the .odt file, so that I do not need to look for it manually. This saves a lot of time when doing tests.
+
+#### [Sim-PR-Lifier](https://github.com/pluto-han/Sim-PR-Lifier)
+I made this tool to help me review my and other contributors' changes. It helps me to filter core changes, tests and documents, allowing me to focus on reviewing one specific type of change.
+
 
 ### Demos
 #### Read and insert Zotero-style reference mark
