@@ -84,7 +84,7 @@ Highlights:
 
 #### [#16517](https://github.com/JabRef/jabref/pull/16517) - BetterOpenOffice - B [Reintroduce space after citations + Miscellaneous bug fixes]
 
-#### [#16870]((https://github.com/JabRef/jabref/pull/16870))- Add infer style button
+#### [#16870](https://github.com/JabRef/jabref/pull/16870)- Add infer style button
 
 #### [#16860](https://github.com/JabRef/jabref/pull/16860)- Move more openoffice setting to preference tab
 
