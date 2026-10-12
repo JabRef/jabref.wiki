@@ -1,5 +1,5 @@
 This page lists research articles and other sources where JabRef is discussed.
-Papers are referenced using [PanDoc's syntax](http://pandoc.org/README.html#citations).
+Papers are referenced using [PanDoc's syntax](https://pandoc.org/MANUAL.html#citation-syntax).
 
 Feel free to add something. We are open to suggestions for including tools in our build tool chain. E.g., for automatic evaluation of code quality.
 
