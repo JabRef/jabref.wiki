@@ -74,7 +74,10 @@ The work spanned a v2 `study.yml` schema redesign, a routing layer that dispatch
 ### Documentation
 
 - [#16441](https://github.com/JabRef/jabref/pull/16441): Add SLR documentation (developer how-to) *(@faneeshh)*
-- [JabRef/blog.jabref.org#148](https://github.com/JabRef/blog.jabref.org/pull/148): SLR Blog Post *(@faneeshh, reviewed by @LoayTarek5)*
+
+### Blog Post
+- You can check out the SLR blog post [here](https://blog.jabref.org/2026/08/01/systematic-literature-reviews-in-jabref/)
+- [JabRef/blog.jabref.org#148](https://github.com/JabRef/blog.jabref.org/pull/148): PR for the SLR Blog Post *(@faneeshh, reviewed by @LoayTarek5)*
 
 ## Future work
 
