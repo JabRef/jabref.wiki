@@ -9,6 +9,9 @@
    1. Execute test locally to ensure everything (especially the fetchers) is working
    2. Some fetchers may not work due to licensing. See https://devdocs.jabref.org/advanced-reading/fetchers how to get keys. More fetchers are enabled locally than on the CI, because of rate limits.
 1. Ensure that Snapcraft is running. For instance, at release 5.10, the underlying Ubuntu image (20.04) was too old.
+1. Download main build and check fetching ("Web fetchers") whether something is looking odd.
+
+Note: One can test a fresh Windows on Windows using [CustomSandbox](https://github.com/oOblik/CustomSandbox).
 
 ## Prepare project files
 
