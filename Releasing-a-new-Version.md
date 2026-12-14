@@ -73,23 +73,7 @@ Note: One can test a fresh Windows on Windows using [CustomSandbox](https://gith
 
 ## Publish Binaries
 
-1. FossHub (via developer account)
-
-    - It is very important to do that **BEFORE** GitHub, because of the auto update feature.
-    - Use tools/wget
-      - point to the binaries at the build artifacts of GitHub (the ones at https://builds.jabref.org/tag/v5.x also work)
-      - After the upload: adjust them under "files".
-    - (currently not working) Semi-automatic upload (see Tools - JSON on FossHub)
-      - adapt `upload-to-fosshub.json`
-      - POST it to <https://www.fosshub.com/JSTools/uploadJson>
-    - Manual upload:
-      - For each file:
-        - "Add File"
-        - Type: Select fitting type. E.g., "Windows Installer (32 bit)"
-        - Version: `v5.1`
-        - Drag file
-
-2. GitHub
+1. GitHub
 
    - Ensure that https://builds.jabref.org/tags/ contains a single tag directory only.
    - If an alpha/beta release was made, copy the binaries from `main` to the `tags` folder
@@ -101,7 +85,7 @@ Note: One can test a fresh Windows on Windows using [CustomSandbox](https://gith
     - Turn the draft into a public release
       -  Add CHANGELOG.md text to the GitHub release
 
-3. Snapcraft: Release to Ubuntu Store
+2. Snapcraft: Release to Ubuntu Store
    1. Ensure that the branch `main` was successfully build. `snapcraft.yml` points to <https://builds.jabref.org/main/>, which needs to contain the released version.
    1. Go to <https://snapcraft.io/jabref/builds>. Trigger a new build to ensure that the latest one of `main` is used. This takes about 8 minutes. Then, go to <https://snapcraft.io/jabref/builds>. release the build version to `stable` and also to `beta` and `candidate`. Click on "Save"!
      - The release version number should be ending in .60000. If not, there was a push to `main` meanwhile.
@@ -110,11 +94,7 @@ Note: One can test a fresh Windows on Windows using [CustomSandbox](https://gith
    2. On Ubuntu `snap install --beta jabref`
    3. Test whether JabRef shows the right version
 
-4. [WinGet](https://github.com/microsoft/winget-cli)
-
-   - Not necessary anymore, because of <https://github.com/vedantmgoyal9/vedantmgoyal9/blob/main/WinGetAutomation/Formula/j/jabref.jabref.json>.
-
-5. FlatPak.
+3. FlatPak.
 
    - Check if <https://github.com/flathub/org.jabref.jabref/> builds.
 
