@@ -35,7 +35,7 @@ Note: One can test a fresh Windows on Windows using [CustomSandbox](https://gith
      | beta        | `beta`  | `30000`              |
      | stable      | `''`    | `50000`              |
 
-     Reason: we need to have an always increasing build number
+     Reason: we need to have an always increasing build number. ⚠️ Double check in the binaries run - e.g., `VERSION: 6.0.51153` enforces `52000` or an increase of the minor version. ⚠️
 
      You can check the current build number at GitVersion CI output: `WeightedPreReleaseNumber": 15516,`
 
