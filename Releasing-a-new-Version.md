@@ -159,7 +159,16 @@ To get the list of contributors, use [github-contributors-list](https://github.c
 #### Generate Markdown
 
 ```terminal
-jbang gcl@koppor/github-contributors-list --repository JabRef/jabref /Users/christophs/workspace/jabref --startrevision=v6.0-alpha.5 --endrevision=v6.0-beta.1 --cols 4 --filter="apps/dependabot,apps/githubactions,Github-Action-Bot,dependabot[bot],dependabot,ThiloteE,koppor,calixtus,Siedlerchr,tobiasdiez,btut,InAnYan,k3KAW8Pnf7mkmdSMPHz27,HoussemNasri,subhramit,palukku,github-actions[bot],github-advanced-security[bot],junie-eap[bot],junie-agent,jetbrains-junie[bot],qodo-code-review,qodo-free-for-open-source-projects,gradle-update-robot,kopp,aikido-autofix,renovate-bot,claude,junie,copilot"
+  jbang gcl@koppor/github-contributors-list --repository JabRef/jabref C:/git-repositories/github.com/jabref/jabref
+  --startrevision=v6.0-beta.2 --endrevision=v6.0 --cols 4 \
+    --filter="apps/dependabot,apps/githubactions,Github-Action-Bot,dependabot[bot],dependabot,ThiloteE,koppor,calixtus,Siedlerchr,tobiasdi
+  ez,btut,InAnYan,k3KAW8Pnf7mkmdSMPHz27,HoussemNasri,subhramit,palukku,github-actions[bot],github-advanced-security[bot],junie-eap[bot],ju
+  nie-agent,jetbrains-junie[bot],qodo-code-review,qodo-free-for-open-source-projects,gradle-update-robot,kopp,aikido-autofix,renovate-bot,
+  claude,junie,copilot,Claude,Junie,Copilot,copilot-swe-agent[bot],Copilot Autofix powered by AI,Cursor,cursoragent,Codex Local
+  Baseline,renovate[bot],Mend Renovate,aikido-autofix[bot],qodo-code-review[bot],qodo-free-for-open-source-projects[bot]" \
+    --filter-emails="noreply@anthropic.com,cursoragent@cursor.com,codex-local@invalid.example,junie@jetbrains.com,49699333+dependabot[bot]
+  @users.noreply.github.com,bot@renovateapp.com,renovate@whitesourcesoftware.com,118344674+github-merge-queue@users.noreply.github.com,git
+  hub-merge-queue@users.noreply.github.com,gradle-update-robot@regolo.cc,team@moderne.io"
 ```
 
 #### Put Markdown into blog entry
