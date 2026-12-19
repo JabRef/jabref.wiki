@@ -95,7 +95,7 @@ Note: One can test a fresh Windows on Windows using [CustomSandbox](https://gith
    3. Test whether JabRef shows the right version
 
 3. FlatPak.
-
+   - Create a PR with new download links and the correct sha-hashes, then ping LyzardKing for merging
    - Check if <https://github.com/flathub/org.jabref.jabref/> builds.
 
 ## Prepare for next version
